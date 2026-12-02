@@ -1,17 +1,17 @@
 {
  "start_date": "2026-10-13",
  "capital": 1300.0,
- "cash": 1369.0462250894257,
- "position": null,
- "pending": [
-  {
-   "action": "buy",
-   "symbol": "KDP",
-   "reason": "三连跌回调信号",
-   "ref_price": 34.11,
-   "est_shares": 40
-  }
- ],
+ "cash": 27.338439771790235,
+ "position": {
+  "symbol": "KDP",
+  "entry_date": "2026-12-01",
+  "entry_price": 34.3171,
+  "shares": 39,
+  "held_days": 1,
+  "entry_fees": 0.13383688202304841,
+  "stop": null
+ },
+ "pending": [],
  "trades": [
   {
    "symbol": "AMAT",
@@ -289,16 +289,23 @@
    "date": "2026-11-30",
    "equity": 1369.05,
    "qqq": 658.15
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 1368.94,
+   "qqq": 670.01
   }
  ],
  "quota_used_hkd": {
   "2026-10": 59992.19397083817,
-  "2026-11": 82858.65834819488
+  "2026-11": 82858.65834819488,
+  "2026-12": 10439.276797797775
  },
  "months_charged": [
   "2026-10",
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
- "fees_paid": 8.241677593833758,
- "last_processed": "2026-11-30"
+ "fees_paid": 11.580642680985012,
+ "last_processed": "2026-12-01"
 }
