@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02T06:30+00:00",
- "as_of": "2026-12-01",
- "next_session": "2026-12-02",
- "next_open": "2026-12-02T09:30-05:00",
- "new_day": false,
+ "generated_at": "2026-12-03T04:10+00:00",
+ "as_of": "2026-12-02",
+ "next_session": "2026-12-03",
+ "next_open": "2026-12-03T09:30-05:00",
+ "new_day": true,
  "strategies": [
   {
    "key": "pullback3",
@@ -19,28 +19,44 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1368.94,
+    "equity": 1397.02,
     "cash": 27.34,
-    "return_pct": 5.3,
-    "qqq_return_pct": -9.89,
+    "return_pct": 7.46,
+    "qqq_return_pct": -10.4,
     "fees_paid": 11.58,
     "quota_used_hkd": 10439,
     "quota_hkd": 250000,
-    "round_trips_left": 11
+    "round_trips_left": 10
    },
-   "tonight": [],
+   "tonight": [
+    {
+     "action": "sell",
+     "symbol": "KDP",
+     "reason": "收盘高于前一天最高价",
+     "ref_price": 35.12,
+     "ai": null
+    },
+    {
+     "action": "buy",
+     "symbol": "WMT",
+     "reason": "三连跌回调信号",
+     "ref_price": 126.64,
+     "est_shares": 11,
+     "ai": null
+    }
+   ],
    "position": {
     "symbol": "KDP",
     "entry_date": "2026-12-01",
     "entry_price": 34.32,
     "shares": 39.0,
-    "last": 34.4,
-    "held_days": 1,
+    "last": 35.12,
+    "held_days": 2,
     "max_hold": 10,
     "stop": null,
-    "unrealized": 3.23,
-    "unrealized_pct": 0.24,
-    "rule": "下一个交易日收盘若高于 [[$34.60]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
+    "unrealized": 31.31,
+    "unrealized_pct": 2.34,
+    "rule": "下一个交易日收盘若高于 [[$35.29]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
     "ai": {
      "rating": "Underweight",
      "rating_zh": "减持",
@@ -63,22 +79,40 @@
    ],
    "candidates": [
     {
-     "symbol": "ORLY",
-     "close": 92.65,
-     "chg3_pct": -4.18,
-     "above_sma200_pct": 2.8
+     "symbol": "WMT",
+     "close": 126.64,
+     "chg3_pct": -4.87,
+     "above_sma200_pct": 6.7
     },
     {
-     "symbol": "PAYX",
-     "close": 114.31,
-     "chg3_pct": -3.53,
-     "above_sma200_pct": 10.9
+     "symbol": "CMCSA",
+     "close": 25.29,
+     "chg3_pct": -3.03,
+     "above_sma200_pct": 1.2
     },
     {
-     "symbol": "MDLZ",
-     "close": 66.51,
-     "chg3_pct": -1.92,
-     "above_sma200_pct": 10.0
+     "symbol": "CTAS",
+     "close": 223.65,
+     "chg3_pct": -2.16,
+     "above_sma200_pct": 16.0
+    },
+    {
+     "symbol": "AAPL",
+     "close": 350.95,
+     "chg3_pct": -2.12,
+     "above_sma200_pct": 14.8
+    },
+    {
+     "symbol": "LIN",
+     "close": 523.16,
+     "chg3_pct": -1.77,
+     "above_sma200_pct": 5.0
+    },
+    {
+     "symbol": "GILD",
+     "close": 174.21,
+     "chg3_pct": -1.58,
+     "above_sma200_pct": 22.6
     }
    ],
    "watch_title": "观察名单",
@@ -101,68 +135,7 @@
      "fmt": "pct1"
     }
    ],
-   "watchlist": [
-    {
-     "symbol": "TRI",
-     "close": 105.67,
-     "chg2_pct": -5.42,
-     "above_sma200_pct": 11.0
-    },
-    {
-     "symbol": "QCOM",
-     "close": 170.67,
-     "chg2_pct": -4.8,
-     "above_sma200_pct": 0.1
-    },
-    {
-     "symbol": "WDAY",
-     "close": 173.2,
-     "chg2_pct": -4.8,
-     "above_sma200_pct": 10.2
-    },
-    {
-     "symbol": "WMT",
-     "close": 127.35,
-     "chg2_pct": -4.34,
-     "above_sma200_pct": 7.3
-    },
-    {
-     "symbol": "MSFT",
-     "close": 475.46,
-     "chg2_pct": -3.53,
-     "above_sma200_pct": 7.0
-    },
-    {
-     "symbol": "CMCSA",
-     "close": 25.35,
-     "chg2_pct": -2.8,
-     "above_sma200_pct": 1.3
-    },
-    {
-     "symbol": "ADP",
-     "close": 312.42,
-     "chg2_pct": -2.19,
-     "above_sma200_pct": 27.3
-    },
-    {
-     "symbol": "AAPL",
-     "close": 351.19,
-     "chg2_pct": -2.05,
-     "above_sma200_pct": 15.0
-    },
-    {
-     "symbol": "CTAS",
-     "close": 224.15,
-     "chg2_pct": -1.94,
-     "above_sma200_pct": 16.4
-    },
-    {
-     "symbol": "EXC",
-     "close": 45.77,
-     "chg2_pct": -1.91,
-     "above_sma200_pct": 1.2
-    }
-   ],
+   "watchlist": [],
    "trades": [
     {
      "symbol": "ROP",
@@ -493,6 +466,11 @@
      "date": "2026-12-01",
      "equity": 1368.94,
      "qqq": 670.01
+    },
+    {
+     "date": "2026-12-02",
+     "equity": 1397.02,
+     "qqq": 666.26
     }
    ],
    "live_stats": {
@@ -539,10 +517,10 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1271.0,
+    "equity": 1289.96,
     "cash": 21.32,
-    "return_pct": -2.23,
-    "qqq_return_pct": -9.89,
+    "return_pct": -0.77,
+    "qqq_return_pct": -10.4,
     "fees_paid": 10.22,
     "quota_used_hkd": 0,
     "quota_hkd": 250000,
@@ -554,13 +532,13 @@
     "entry_date": "2026-11-04",
     "entry_price": 300.5,
     "shares": 4.0,
-    "last": 312.42,
-    "held_days": 19,
+    "last": 317.16,
+    "held_days": 20,
     "max_hold": null,
     "stop": 292.29,
-    "unrealized": 47.68,
-    "unrealized_pct": 3.97,
-    "rule": "止损 [[$292.29]]：盘中跌破就按止损价卖出。收盘跌破 21 日 EMA（今天 [[$306.07]]），下一个交易日开盘卖出。没有持有天数上限。",
+    "unrealized": 66.64,
+    "unrealized_pct": 5.54,
+    "rule": "止损 [[$292.29]]：盘中跌破就按止损价卖出。收盘跌破 21 日 EMA（今天 [[$307.08]]），下一个交易日开盘卖出。没有持有天数上限。",
     "ai": null
    },
    "candidate_cols": [
@@ -607,60 +585,60 @@
    ],
    "watchlist": [
     {
-     "symbol": "ADP",
-     "close": 312.42,
-     "support": 311.35,
-     "gap_pct": 0.34,
-     "ret63_pct": 10.91
+     "symbol": "GEHC",
+     "close": 83.32,
+     "support": 83.06,
+     "gap_pct": 0.31,
+     "ret63_pct": 18.15
     },
     {
      "symbol": "GILD",
-     "close": 174.36,
-     "support": 173.41,
-     "gap_pct": 0.55,
-     "ret63_pct": 16.96
-    },
-    {
-     "symbol": "AMGN",
-     "close": 466.63,
-     "support": 462.63,
-     "gap_pct": 0.86,
-     "ret63_pct": 7.12
-    },
-    {
-     "symbol": "IDXX",
-     "close": 709.84,
-     "support": 703.41,
-     "gap_pct": 0.91,
-     "ret63_pct": 30.21
-    },
-    {
-     "symbol": "GEHC",
-     "close": 83.76,
-     "support": 82.99,
-     "gap_pct": 0.92,
-     "ret63_pct": 19.01
-    },
-    {
-     "symbol": "ROP",
-     "close": 482.82,
-     "support": 477.32,
-     "gap_pct": 1.15,
-     "ret63_pct": 15.71
-    },
-    {
-     "symbol": "REGN",
-     "close": 977.83,
-     "support": 965.3,
-     "gap_pct": 1.3,
-     "ret63_pct": 18.82
+     "close": 174.21,
+     "support": 173.57,
+     "gap_pct": 0.37,
+     "ret63_pct": 17.1
     },
     {
      "symbol": "PYPL",
-     "close": 59.64,
-     "support": 58.08,
-     "gap_pct": 2.68,
-     "ret63_pct": 14.1
+     "close": 58.99,
+     "support": 58.26,
+     "gap_pct": 1.24,
+     "ret63_pct": 8.17
+    },
+    {
+     "symbol": "ADP",
+     "close": 317.16,
+     "support": 312.51,
+     "gap_pct": 1.49,
+     "ret63_pct": 13.53
+    },
+    {
+     "symbol": "ROP",
+     "close": 488.5,
+     "support": 479.56,
+     "gap_pct": 1.86,
+     "ret63_pct": 17.78
+    },
+    {
+     "symbol": "IDXX",
+     "close": 720.92,
+     "support": 706.91,
+     "gap_pct": 1.98,
+     "ret63_pct": 33.75
+    },
+    {
+     "symbol": "ABNB",
+     "close": 184.32,
+     "support": 179.44,
+     "gap_pct": 2.72,
+     "ret63_pct": 0.58
+    },
+    {
+     "symbol": "REGN",
+     "close": 998.61,
+     "support": 971.96,
+     "gap_pct": 2.74,
+     "ret63_pct": 17.32
     }
    ],
    "trades": [
@@ -905,6 +883,11 @@
      "date": "2026-12-01",
      "equity": 1271.0,
      "qqq": 670.01
+    },
+    {
+     "date": "2026-12-02",
+     "equity": 1289.96,
+     "qqq": 666.26
     }
    ],
    "live_stats": {
@@ -954,7 +937,7 @@
     "equity": 1549.07,
     "cash": 1549.07,
     "return_pct": 19.16,
-    "qqq_return_pct": 2.12,
+    "qqq_return_pct": 1.55,
     "fees_paid": 3.72,
     "quota_used_hkd": 0,
     "quota_hkd": 250000,
@@ -996,38 +979,7 @@
      "fmt": "pct1"
     }
    ],
-   "watchlist": [
-    {
-     "symbol": "TRI",
-     "close": 105.67,
-     "chg2_pct": -5.42,
-     "above_sma200_pct": 11.0
-    },
-    {
-     "symbol": "QCOM",
-     "close": 170.67,
-     "chg2_pct": -4.8,
-     "above_sma200_pct": 0.1
-    },
-    {
-     "symbol": "WDAY",
-     "close": 173.2,
-     "chg2_pct": -4.8,
-     "above_sma200_pct": 10.2
-    },
-    {
-     "symbol": "WMT",
-     "close": 127.35,
-     "chg2_pct": -4.34,
-     "above_sma200_pct": 7.3
-    },
-    {
-     "symbol": "MSFT",
-     "close": 475.46,
-     "chg2_pct": -3.53,
-     "above_sma200_pct": 7.0
-    }
-   ],
+   "watchlist": [],
    "trades": [
     {
      "symbol": "MRNA",
@@ -1154,6 +1106,11 @@
      "date": "2026-12-01",
      "equity": 1549.07,
      "qqq": 670.01
+    },
+    {
+     "date": "2026-12-02",
+     "equity": 1549.07,
+     "qqq": 666.26
     }
    ],
    "live_stats": {

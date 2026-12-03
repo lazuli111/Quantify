@@ -7,11 +7,25 @@
   "entry_date": "2026-12-01",
   "entry_price": 34.3171,
   "shares": 39,
-  "held_days": 1,
+  "held_days": 2,
   "entry_fees": 0.13383688202304841,
   "stop": null
  },
- "pending": [],
+ "pending": [
+  {
+   "action": "sell",
+   "symbol": "KDP",
+   "reason": "收盘高于前一天最高价",
+   "ref_price": 35.12
+  },
+  {
+   "action": "buy",
+   "symbol": "WMT",
+   "reason": "三连跌回调信号",
+   "ref_price": 126.64,
+   "est_shares": 11
+  }
+ ],
  "trades": [
   {
    "symbol": "AMAT",
@@ -294,6 +308,11 @@
    "date": "2026-12-01",
    "equity": 1368.94,
    "qqq": 670.01
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 1397.02,
+   "qqq": 666.26
   }
  ],
  "quota_used_hkd": {
@@ -307,5 +326,5 @@
   "2026-12"
  ],
  "fees_paid": 11.580642680985012,
- "last_processed": "2026-12-01"
+ "last_processed": "2026-12-02"
 }
