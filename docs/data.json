@@ -42,7 +42,12 @@
      "reason": "三连跌回调信号",
      "ref_price": 126.64,
      "est_shares": 11,
-     "ai": null
+     "ai": {
+      "rating": "Underweight",
+      "rating_zh": "减持",
+      "agrees": false,
+      "report": "ai/2026-12-02_WMT.html"
+     }
     }
    ],
    "position": {
@@ -1146,8 +1151,8 @@
  ],
  "ai": {
   "model": "deepseek-flash",
-  "runs": 18,
-  "total_cost": 3.59,
+  "runs": 19,
+  "total_cost": 3.87,
   "currency": "CNY"
  }
 }

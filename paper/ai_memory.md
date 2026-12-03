@@ -427,7 +427,7 @@ The 5-day alpha of +14.1% (raw +12.2%) shows the Underweight directional call wa
 
 <!-- ENTRY_END -->
 
-[2026-11-23 | ROP | Underweight | pending]
+[2026-11-23 | ROP | Underweight | +5.4% | +3.1% | 5d | resolved:2026-12-01]
 
 DECISION:
 **Rating**: Underweight
@@ -449,6 +449,9 @@ DECISION:
 **Price Target**: not provided
 
 **Time Horizon**: 3-6 months
+
+REFLECTION:
+The 5-day alpha of +3.1% (raw +5.4%) ran against the Underweight call, but five sessions is too short to judge a 3–6 month thesis keyed to a 434 breakdown trigger that was never approached. What this window does undercut is the sizing leg, not the fundamental one: trimming to 0.5–0.65 while price sat in the 449–453 gap cost real performance exactly as the written upside invalidation (reclaim 467.31, then break 477.72) played out, while the decelerating revenue and one-off-earnings argument remains untested at this horizon. The lesson for next time is to attach a time-based checkpoint to any price-triggered downgrade — re-review within roughly five sessions — so a reduced position cannot sit unreviewed while its own re-upgrade conditions are being met.
 
 <!-- ENTRY_END -->
 
@@ -480,6 +483,29 @@ DECISION:
 **Price Target**: 33.5
 
 **Time Horizon**: 3-6 个月（至 2027-02-25 Q4 财报与 2027 年初分拆条款披露）
+
+<!-- ENTRY_END -->
+
+[2026-12-02 | WMT | Underweight | pending]
+
+DECISION:
+**Rating**: Underweight
+
+**Executive Summary**: WMT 定为 Underweight：方向是"降低多头敞口"，不是做空、不是清仓。以标准权重 100% 为基准，把 WMT 降到 40%–60%（集中度高、成本高或用杠杆者直接取 40% 或更低，低集中度核心仓可留 50%–60%，但不许加）。执行上现价 126–127 先完成目标减仓额度的一半以上（不等反弹），剩余挂在 128.1–128.8 汇合带（布林中轨 128.09／VWMA 128.58／10EMA 128.80）作为条件单优化成交；若先跌破 126.35 则把剩余减仓单下移执行。风控：跌破 123.03 且量能超 35 百万股降到 25% 或更低；日收盘跌破 118.7（200SMA 一带）清到象征性水平；反抽至 132.3–134.84 把残余减仓额度清完；日收盘站上 134.84 才重新评估。不融券、不建战术空头、不追高。
+
+**Investment Thesis**: 三位风险分析师实际上在一件事上完全一致：这个 SELL 是"减配"，不是"押注崩塌"——激进派把减仓升级为战术空头（跌破 123.03 后止损 123.5–124）被另外两位用硬数据驳回：WMT 的 ATR 2.90 约占价格 2.29%，0.8% 的止损不到半个 ATR，且低 beta 必需消费龙头在假日季、XLP 单日买入 WMT+COST 合计 2.666 亿美元、33 个持仓全部加仓零卖出的防御资金背景下，是挤仓风险最高的标的之一。这个反驳成立，所以不接受做空腿。
+
+减仓腿的证据是扎实的、且多头无法伪证：股东实际拿到的是 9M EPS 2.09 对 2.21（-5.4%）、Q3 单季净利 -19.5%、Q3 营业利润 7,770 而净利仅 4,945（线下净拖累从约 553 扩到约 2,825）；FCF 6,815 对 8,825（-22.8%），FCF/净利从 FY2024 的 97% 掉到 41%；capex/营收从 FY2020 的 2.06% 翻到 4.12%（同比 +21.4%）；总负债 +9.8% 到 211,392、权益乘数 2.86→3.11。多头对"利息与财务负担是否结构性"只给了"噪音"的定性判断，没有证据；"投资周期"是解释，不是回报的验证。
+
+技术面与之一致且时点明确：126.64 同时位于 10EMA 128.80、布林中轨 128.09、VWMA 128.58 之下，MACD 柱 -0.61（高位死叉），RSI 从 72.08 两日砸到 51.91 仍未超卖，三日下跌均量约 34.8 百万股对 21 日均量 25.8 百万股放大约三成半——是放量派发而非缩量回踩。上方 132.31–134.84 已是 2026 年 2 月 13 日、5 月 19 日、11 月 25–27 日第三次成顶（约 +5%~+6.5%），下方到 123.03 支撑集群仅约 3%。且 50SMA 119.75／200SMA 118.71 的"长期结构未破"翻译成风险语言是：跌 5.7% 才碰到第一道像样的中期防线；11 月 27–30 日才成立、仅两个交易日、报告自己都要求站回 128 验证的金叉，不足以支撑继续满配。中性派的 Hold 把"长期未破"当成了继续持有的免死金牌。
+
+为什么不给 Sell/清仓：营业利润 +16.7%、营业利润率 4.49%（近九年高位）、毛利率连续四年扩张到 24.73%、Q2 单季营业利润率 5.04%、经营现金流 +7.2%、现金 13,432、股东权益 100,223 创历史新高、经营现金流/净利 177%、股价仍在 200SMA 上方约 6.7%——经营端没有崩，崩的是报表净利、自由现金流与杠杆结构。这个组合支持"不要在这个位置付满价并下调仓位"，不支持"卖出/回避"或趋势崩塌的押注。世界事务团队的 Buy 也不可信：FRED 全部调用失败、Polymarket 拒绝提供数据，整份 Buy 背后没有验证过的宏观数字，且其"留出 118–122 补仓空间"本身已承认下行路径真实存在。
+
+改变结论需要看到的证据（按季度跟踪，且设时间检查点以避免像 ROP、MRNA 那样让减配仓位在自身升级条件被满足时无人复核）：FCF/净利回到 60% 以上、营业利润与净利润缺口收窄（Q3 线下拖累 2,825 明显回落）、capex/营收见顶回落、总负债同比增速降到营收增速以下；Q4 重点核对假日备货消化——流动资产同比 +23.6% 远快于营收 +5%~6%，若出现清库或毛利率回吐，直接清仓而非减配。价格端：收复 128.8 且量能高于 21 日均量，或回踩 123.03 企稳且量能收缩，二者之一成立才重启加仓评估，并按事先写好的对称触发器执行，不在 5 个交易日的价格噪音里改主意。数据缺口需补齐：估值倍数、市值、52 周区间、内部人交易、Reddit 情绪样本均缺失，且存在 126.64 与 131.94 两个价格锚，交易前须以最新收盘统一口径。
+
+**Price Target**: 123.0
+
+**Time Horizon**: 3-6 个月
 
 <!-- ENTRY_END -->
 

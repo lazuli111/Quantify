@@ -1,0 +1,2257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>WMT 2026-12-02 Underweight: TradingAgents report</title>
+<style>
+:root {
+  --paper: #fbfbfa; --ink: #1c2126; --muted: #5d6670; --rule: #e2e5e8; --wash: #f2f4f5;
+  --accent: #087a59; --up: #087a59; --down: #b4372f; --level: #5d6670; --edge: #d3d8dc; --mark: #878f97;
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #131a1f; --ink: #e4e8eb; --muted: #9aa6af; --rule: #263239; --wash: #1a242a;
+    --accent: #14c290; --up: #14c290; --down: #ef6f63; --level: #9aa6af; --edge: #3d4c55; --mark: #66737c;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .masthead .logo [stroke="#363636"] { stroke: var(--muted); }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.62 var(--serif); font-kerning: normal;
+}
+.page { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.5rem 6rem; }
+main h2, main h3 { scroll-margin-top: 1rem; }
+a { color: var(--accent); text-underline-offset: 0.15em; }
+h1, h2, h3, h4 { text-wrap: balance; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.masthead { padding-bottom: 1.75rem; border-bottom: 1px solid var(--rule); }
+/* The logo leads at the top left, where readers look for it, 24px tall (the usual
+   on-screen floor for a wordmark) with at least its height clear below. */
+.masthead .logo { display: block; width: fit-content; margin: 0 0 2.25rem; }
+.masthead .logo svg { display: block; height: 1.5rem; width: auto; }
+.masthead h1 {
+  margin: 0; font: 600 2.6rem/1.1 var(--sans); letter-spacing: -0.02em;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2em 0.5em;
+}
+.masthead .rating { font-weight: 500; }
+.rating.up { color: var(--up); } .rating.down { color: var(--down); } .rating.level { color: var(--level); }
+.rating.review { color: var(--muted); font-style: italic; }
+.masthead .date { margin: 0.55rem 0 1.5rem; font: 1rem/1.4 var(--sans); color: var(--muted); }
+.run { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 0.45rem 1.25rem;
+  font: 0.85rem/1.5 var(--sans); }
+.run > div { display: contents; }
+.run dt { color: var(--muted); }
+.run dd { margin: 0; overflow-wrap: anywhere; }
+.run .note dd { color: var(--down); }
+.field { display: inline-block; margin: 0 0.15rem 0.15rem 0; padding: 0 0.4rem; border: 1px solid var(--edge);
+  border-radius: 4px; background: var(--wash); font: 0.8rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.run .group { display: inline-block; margin-right: 0.9rem; white-space: nowrap; }
+.run .group > .name { color: var(--muted); margin-right: 0.3rem; }
+.run .then { color: var(--muted); margin: 0 0.2rem; }
+
+/* The sections: listed under the header on narrow screens. On wide ones, a
+   quiet rail centred on the left edge (numerals for the sections, short bars
+   for their agents) that opens into the full list when pointed at or focused. */
+.contents { margin: 2.25rem 0 0; font: 0.9rem/1.45 var(--sans); }
+.contents ul { margin: 0; padding: 0; list-style: none; }
+.contents > ul > li { margin: 0 0 0.75rem; }
+.contents ul ul { margin-top: 0.2rem; padding-left: 1.6rem; font-size: 0.85rem; }
+.contents ul ul li { margin: 0.1rem 0; }
+.contents a { display: flex; align-items: center; gap: 0.6rem; color: var(--muted); text-decoration: none; }
+.contents > ul > li > a { color: var(--ink); }
+.contents .num { min-width: 1.6rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.contents .bar { display: none; }
+.contents a:hover .label, .contents a:focus-visible .label { color: var(--accent); text-decoration: underline; }
+.to-top { position: fixed; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom));
+  padding: 0.25rem 0.6rem; border: 1px solid var(--edge); border-radius: 4px; background: var(--paper);
+  color: var(--muted); font: 0.8rem/1.4 var(--sans); text-decoration: none; }
+
+@media (min-width: 60rem) {
+  .contents { position: fixed; left: 1rem; top: 50%; transform: translateY(-50%); z-index: 1;
+    max-height: 86vh; overflow-y: auto; overscroll-behavior: contain; margin: 0;
+    padding: 0.7rem 0.9rem; border: 1px solid transparent; border-radius: 6px;
+    transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s; }
+  .contents > ul > li { margin: 0 0 0.35rem; }
+  .contents ul ul { margin-top: 0; padding-left: 0; }
+  .contents ul ul li { margin: 0; }
+  /* Marks reach 3:1 contrast and rows 24px, the WCAG 2.2 floors for a control's
+     visual cue and its pointer target. */
+  .contents a { min-height: 1.5rem; }
+  .contents .num { min-width: 1.4rem; }
+  .contents .bar { display: block; flex: none; width: 1.25rem; height: 2px; margin-left: 0.2rem;
+    border-radius: 1px; background: var(--mark); }
+  .contents .label { max-width: 0; opacity: 0; overflow: hidden; white-space: nowrap;
+    transition: opacity 0.15s, max-width 0.2s; }
+  .contents:hover, .contents:focus-within { background: var(--paper); border-color: var(--rule);
+    box-shadow: 0 6px 24px rgb(0 0 0 / 0.08); }
+  .contents:hover .label, .contents:focus-within .label { max-width: 18rem; opacity: 1; }
+  .contents a:hover .bar, .contents a:focus-visible .bar { background: var(--accent); }
+  .to-top { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contents, .contents .label { transition: none; }
+}
+
+/* The maker's credit: one quiet line at the foot. */
+.credit { margin-top: 4.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule);
+  color: var(--muted); font: 0.8rem/1.4 var(--sans); }
+.credit a { color: inherit; text-decoration: none; }
+.credit a.brand { color: var(--accent); }
+.credit a:hover, .credit a:focus-visible { text-decoration: underline; }
+
+/* Three levels of separation: the five groups, the agents within a group, and
+   breaks an agent draws inside its own text. */
+main h2 {
+  margin: 4.5rem 0 0.25rem; padding-top: 1.5rem; border-top: 2px solid var(--ink);
+  font: 600 1.45rem/1.3 var(--sans); letter-spacing: -0.01em;
+}
+main section:first-child h2 { margin-top: 3rem; }
+main h3 { margin: 2.75rem 0 0.75rem; padding-top: 1.1rem; border-top: 1px solid var(--rule);
+  font: 600 1.15rem/1.35 var(--sans); color: var(--accent); }
+main h2 + h3 { margin-top: 1.25rem; padding-top: 0; border-top: 0; }
+main h4, main h5, main h6 { margin: 1.75rem 0 0.5rem; font: 600 1rem/1.4 var(--sans); }
+main h5, main h6 { color: var(--muted); }
+main p, main ul, main ol { margin: 0 0 1rem; }
+main li { margin: 0.25rem 0; }
+main strong { font-weight: 650; }
+main blockquote { margin: 1.25rem 0; padding: 0.1rem 0 0.1rem 1rem; border-left: 3px solid var(--rule);
+  color: var(--muted); }
+main code { font: 0.88em/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: var(--wash); padding: 0.1em 0.3em; border-radius: 3px; }
+main pre { background: var(--wash); padding: 0.9rem 1rem; border-radius: 4px; overflow-x: auto; }
+main pre code { background: none; padding: 0; }
+main hr { width: 3rem; margin: 2rem auto; border: 0; border-top: 1px solid var(--rule); }
+
+.table { overflow-x: auto; margin: 0 0 1.25rem; }
+table { border-collapse: collapse; width: 100%; font: 0.86rem/1.45 var(--sans);
+  font-variant-numeric: tabular-nums; }
+th, td { padding: 0.45rem 0.7rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+th { font-weight: 600; border-bottom-color: var(--muted); }
+tbody tr:last-child td { border-bottom: 0; }
+
+@media (max-width: 34rem) {
+  body { font-size: 16px; }
+  .page { padding: 2rem 1rem 3rem; }
+  .masthead h1 { font-size: 2rem; }
+  .masthead .logo svg { height: 1.25rem; }
+  .run { grid-template-columns: 1fr; gap: 0 0; }
+  .run dd { margin-bottom: 0.45rem; }
+  .run .group { white-space: normal; }
+}
+@media print {
+  :root { --paper: #fff; --ink: #000; --muted: #444; --rule: #bbb; --accent: #000; --wash: #f2f2f2;
+    --edge: #bbb; --up: #087a59; --down: #b4372f; --level: #444; }
+  body { font-size: 11pt; }
+  .table { overflow: visible; }
+  .page { max-width: none; padding: 0; }
+  .contents, .to-top { display: none; }
+  main h2 { break-before: page; border-top: 0; margin-top: 0; }
+  main section:first-child h2 { break-before: auto; }
+  main h3, main h4 { break-after: avoid; }
+  a { color: inherit; text-decoration: none; }
+  table { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page" id="top">
+<header class="masthead">
+<a class="logo" href="https://tauric.ai" rel="noopener" aria-label="Tauric Research"><svg width="993" height="115" viewBox="0 0 993 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M189.86 95.0459V37.9779H165.924V29.9259H223.74V37.9779H199.804V95.0459H189.86ZM251.026 46.4259C256.071 46.4259 260.178 47.0272 263.345 48.2299C266.514 49.4032 268.89 51.3686 270.474 54.1259C272.058 56.8832 272.85 60.6379 272.85 65.3899V95.0459H264.666L263.961 89.8979H263.434C261.644 91.7752 259.386 93.2419 256.657 94.2979C253.929 95.3246 251.025 95.8379 247.946 95.8379C244.426 95.8379 241.419 95.2952 238.925 94.2099C236.432 93.0952 234.54 91.5406 233.249 89.5459C231.959 87.5512 231.313 85.2046 231.313 82.5059C231.313 78.2526 232.897 74.9672 236.065 72.6499C239.263 70.3032 244.337 68.8219 251.29 68.2059L263.258 67.0179V64.7299C263.258 61.9139 262.774 59.7139 261.806 58.1299C260.838 56.5459 259.371 55.4312 257.406 54.7859C255.47 54.1406 252.888 53.8179 249.662 53.8179C247.432 53.8179 245.012 54.0086 242.401 54.3899C239.82 54.7712 237.341 55.3432 234.965 56.1059V48.8019C237.312 48.0392 239.908 47.4526 242.754 47.0419C245.628 46.6312 248.386 46.4259 251.026 46.4259ZM250.541 89.0619C252.888 89.0619 255.162 88.6512 257.362 87.8299C259.562 86.9792 261.527 85.7179 263.258 84.0459V72.8259L252.038 73.9259C248.136 74.3659 245.35 75.2166 243.678 76.4779C242.005 77.7099 241.169 79.4699 241.169 81.7579C241.169 84.0752 241.947 85.8792 243.501 87.1699C245.056 88.4312 247.403 89.0619 250.541 89.0619ZM313.339 95.8379C307.59 95.8379 303.087 94.2979 299.831 91.2179C296.575 88.1086 294.947 83.2686 294.947 76.6979V47.1739H304.715V76.1699C304.715 80.1886 305.624 83.0779 307.443 84.8379C309.291 86.5979 311.916 87.4779 315.319 87.4779C317.871 87.4779 320.379 86.9939 322.843 86.0259C325.336 85.0286 327.492 83.5766 329.311 81.6699V47.1739H339.079V95.0459H330.983L330.367 89.9419H329.883C327.624 91.8486 325.072 93.3152 322.227 94.3419C319.382 95.3392 316.419 95.8379 313.339 95.8379ZM362.371 47.1739H370.423L371.171 53.2899H371.743C373.474 51.2072 375.703 49.5792 378.431 48.4059C381.188 47.2326 384.063 46.6459 387.055 46.6459C388.756 46.6459 390.355 46.7926 391.851 47.0859V55.8419C390.414 55.5779 388.654 55.4459 386.571 55.4459C383.99 55.4459 381.364 55.9446 378.695 56.9419C376.026 57.9392 373.84 59.4206 372.139 61.3859V95.0459H362.371V47.1739ZM409.069 95.0459V47.1739H418.837V95.0459H409.069ZM413.953 37.8459C411.871 37.8459 410.287 37.3912 409.201 36.4819C408.145 35.5726 407.617 34.2672 407.617 32.5659C407.617 30.8352 408.145 29.5152 409.201 28.6059C410.287 27.6672 411.871 27.1979 413.953 27.1979C416.036 27.1979 417.605 27.6672 418.661 28.6059C419.747 29.5152 420.289 30.8352 420.289 32.5659C420.289 34.2672 419.747 35.5726 418.661 36.4819C417.605 37.3912 416.036 37.8459 413.953 37.8459ZM464.85 95.9259C456.607 95.9259 450.315 93.8432 445.974 89.6779C441.662 85.5126 439.506 79.3526 439.506 71.1979C439.506 63.0139 441.779 56.8392 446.326 52.6739C450.902 48.5086 457.575 46.4259 466.346 46.4259C470.716 46.4259 474.735 46.9246 478.402 47.9219V55.7099C476.378 55.2406 474.486 54.8886 472.726 54.6539C470.966 54.4192 469.118 54.3019 467.182 54.3019C461.168 54.3019 456.71 55.6512 453.806 58.3499C450.931 61.0486 449.494 65.2872 449.494 71.0659C449.494 76.8739 450.858 81.1566 453.586 83.9139C456.343 86.6712 460.42 88.0499 465.818 88.0499C467.695 88.0499 469.616 87.8886 471.582 87.5659C473.547 87.2139 475.82 86.6712 478.402 85.9379V93.7259C474.236 95.1926 469.719 95.9259 464.85 95.9259ZM574.428 95.0459L553.704 69.0859C553.176 69.1152 552.37 69.1299 551.284 69.1299C548.38 69.1299 544.978 68.9832 541.076 68.6899V95.0459H531.308V31.4659C537.967 29.9699 544.846 29.2219 551.944 29.2219C561.595 29.2219 568.752 30.8059 573.416 33.9739C578.08 37.1126 580.412 42.1286 580.412 49.0219C580.412 54.0086 579.004 58.0859 576.188 61.2539C573.402 64.4219 569.266 66.6366 563.78 67.8979L585.648 95.0459H574.428ZM541.076 61.2099C543.071 61.4152 544.816 61.5619 546.312 61.6499C547.838 61.7379 549.627 61.7819 551.68 61.7819C558.427 61.7819 563.34 60.7699 566.42 58.7459C569.5 56.6926 571.04 53.4952 571.04 49.1539C571.04 46.0739 570.395 43.6099 569.104 41.7619C567.843 39.9139 565.863 38.5792 563.164 37.7579C560.495 36.9366 556.975 36.5259 552.604 36.5259C550.404 36.5259 548.424 36.6139 546.664 36.7899C544.904 36.9659 543.042 37.2299 541.076 37.5819V61.2099ZM642.947 74.0139H608.231C608.407 77.4752 609.155 80.2766 610.475 82.4179C611.795 84.5299 613.775 86.0846 616.415 87.0819C619.055 88.0792 622.443 88.5779 626.579 88.5779C630.686 88.5779 635.233 87.9472 640.219 86.6859V93.9459C635.027 95.2659 630.026 95.9259 625.215 95.9259C616.298 95.9259 609.61 93.9166 605.151 89.8979C600.722 85.8499 598.507 79.6166 598.507 71.1979C598.507 65.9179 599.402 61.4299 601.191 57.7339C602.981 54.0379 605.562 51.2366 608.935 49.3299C612.338 47.3939 616.43 46.4259 621.211 46.4259C628.251 46.4259 633.634 48.5819 637.359 52.8939C641.085 57.1766 642.947 63.3659 642.947 71.4619V74.0139ZM621.079 52.8939C616.973 52.8939 613.834 54.1406 611.663 56.6339C609.493 59.0979 608.334 62.9259 608.187 68.1179H633.751C633.634 62.9259 632.519 59.0979 630.407 56.6339C628.295 54.1406 625.186 52.8939 621.079 52.8939ZM677.365 95.9259C671.352 95.9259 665.896 95.2219 660.997 93.8139V86.7299C666.248 88.1966 671.718 88.9299 677.409 88.9299C681.809 88.9299 684.977 88.3432 686.913 87.1699C688.849 85.9672 689.817 84.2219 689.817 81.9339C689.817 80.7019 689.597 79.6899 689.157 78.8979C688.717 78.0766 687.969 77.4019 686.913 76.8739C685.857 76.3166 684.405 75.8912 682.557 75.5979L674.065 74.2779C669.137 73.4859 665.573 71.9899 663.373 69.7899C661.202 67.5899 660.117 64.6419 660.117 60.9459C660.117 56.4579 661.965 52.9232 665.661 50.3419C669.386 47.7312 675.062 46.4259 682.689 46.4259C685.094 46.4259 687.485 46.5872 689.861 46.9099C692.266 47.2032 694.481 47.6432 696.505 48.2299V55.2699C692.046 54.0379 687.456 53.4219 682.733 53.4219C677.893 53.4219 674.476 54.0526 672.481 55.3139C670.486 56.5752 669.489 58.3206 669.489 60.5499C669.489 62.2219 670.002 63.5859 671.029 64.6419C672.056 65.6686 673.889 66.4166 676.529 66.8859L685.021 68.2059C689.92 68.9686 693.513 70.3766 695.801 72.4299C698.089 74.4832 699.233 77.4606 699.233 81.3619C699.233 84.3832 698.412 86.9792 696.769 89.1499C695.156 91.3206 692.706 92.9926 689.421 94.1659C686.165 95.3392 682.146 95.9259 677.365 95.9259ZM760.579 74.0139H725.863C726.039 77.4752 726.787 80.2766 728.107 82.4179C729.427 84.5299 731.407 86.0846 734.047 87.0819C736.687 88.0792 740.075 88.5779 744.211 88.5779C748.317 88.5779 752.864 87.9472 757.851 86.6859V93.9459C752.659 95.2659 747.657 95.9259 742.847 95.9259C733.929 95.9259 727.241 93.9166 722.783 89.8979C718.353 85.8499 716.139 79.6166 716.139 71.1979C716.139 65.9179 717.033 61.4299 718.823 57.7339C720.612 54.0379 723.193 51.2366 726.567 49.3299C729.969 47.3939 734.061 46.4259 738.843 46.4259C745.883 46.4259 751.265 48.5819 754.991 52.8939C758.716 57.1766 760.579 63.3659 760.579 71.4619V74.0139ZM738.711 52.8939C734.604 52.8939 731.465 54.1406 729.295 56.6339C727.124 59.0979 725.965 62.9259 725.819 68.1179H751.383C751.265 62.9259 750.151 59.0979 748.039 56.6339C745.927 54.1406 742.817 52.8939 738.711 52.8939ZM796.986 46.4259C802.032 46.4259 806.138 47.0272 809.306 48.2299C812.474 49.4032 814.85 51.3686 816.434 54.1259C818.018 56.8832 818.81 60.6379 818.81 65.3899V95.0459H810.626L809.922 89.8979H809.394C807.605 91.7752 805.346 93.2419 802.618 94.2979C799.89 95.3246 796.986 95.8379 793.906 95.8379C790.386 95.8379 787.38 95.2952 784.886 94.2099C782.393 93.0952 780.501 91.5406 779.21 89.5459C777.92 87.5512 777.274 85.2046 777.274 82.5059C777.274 78.2526 778.858 74.9672 782.026 72.6499C785.224 70.3032 790.298 68.8219 797.25 68.2059L809.218 67.0179V64.7299C809.218 61.9139 808.734 59.7139 807.766 58.1299C806.798 56.5459 805.332 55.4312 803.366 54.7859C801.43 54.1406 798.849 53.8179 795.622 53.8179C793.393 53.8179 790.973 54.0086 788.362 54.3899C785.781 54.7712 783.302 55.3432 780.926 56.1059V48.8019C783.273 48.0392 785.869 47.4526 788.714 47.0419C791.589 46.6312 794.346 46.4259 796.986 46.4259ZM796.502 89.0619C798.849 89.0619 801.122 88.6512 803.322 87.8299C805.522 86.9792 807.488 85.7179 809.218 84.0459V72.8259L797.998 73.9259C794.097 74.3659 791.31 75.2166 789.638 76.4779C787.966 77.7099 787.13 79.4699 787.13 81.7579C787.13 84.0752 787.908 85.8792 789.462 87.1699C791.017 88.4312 793.364 89.0619 796.502 89.0619ZM841.524 47.1739H849.576L850.324 53.2899H850.896C852.627 51.2072 854.856 49.5792 857.584 48.4059C860.341 47.2326 863.216 46.6459 866.208 46.6459C867.909 46.6459 869.508 46.7926 871.004 47.0859V55.8419C869.567 55.5779 867.807 55.4459 865.724 55.4459C863.143 55.4459 860.517 55.9446 857.848 56.9419C855.179 57.9392 852.993 59.4206 851.292 61.3859V95.0459H841.524V47.1739ZM909.164 95.9259C900.921 95.9259 894.629 93.8432 890.288 89.6779C885.976 85.5126 883.82 79.3526 883.82 71.1979C883.82 63.0139 886.093 56.8392 890.64 52.6739C895.216 48.5086 901.889 46.4259 910.66 46.4259C915.03 46.4259 919.049 46.9246 922.716 47.9219V55.7099C920.692 55.2406 918.8 54.8886 917.04 54.6539C915.28 54.4192 913.432 54.3019 911.496 54.3019C905.482 54.3019 901.024 55.6512 898.12 58.3499C895.245 61.0486 893.808 65.2872 893.808 71.0659C893.808 76.8739 895.172 81.1566 897.9 83.9139C900.657 86.6712 904.734 88.0499 910.132 88.0499C912.009 88.0499 913.93 87.8886 915.896 87.5659C917.861 87.2139 920.134 86.6712 922.716 85.9379V93.7259C918.55 95.1926 914.033 95.9259 909.164 95.9259ZM941.796 23.9419H951.564V52.2779H952.048C954.248 50.3712 956.756 48.9192 959.572 47.9219C962.417 46.9246 965.395 46.4259 968.504 46.4259C974.019 46.4259 978.375 47.9952 981.572 51.1339C984.769 54.2432 986.368 59.0686 986.368 65.6099V95.0459H976.6V66.0939C976.6 62.0459 975.661 59.1566 973.784 57.4259C971.936 55.6952 969.237 54.8299 965.688 54.8299C963.048 54.8299 960.481 55.3286 957.988 56.3259C955.524 57.2939 953.383 58.7312 951.564 60.6379V95.0459H941.796V23.9419Z" fill="#14C290"/>
+<rect x="0.205322" y="14.873" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="43.1211" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="14.679" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="14.679" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="57.2478" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="86.6055" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="86.6055" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="101.284" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="58.7158" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="58.7158" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="43.1211" y="87.1592" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="57.2478" y="87.1592" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="73.0205" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="73.0205" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="87.3262" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="87.3262" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="43.1211" y="101.631" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="57.2478" y="101.631" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="101.284" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="15.0187" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="29.6979" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="29.6979" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="72.2668" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="29.6979" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="72.2668" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="72.445" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.7506" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="100.716" y="14.873" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+</svg></a>
+<h1><span class="ticker">WMT</span> <span class="rating down">Underweight</span></h1>
+<p class="date">Analysis of 2026-12-02</p>
+<dl class="run"><div class="detail"><dt>Generated</dt><dd>2026-12-03 04:16</dd></div><div class="detail"><dt>Deep model</dt><dd><span class="field">deepseek</span> <span class="field">deepseek-flash</span></dd></div><div class="detail"><dt>Quick model</dt><dd><span class="field">deepseek</span> <span class="field">deepseek-flash</span></dd></div><div class="detail"><dt>Analysts</dt><dd><span class="field">market</span> <span class="field">sentiment</span> <span class="field">news</span> <span class="field">fundamentals</span></dd></div><div class="detail"><dt>Debate rounds</dt><dd><span class="group"><span class="name">research</span><span class="field">1</span></span> <span class="group"><span class="name">risk</span><span class="field">1</span></span></dd></div><div class="detail"><dt>Data vendors</dt><dd><span class="group"><span class="name">Prices</span><span class="field">yfinance</span></span> <span class="group"><span class="name">Indicators</span><span class="field">yfinance</span></span> <span class="group"><span class="name">Fundamentals</span><span class="field">sec_edgar</span> <span class="then">→</span> <span class="field">yfinance</span></span> <span class="group"><span class="name">News</span><span class="field">yfinance</span></span> <span class="group"><span class="name">Macro</span><span class="field">fred</span></span> <span class="group"><span class="name">Prediction markets</span><span class="field">polymarket</span></span></dd></div><div class="detail"><dt>Version</dt><dd>TradingAgents 0.6.0</dd></div></dl>
+</header>
+<nav class="contents" aria-label="Sections"><ul><li><a href="#s1"><span class="num">I</span> <span class="label">Analyst Team Reports</span></a><ul><li><a href="#s1-1"><span class="bar"></span> <span class="label">Market Analyst</span></a></li><li><a href="#s1-2"><span class="bar"></span> <span class="label">Sentiment Analyst</span></a></li><li><a href="#s1-3"><span class="bar"></span> <span class="label">News Analyst</span></a></li><li><a href="#s1-4"><span class="bar"></span> <span class="label">Fundamentals Analyst</span></a></li></ul></li><li><a href="#s2"><span class="num">II</span> <span class="label">Research Team Decision</span></a><ul><li><a href="#s2-1"><span class="bar"></span> <span class="label">Bull Researcher</span></a></li><li><a href="#s2-2"><span class="bar"></span> <span class="label">Bear Researcher</span></a></li><li><a href="#s2-3"><span class="bar"></span> <span class="label">Research Manager</span></a></li></ul></li><li><a href="#s3"><span class="num">III</span> <span class="label">Trading Team Plan</span></a><ul><li><a href="#s3-1"><span class="bar"></span> <span class="label">Trader</span></a></li></ul></li><li><a href="#s4"><span class="num">IV</span> <span class="label">Risk Management Team Decision</span></a><ul><li><a href="#s4-1"><span class="bar"></span> <span class="label">Aggressive Analyst</span></a></li><li><a href="#s4-2"><span class="bar"></span> <span class="label">Conservative Analyst</span></a></li><li><a href="#s4-3"><span class="bar"></span> <span class="label">Neutral Analyst</span></a></li></ul></li><li><a href="#s5"><span class="num">V</span> <span class="label">Portfolio Manager Decision</span></a><ul><li><a href="#s5-1"><span class="bar"></span> <span class="label">Portfolio Manager</span></a></li></ul></li></ul></nav>
+<main>
+<section id="s1"><h2>I. Analyst Team Reports</h2><h3 id="s1-1">Market Analyst</h3>
+<h4>WMT 技术分析报告（分析基准日：2026-12-02）</h4>
+<h5>一、结论摘要</h5>
+<p>WMT 目前处于<strong>长期上升趋势中的短期回调</strong>。多头结构（价格 &gt; 50SMA &gt; 200SMA）在 2026-11-30 前后刚刚完成一次“金叉”，但短期动能明显转弱：价格连续 3 个交易日下跌，从 2026-11-27 收盘 133.13 回落至 2026-12-02 收盘 126.64（-4.88%），并已跌破 10 EMA（128.80）、20 日布林中轨（128.09）与 VWMA（128.58）三条短线基准，同期成交量放大。</p>
+<p>同时，在 132.3–133.9 这一区域，价格在 2026-02-13（收 133.04）、2026-05-19（收 133.88）、2026-11-25/11-27（收 131.94 / 133.13，最高 133.19 / 133.16）三次被压制，且本次上攻过程中 MACD 与 RSI 同步出现<strong>顶背离</strong>。因此当前属于“趋势仍向上、但短线动能与位置不利”的组合，<strong>不建议在此位置追多，也不构成趋势反转的做空信号</strong>。</p>
+<p><strong>Rating</strong>: Hold
+<strong>FINAL TRANSACTION PROPOSAL: HOLD</strong></p>
+<hr />
+<h5>二、数据一致性核对</h5>
+<ul>
+<li><code>get_verified_market_snapshot</code>（基准日 2026-12-02）与 <code>get_indicators</code> 输出<strong>完全一致</strong>，未发现需要标注的冲突：
+<ul>
+<li>10 EMA 128.7999 / 50 SMA 119.7498 / 200 SMA 118.7060 / RSI 51.91 / MACD 2.5069 / 布林上轨 132.7159 / 布林下轨 123.4671 / ATR 2.9005，VWMA 128.5810。</li>
+</ul>
+</li>
+<li>快照最新 OHLCV：开 127.15、高 128.75、低 126.35、收 126.64、量 32,241,200 股，与 CSV 中 2026-12-02 行一致。</li>
+<li>需注意的数据特性：CSV 中 2026-01-16 成交量为 415,144,600 股（约为常态的 15–20 倍，典型指数/期权集中换手日），2026-08-20 为 83,633,100 股，属异常放量，任何“成交量均值”类判断都应剔除或弱化这两行（VWMA 会受其一定影响）。</li>
+</ul>
+<hr />
+<h5>三、多周期趋势结构</h5>
+<p><strong>1）长期（200 SMA）：</strong> 200 SMA 报 118.71，价格高出 6.68%，长期趋势为正。但 200 SMA 近期几乎是平的（2026-11-27 为 118.755 → 2026-12-02 为 118.706，6 周区间约 118.1–118.8），说明长期均线本身尚未进入加速上行，本轮上涨是“价格在均线之上的重估”，而非均线驱动的长牛加速段。</p>
+<p><strong>2）中期（50 SMA）：</strong> 50 SMA 报 119.75，且斜率陡峭——2026-10-19 为 109.00，至 2026-12-02 已升至 119.75（约 30 个交易日抬升近 10%），每日增幅约 0.3 点。价格高出 50 SMA 5.75%，仍在安全垫内。</p>
+<p><strong>3）金叉已生成但非常“新鲜”：</strong></p>
+<ul>
+<li>2026-11-27：50 SMA 118.56 <strong>低于</strong> 200 SMA 118.76；</li>
+<li>2026-11-30：50 SMA 119.02 <strong>高于</strong> 200 SMA 118.74。
+即在 2026-11-27 至 11-30 之间完成 50/200 金叉。金叉仅 2 个交易日，历史上此类“新生金叉”常见回踩确认，需要价格站回 128 上方来验证有效性。</li>
+</ul>
+<p><strong>4）短期（10 EMA）：</strong> 10 EMA 报 128.80，并在 2026-11-30 见顶 129.71 后连续两日下移（129.28 → 128.80），这是自 2026-10-19（114.27）以来该均线首次转下。价格收于其下 1.68%，短线动能已交由空方主导。</p>
+<p><strong>趋势判定：</strong> 多周期结构 = 长期正、中期强、短期负 → 典型“上升趋势中的回调（pullback）”，而非趋势破坏。</p>
+<hr />
+<h5>四、动量分析</h5>
+<p><strong>MACD（2.51 / 信号 3.12 / 柱 -0.61）：</strong></p>
+<ul>
+<li>MACD 在 2026-11-05 见顶 4.38 后持续回落至 2.51，目前低于信号线 0.61，即为负柱状态，短线动能已翻负。</li>
+<li>MACD 仍为正值（&gt;0），说明中期动能依旧向上，属于“高位死叉”而非“零轴下方弱势”。</li>
+<li><strong>关键背离：</strong> 2026-11-04 收盘 129.17 时 MACD 为 4.26；2026-11-27 收盘 133.13（更高价）时 MACD 仅 3.49（更低值）→ 价格新高、动量未新高，标准顶背离，且随后 3 个交易日就出现 -4.88% 的兑现。</li>
+</ul>
+<p><strong>RSI（51.91）：</strong></p>
+<ul>
+<li>路径：2026-11-27 72.08（超买）→ 11-30 61.24 → 12-01 53.73 → 12-02 51.91，两个交易日完成从超买到中性的“急刹”。</li>
+<li>同步背离：2026-11-04 RSI 73.69（收 129.17）对比 11-27 RSI 72.08（收 133.13），价格更高而 RSI 更低。</li>
+<li>RSI 51.9 处于完全中性区，<strong>既不构成超卖反弹条件，也不构成超买风险</strong>，意味着下行还有空间。WMT 在 2026-05-21 放量下跌后的 RSI 一度压到 40 附近才止跌（可参照 2026-05-22 之后的横盘段），因此“RSI 回到 45–50 后横盘”是更可能的中性修复路径，而非立刻 V 型反转。</li>
+</ul>
+<hr />
+<h5>五、波动率与布林带结构</h5>
+<ul>
+<li>布林：中轨 128.09 / 上轨 132.72 / 下轨 123.47，带宽 9.25 点、约为中轨的 7.22%，属偏宽状态。</li>
+<li>收盘 126.64 位于中轨与下轨之间，%B ≈ 34%，即<strong>下半区、但远离下轨</strong>，仍属“正常回撤区间”，未给到底部反转的价格条件。</li>
+<li><strong>上轨“骑轨”后失效：</strong> 2026-11-27 收盘 133.13 高于当日上轨 132.79，属强势骑轨信号；但随后两日迅速回落至中轨下方，这是典型的“骑轨→失守”短线衰竭形态。</li>
+<li><strong>ATR（2.90）：</strong> 从 2026-10-30 的 2.42 升至 2.90（约 +20%），说明本轮拉升末端波动放大。ATR/价格 = 2.29%，日均波动约 2.9 美元，这是仓位与止损的唯一可靠标尺：
+<ul>
+<li>1×ATR 止损 ≈ 123.7；1.5×ATR ≈ 122.3；2×ATR ≈ 120.8（恰好对应 50 SMA 119.75 上方）。</li>
+</ul>
+</li>
+<li>布林下轨在 11 月快速上移（2026-11-02 的 106.69 → 12-02 的 123.47），主要是 20 日窗口滚动剔除 10 月低位所致，<strong>不能</strong>把“下轨抬升”读作真实支撑上移；真正有效的下轨支撑只有当下 123.47 这一静态读数。</li>
+</ul>
+<hr />
+<h5>六、成交量与资金分布</h5>
+<ul>
+<li>近三日下跌成交量：2026-11-30 44,142,600 股、12-01 27,928,300 股、12-02 32,241,200 股，三日均值约 34.8 百万股；对比 2026-11-03 至 12-02 共 21 个交易日粗算的日均约 25.8 百万股，<strong>下跌段量能放大约三成以上</strong>，偏向“派发式回调”，而非无量回抽。</li>
+<li><strong>VWMA 128.58 &gt; 收盘 126.64</strong>：成交量加权成本已高于现价 1.51%，说明近一月的成交重心仍在上方，短线持仓者平均处于浮亏状态，反弹至 128.1–128.8 将面临解套抛压。</li>
+<li>VWMA 自 2026-11-02 的 120.06 一路升至 128.58，与价格同步，属“量价配合的健康上升段”；问题是最近 3 日价格已跌破 VWMA，量价配合被打断。</li>
+</ul>
+<hr />
+<h5>七、关键价位（全部出自工具输出，标注日期）</h5>
+<p><strong>阻力（自下而上）</strong></p>
+<ol>
+<li><strong>128.09–128.80 密集区</strong>：布林中轨 128.09（12-02）+ VWMA 128.58（12-02）+ 10 EMA 128.80（12-02）。这是“短线多空分水岭”，收复即代表回调结束。</li>
+<li><strong>130.03</strong>：2026-11-30 收盘（当日最高 133.00、最低 128.75）。</li>
+<li><strong>132.31–132.72</strong>：2026-11-24 收盘 132.31（最高 132.42）与布林上轨 132.72。</li>
+<li><strong>133.13–133.19</strong>：2026-11-25 最高 133.19、2026-11-27 最高 133.16 / 收盘 133.13。</li>
+<li><strong>133.88 / 134.84</strong>：2026-05-19 收盘与盘中高点；此外 2026-02-13 收盘 133.04（最高 133.80）。这一 132.3–134.8 区域已是<strong>第三次成顶</strong>，是本轮上涨最重要的天花板。</li>
+</ol>
+<p><strong>支撑（自上而下）</strong></p>
+<ol>
+<li><strong>126.35</strong>：2026-12-02 当日最低，短线最后防线。</li>
+<li><strong>125.07 / 124.55</strong>：2026-11-18 最低 125.07、2026-11-03 最低 124.55。</li>
+<li><strong>123.03–123.47 关键中枢</strong>：布林下轨 123.47（12-02）、2026-11-19 最低 123.27、2026-11-06 最低 123.03。三重汇合，跌破即确认回调升级。</li>
+<li><strong>119.75 / 118.71 战略支撑</strong>：50 SMA 与 200 SMA（12-02），且与“2×ATR 止损位 120.8”几乎重合，是中期多头真正的最后防线。</li>
+<li><strong>116.16</strong>：2026-10-14 收盘，若 118.7 失守则为下一参考。</li>
+</ol>
+<hr />
+<h5>八、情景与可执行计划</h5>
+<p><strong>情景 A（基准，概率偏高）：区间修复后再上攻</strong></p>
+<ul>
+<li>触发：价格在 123.5–126.4 区间止跌（出现放量长下影或 RSI 在 45–50 走平），随后重新收复 128.1–128.8（中轨+VWMA+10EMA）密集区。</li>
+<li>行动：等待收复 128.8 收盘确认后分批建多；止损放在入场价下方 1.5×ATR（约 4.3–4.5 美元），或放在 123.03（11-06 低点）下方；第一目标 132.3–132.7，第二目标 133.9（5 月高点区）。</li>
+<li>理由：50 SMA 陡升、金叉新成、200 SMA 未破，趋势层级均支持“回调买入”。</li>
+</ul>
+<p><strong>情景 B（回调加深）：测试 50/200 SMA 汇合带</strong></p>
+<ul>
+<li>触发：日收盘跌破 123.03（并伴随 35 百万股以上量能），MACD 进一步向零轴靠拢。</li>
+<li>行动：现有仓位可在 123.0 下方做部分减仓；新多单从“128.8 确认”改为“119.8–120.8 分批承接”，止损 118.0 以下（对应 200 SMA 118.71 破位）。</li>
+<li>理由：2×ATR（120.84）与 50 SMA（119.75）重合，属于高胜率风险回报区；同时 ATR 已升至 2.90，必须相应缩小仓位（按 2.29% 日均波动计，同样风险预算下仓位应比 10 月底减少约两成）。</li>
+</ul>
+<p><strong>情景 C（趋势转弱）：跌破 118.7 且 50 SMA 转平</strong></p>
+<ul>
+<li>触发：收盘连续位于 200 SMA 118.71 之下，同时 MACD 柱持续为负并下穿零轴。</li>
+<li>行动：本轮“金叉”作废，转为中性/防守，等待 116.16 甚至更低区域再评估。</li>
+</ul>
+<p>**不做的三件事：**①不在 126–128 之间追多（位于中轨下方、VWMA 上方抛压带）；②不因 RSI 51.9 就认为“超卖可抄底”；③不因为“金叉”就忽视 132.3–134.8 三次成顶的事实。</p>
+<hr />
+<h5>九、指标选择理由（8 项，互补不冗余）</h5>
+<ol>
+<li><strong>close_200_sma</strong>：判定长期趋势与 50/200 金叉有效性（118.71，价格在其上 6.68%）。</li>
+<li><strong>close_50_sma</strong>：中期动态支撑与斜率（119.75，斜率陡峭，是“回调买点”的核心参考）。</li>
+<li><strong>close_10_ema</strong>：捕捉短线动能拐点（128.80，刚转为下行，构成第一道阻力）。</li>
+<li><strong>macd</strong>：中期动量与背离识别（2.51 &lt; 信号 3.12，负柱 0.61；11-04 至 11-27 顶背离）。</li>
+<li><strong>rsi</strong>：超买/超卖与背离（72.08 → 51.91 的快速降温，判断“回调未结束”）。</li>
+<li><strong>boll_ub（132.72）</strong>：识别骑轨与衰竭（11-27 收盘 133.13 曾高于上轨）。</li>
+<li><strong>boll_lb（123.47）</strong>：给出可视化的下行目标带，与 123.03/123.27 形成集群。</li>
+<li><strong>atr（2.90）</strong>：唯一可靠的止损与仓位尺度（1.5×ATR≈4.35，2×ATR≈5.80）。</li>
+</ol>
+<ul>
+<li>补充参考（不计入核心 8 项）：<strong>vwma 128.58</strong>，用于验证“量价配合是否断裂”——目前价格已跌破该线，属警示信号。</li>
+</ul>
+<p>未选择 stochrsi/额外动量震荡器以避免与 RSI 冗余；未选 macds/macdh 单独调用，因为快照已给出信号线与柱值，重复取数无增量信息。</p>
+<hr />
+<h5>十、关键数据汇总表</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>指标/价位</th>
+<th style="text-align:right">2026-12-02 数值</th>
+<th style="text-align:right">相对收盘 126.64</th>
+<th>信号解读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>价格</td>
+<td>收盘 / 开 / 高 / 低</td>
+<td style="text-align:right">126.64 / 127.15 / 128.75 / 126.35</td>
+<td style="text-align:right">—</td>
+<td>收在日内低点附近，短线仍偏弱</td>
+</tr>
+<tr>
+<td>价格</td>
+<td>成交量</td>
+<td style="text-align:right">32,241,200</td>
+<td style="text-align:right">高于 11 月均值（约 25.8M）</td>
+<td>下跌伴随放量，偏派发</td>
+</tr>
+<tr>
+<td>短期均线</td>
+<td>close_10_ema</td>
+<td style="text-align:right">128.80</td>
+<td style="text-align:right">-1.68%</td>
+<td>已转下，第一道阻力</td>
+</tr>
+<tr>
+<td>中期均线</td>
+<td>close_50_sma</td>
+<td style="text-align:right">119.75</td>
+<td style="text-align:right">+5.75%</td>
+<td>陡升，中期支撑</td>
+</tr>
+<tr>
+<td>长期均线</td>
+<td>close_200_sma</td>
+<td style="text-align:right">118.71</td>
+<td style="text-align:right">+6.68%</td>
+<td>走平，长期趋势仍正</td>
+</tr>
+<tr>
+<td>均线交叉</td>
+<td>50 SMA − 200 SMA</td>
+<td style="text-align:right">+1.04 点</td>
+<td style="text-align:right">—</td>
+<td>11-27 至 11-30 之间完成金叉（新鲜）</td>
+</tr>
+<tr>
+<td>动量</td>
+<td>macd / macds / macdh</td>
+<td style="text-align:right">2.51 / 3.12 / -0.61</td>
+<td style="text-align:right">—</td>
+<td>高位死叉、柱转负，但仍在零轴上方</td>
+</tr>
+<tr>
+<td>动量</td>
+<td>rsi</td>
+<td style="text-align:right">51.91</td>
+<td style="text-align:right">—</td>
+<td>由 72.08（11-27）急降至中性，未超卖</td>
+</tr>
+<tr>
+<td>波动</td>
+<td>boll（中轨）</td>
+<td style="text-align:right">128.09</td>
+<td style="text-align:right">-1.13%</td>
+<td>已失守，短线分水岭</td>
+</tr>
+<tr>
+<td>波动</td>
+<td>boll_ub</td>
+<td style="text-align:right">132.72</td>
+<td style="text-align:right">+4.80%</td>
+<td>11-27 曾骑轨后失败</td>
+</tr>
+<tr>
+<td>波动</td>
+<td>boll_lb</td>
+<td style="text-align:right">123.47</td>
+<td style="text-align:right">-2.50%</td>
+<td>与 123.03/123.27 形成支撑集群</td>
+</tr>
+<tr>
+<td>波动</td>
+<td>atr</td>
+<td style="text-align:right">2.90（占价 2.29%）</td>
+<td style="text-align:right">—</td>
+<td>波动放大，需缩小仓位</td>
+</tr>
+<tr>
+<td>量价</td>
+<td>vwma（补充参考）</td>
+<td style="text-align:right">128.58</td>
+<td style="text-align:right">-1.51%</td>
+<td>量价配合断裂，上方存在解套抛压</td>
+</tr>
+<tr>
+<td>阻力 R1</td>
+<td>128.1–128.8</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">+1.2%~+1.7%</td>
+<td>中轨+VWMA+10EMA 密集区</td>
+</tr>
+<tr>
+<td>阻力 R2</td>
+<td>130.03</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">+2.68%</td>
+<td>11-30 收盘</td>
+</tr>
+<tr>
+<td>阻力 R3</td>
+<td>132.31–132.72</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">+4.5%~+4.8%</td>
+<td>11-24 收盘 / 布林上轨</td>
+</tr>
+<tr>
+<td>阻力 R4</td>
+<td>133.13–134.84</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">+5.1%~+6.5%</td>
+<td>2026-02-13 / 05-19 / 11-25–27 三次成顶</td>
+</tr>
+<tr>
+<td>支撑 S1</td>
+<td>126.35</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">-0.23%</td>
+<td>12-02 当日最低</td>
+</tr>
+<tr>
+<td>支撑 S2</td>
+<td>124.55–125.07</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">-1.2%~-1.7%</td>
+<td>11-03 / 11-18 低点</td>
+</tr>
+<tr>
+<td>支撑 S3</td>
+<td>123.03–123.47</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">-2.5%~-2.9%</td>
+<td>布林下轨 + 11-06 / 11-19 低点</td>
+</tr>
+<tr>
+<td>支撑 S4</td>
+<td>118.71–119.75</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">-5.4%~-6.3%</td>
+<td>50/200 SMA 汇合，≈2×ATR 止损位</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>操作倾向：</strong> 持仓者继续持有，但在 128.1–128.8 反弹带可考虑部分止盈/减仓；新建仓位只在“123.0–126.4 止跌”或“收复 128.8”两种情形下单，止损用 1.5×ATR（≈4.4 美元）或结构位 123.03，风险回报向 132.3–133.9 倾斜。跌破 123.03 则下调至 119.8–120.8 再行承接；跌破 118.71 则金叉作废、转为防守。</p>
+<p><strong>Rating</strong>: Hold
+<strong>FINAL TRANSACTION PROPOSAL: HOLD</strong></p>
+<h3 id="s1-2">Sentiment Analyst</h3>
+<p><strong>Overall Sentiment:</strong> <strong>Mildly Bullish</strong> (Score: 6.1/10)
+<strong>Confidence:</strong> Low</p>
+<h4>WMT 情绪报告（2026-11-25 至 2026-12-02）</h4>
+<h5>一、数据源逐一拆解</h5>
+<h6>1. 新闻端（Yahoo Finance，7 日，19 条相关/半相关条目）——制度建设性偏多，节奏慢但方向清晰</h6>
+<p><strong>核心正向框架（占多数）：</strong></p>
+<ul>
+<li><strong>防御性轮动 + 假日动能</strong>：Simply Wall St. 明确指出 WMT 是&quot;资金向防御性必需消费轮动&quot;的受益标的，给出 30 日回报 +11.09%、90 日 +27.99%、1 年总股东回报 +20.40%、最新股价 US$131.94，并直接以&quot;可能被低估 15%&quot;为标题结论。这是本周期最强的一条机构叙事。</li>
+<li><strong>假日销售赢家身份被点名</strong>：Barron's《Abercrombie, Walmart, and Other Black Friday Winners》确认黑五线上线下消费均增长，WMT 被列入赢家名单；TheStreet 报道 WMT/AMZN/COST 同步开启 Cyber Monday 大促。即 WMT 在一年中最重要的销售窗口被媒体归入&quot;胜者&quot;一侧。</li>
+<li><strong>Q3 业绩后动量延续</strong>：Zacks 指出 WMT 自 Q3 财报（增长稳健 + 上调指引）以来上涨 3.6%。</li>
+<li><strong>相对强弱的横向对比结论</strong>：Investing.com《Target vs Walmart holiday outlook》明确&quot;进入假日季，WMT 提供更强的防御性设置，TGT 提供更强的复苏设置&quot;——机构在防御/复苏两种风格中把 WMT 定位为&quot;稳&quot;的一端。</li>
+<li><strong>AI 商业化的先手优势</strong>：TIKR 两篇报道均强调 Walmart <strong>已经</strong>允许 Meta 的 Muse AI 代理在其黑五促销中下单，而 Amazon 两个月前曾封堵 Muse、目前才在谈判中。这是&quot;WMT 在 AI agent 购物渠道上先行一步&quot;的具体事件，含金量高于一般评论。</li>
+<li><strong>税改/消费补贴的宏观顺风</strong>：Simply Wall St. 提到扩大儿童税收抵免、ACA 补贴、低收入减税等政策讨论会直接增加消费者可支配现金，WMT 被列为受益股之一（政策尚属&quot;讨论&quot;层面，非既成事实）。</li>
+<li><strong>运营与产能投入</strong>：墨西哥&quot;下一代门店&quot;改造重开；与 Symbotic 合作的店内履约系统（SymMicro）首批站点 2027 年 1 月上线——中期效率与自动化叙事。</li>
+</ul>
+<p><strong>核心负向/审慎框架（少数但不可忽略）：</strong></p>
+<ul>
+<li><strong>利润率质疑</strong>：Trefis《What Would Thinner Margins Do To Walmart Stock?》直指利润率走薄对估值的杀伤，属于典型的&quot;多头逻辑反证&quot;型文章。</li>
+<li><strong>估值与成本压力</strong>：Zacks 同一篇里也提示&quot;溢价估值与成本压力需要谨慎&quot;。</li>
+<li><strong>竞争与费用战</strong>：WSJ 报道 DoorDash、Uber Eats <strong>以及 Walmart</strong> 在餐饮外卖上互相免配送费、打包订阅、扩权益——即 WMT 需要以让利换流量，与&quot;利润率走薄&quot;形成呼应。</li>
+<li><strong>监管/诉讼噪音</strong>：StockTwits 引用 Open Class Actions 提及 1 亿美元 Spark 司机和解（7900 万美元直接赔付、无需申报表）——金额对 WMT 体量不重大，但属负面合规尾部。</li>
+</ul>
+<p>新闻端结论：<strong>方向偏多、偏结构性（防御 + 假日 + AI 渠道先手 + 自动化），但空头论据集中在&quot;估值溢价 + 利润率&quot;这一条主线上，且这条主线正好是机构最在意的部分。</strong></p>
+<h6>2. StockTwits（25 条最新消息，5  bullish / 0 bearish / 20 无标签）——表面看多，实质是&quot;低信念 + 横盘烦躁&quot;</h6>
+<ul>
+<li><strong>标签比例</strong>：20% 看多、0% 看空、80% 无标签。按最佳实践，25 条样本属小样本，且 0 条看空标签意味着&quot;没人愿意正式表态看空&quot;，但这不等于看多共识——多数人根本没表态。</li>
+<li><strong>真正带方向的看多帖（5 条）</strong>：
+<ul>
+<li>@7percent（2 条）：&quot;gap fill 是 129.84&quot;；&quot;站上 128（200 日线）阻力，今天的价格行为更像下影线，预期防御性名字明天反弹&quot;——技术面看多，逻辑是&quot;科技股走弱 → 防御回流&quot;。</li>
+<li>@VegasRenegade：&quot;黄金交叉看起来看多！在科技股恢复前可能需要一些防御&quot;——同样是防御轮动逻辑。</li>
+<li>@techStockMaster：拿 P/E 对比，认为 WMT 48 倍 P/E 而 AMZN 21 倍，&quot;Amazon 应该翻倍&quot;——这条表面挂在 $WMT 下，实际是<strong>唱多 AMZN、暗贬 WMT 估值</strong>，应计为对 WMT 估值不利的证据而非看多。</li>
+<li>@VentureBack：&quot;Walmart 和 Amazon 竞购 VKTX，200 亿？我要 280 亿&quot;——明显是段子/玩梗，不具备信号价值，且与 WMT 业务无关。</li>
+</ul>
+</li>
+<li><strong>明确偏空的技术观点（未打标签但方向清晰）</strong>：
+<ul>
+<li>@neillson01：&quot;Bleeding to $120 imminently&quot;（即将跌向 120）。</li>
+<li>@prototyper：&quot;waiting for gap fill at 114-115 area&quot;（等回补 114–115 缺口）。</li>
+<li>@PredictionFLO1：&quot;这些防御股的估值已经失控……我们捅破一个泡沫又制造了另一个&quot;——直接质疑防御股（含 WMT/COST/KO）估值。</li>
+</ul>
+</li>
+<li><strong>情绪化/无信息帖密度高</strong>：@69daytrader 一人贡献 5–6 条（&quot;Damn looked good hour ago&quot;、&quot;Amazing green&quot;、&quot;128.5 需要有力度地突破&quot;、&quot;Red damn&quot;），典型日内横盘焦躁；@Ham99 表示&quot;已在此获利了结，70% 收益&quot;——<strong>获利了结盘出现</strong>是一个微妙信号。</li>
+<li><strong>注意价格口径冲突</strong>：新闻端给的最新价是 US$131.94，而 StockTwits 讨论的阻力位是 128/128.5、缺口回补 129.84，且有人等 114–115。这说明①部分帖子早于本周行情，②或价格口径不同（盘中/复权），总之<strong>社交端的价格锚低于新闻端给出的最新价</strong>，其技术结论不能直接搬到今天的价位上用。</li>
+</ul>
+<p>StockTwits 结论：<strong>标签口径&quot;看多 20% / 看空 0%&quot;极具误导性；剔除玩梗与刷屏后，实际是&quot;看多技术派（防御轮动） vs 看空技术派（等回补缺口/估值泡沫）+ 大量横盘抱怨&quot;的三方拉锯，净方向轻微偏多，但信念极低。</strong></p>
+<h6>3. Reddit（r/wallstreetbets、r/stocks、r/investing）——<strong>数据缺失</strong></h6>
+<p>抓取失败（fetch failed），返回占位符。<strong>这不代表&quot;没有讨论&quot;，而是我们没有看到讨论</strong>。r/stocks 与 r/investing 通常是 WMT 这类大盘防御股的基本面讨论主场，其缺失意味着本报告缺少&quot;散户长线资金怎么看估值与利润率&quot;这一层证据，是本次判断的最主要盲区。</p>
+<h5>二、跨源背离与一致性</h5>
+<p><strong>一致之处（增强信号可信度）：</strong></p>
+<ol>
+<li><strong>&quot;防御轮动&quot;是唯一贯穿新闻与社交的主题</strong>：新闻（Simply Wall St. 明确写 rotation into defensive consumer staples；Investing.com 的防御 vs 复苏对比）与 StockTwits（@VegasRenegade、@7percent 都以&quot;科技走弱→买防御&quot;为交易理由，@Buttered_Lobstah 也说&quot;转向防御性操作&quot;）完全同频。这是本周期<strong>主导叙事</strong>。</li>
+<li><strong>假日季赢家定位双方都认可</strong>：新闻有 Barron's 黑五赢家 + Cyber Monday 大促；社交端虽无直接讨论销售数据，但整体氛围没有出现&quot;促销乏力&quot;类抱怨。</li>
+</ol>
+<p><strong>背离之处（需重点标注）：</strong></p>
+<ol>
+<li><strong>估值分歧</strong>：新闻端把&quot;溢价估值 + 利润率走薄&quot;（Trefis、Zacks）作为附注式风险；社交端则把它抬成主线之一（@techStockMaster 的 48x P/E 对比、@PredictionFLO1 的&quot;防御股泡沫&quot;）。<strong>同一事实（估值贵）在机构口径是&quot;需要谨慎&quot;，在散户口径是&quot;泡沫&quot;——散户的风险感知更极端，但方向一致。</strong></li>
+<li><strong>短线方向背离</strong>：新闻框架是 30 日 +11.09%、90 日 +27.99% 的动量延续；社交端却集中出现&quot;跌向 120&quot;、&quot;等 114–115 缺口&quot;、&quot;获利了结 70%&quot;这类<strong>动量衰竭语言</strong>。即：机构在描述已经发生的涨幅，散户在赌涨幅的回吐。这通常意味着<strong>短期进入消化/横盘阶段</strong>，而非趋势反转。</li>
+<li><strong>无看空标签 vs 大量看空言论</strong>：0 条 Bearish 标签与至少 3 条明确的看空/质疑内容并存——说明该样本的标签分类严重不充分，不能按 20%/0% 直接读成&quot;强多&quot;。</li>
+</ol>
+<h5>三、主导叙事主题（按强度排序）</h5>
+<ol>
+<li><strong>防御性轮动 / 科技→必需消费的风格切换</strong>（贯穿全部可用源，最强）；</li>
+<li><strong>假日销售季 WMT 属于结构性赢家</strong>（黑五/网一，机构口径）；</li>
+<li><strong>估值溢价与利润率压缩的张力</strong>（机构列为风险，散户升级为&quot;泡沫&quot;论）；</li>
+<li><strong>AI 购物代理渠道（Meta Muse）的先手与生态位</strong>：WMT 已开放，Amazon 仍在谈判——这是本周 WMT 相对 AMZN 的一个具体、可验证的竞争优势事件；</li>
+<li><strong>自动化与效率投资</strong>：Symbotic SymMicro 2027 年 1 月上线、墨西哥门店改造；</li>
+<li><strong>消费端政策红利预期</strong>（税收抵免/补贴扩容，属预期非事实）；</li>
+<li><strong>配送/外卖费用战</strong>（DoorDash、Uber Eats、Walmart 互免费用）——流量换利润的隐忧。</li>
+</ol>
+<h5>四、催化剂与风险</h5>
+<p><strong>催化剂（偏多）：</strong></p>
+<ul>
+<li>假日季（黑五→网一→圣诞）销售数据的后续确认，Barron's 已给出&quot;赢家&quot;初判；</li>
+<li>Q3 上调指引后的分析师目标价上修空间（Simply Wall St. 的&quot;低估 15%&quot;框架）；</li>
+<li>AI agent 购物渠道放量（Forter 数据显示网一期间 AI 代理下单量爆发、客单价超人类 2 倍）——WMT 已在 Muse 生态内，具备先发流量红利；</li>
+<li>财政/税改若落地带来低收入家庭可支配收入提升（WMT 客群高度匹配）；</li>
+<li>黄金交叉等技术形态 + 200 日线附近的争夺若被有效突破；</li>
+<li>中期：Symbotic 店内履约、墨西哥门店升级带来的效率与毛利结构性改善。</li>
+</ul>
+<p><strong>风险（偏空）：</strong></p>
+<ul>
+<li><strong>估值与利润率是最大杀点</strong>：多位分析者（Trefis、Zacks、StockTwits）指向同一处——P/E 处于高位而利润率可能走薄，任何毛利不及预期都会被放大；</li>
+<li><strong>风格反转风险</strong>：整个多头逻辑建立在&quot;科技股走弱&quot;之上。一旦科技股（周内已有 Alphabet 大涨、Ackman 看多等信号）重新走强，防御轮动资金可能快速回流，WMT 首当其冲（@PredictionFLO1 的&quot;捅破一个泡沫又制造另一个&quot;正是此意）；</li>
+<li><strong>费用战侵蚀利润</strong>：配送免运费、会员权益扩张、深度促销（Barron's 提到深度折扣影响运动品牌展望，促销环境整体偏激进）；</li>
+<li><strong>短线技术性回吐</strong>：社交端已出现&quot;跌向 120&quot;&quot;等 114–115 缺口回补&quot;&quot;70% 获利了结&quot;的声音；</li>
+<li><strong>合规尾部</strong>：Spark 司机 1 亿美元和解（金额不重大，但属负面头条）；</li>
+<li><strong>数据风险</strong>：Reddit 缺席使本次判断缺少基本面/长线散户视角的交叉验证。</li>
+</ul>
+<h5>五、关键情绪信号汇总表</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>信号</th>
+<th>方向</th>
+<th>来源</th>
+<th>支撑证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>防御性轮动受益定位</td>
+<td>看多</td>
+<td>新闻（Simply Wall St.、Investing.com）+ StockTwits（@VegasRenegade、@7percent）</td>
+<td>30 日 +11.09%、90 日 +27.99%；&quot;WMT 防御设置强于 TGT&quot;；&quot;科技走弱→买防御&quot;</td>
+</tr>
+<tr>
+<td>假日季赢家</td>
+<td>看多</td>
+<td>新闻（Barron's、TheStreet）</td>
+<td>黑五线上线下消费齐增，WMT 列入赢家；Cyber Monday 大促同步开启</td>
+</tr>
+<tr>
+<td>财报后动量</td>
+<td>看多</td>
+<td>新闻（Zacks）</td>
+<td>Q3 增长稳健 + 上调指引，财报以来 +3.6%</td>
+</tr>
+<tr>
+<td>低估论</td>
+<td>温和看多</td>
+<td>新闻（Simply Wall St.）</td>
+<td>股价 US$131.94，&quot;可能低估 15%&quot;的估值框架</td>
+</tr>
+<tr>
+<td>AI 购物渠道先手</td>
+<td>看多</td>
+<td>新闻（TIKR ×2）</td>
+<td>WMT 已允许 Meta Muse 下单黑五促销，Amazon 仍在谈判</td>
+</tr>
+<tr>
+<td>自动化/门店升级</td>
+<td>温和看多（中期）</td>
+<td>新闻（Supply Chain Dive、Retail Insight）</td>
+<td>Symbotic SymMicro 2027 年 1 月首发；墨西哥门店改造重开</td>
+</tr>
+<tr>
+<td>消费政策红利预期</td>
+<td>温和看多</td>
+<td>新闻（Simply Wall St.）</td>
+<td>儿童抵免/ACA 补贴/低收入减税讨论 → 客流与客单价</td>
+</tr>
+<tr>
+<td>估值溢价</td>
+<td>看空</td>
+<td>新闻（Trefis、Zacks）+ StockTwits（@techStockMaster、@PredictionFLO1）</td>
+<td>&quot;更薄利润率对股价意味着什么&quot;；&quot;溢价估值需谨慎&quot;；&quot;P/E 48 倍&quot;；&quot;防御股泡沫&quot;</td>
+</tr>
+<tr>
+<td>利润率/费用战压力</td>
+<td>看空</td>
+<td>新闻（WSJ、Zacks）</td>
+<td>外卖免配送费与权益扩张竞赛；成本压力</td>
+</tr>
+<tr>
+<td>短线动量衰竭</td>
+<td>看空（短周期）</td>
+<td>StockTwits（@neillson01、@prototyper、@Ham99）</td>
+<td>&quot;即将跌向 120&quot;；&quot;等 114–115 缺口&quot;；&quot;已获利了结，70% 收益&quot;</td>
+</tr>
+<tr>
+<td>技术形态</td>
+<td>温和看多</td>
+<td>StockTwits（@7percent、@VegasRenegade）</td>
+<td>站上 128（200 日线）、缺口 129.84、黄金交叉</td>
+</tr>
+<tr>
+<td>社交标签口径</td>
+<td>偏多但低信念</td>
+<td>StockTwits</td>
+<td>5 多 / 0 空 / 20 无标签（25 条），玩梗与刷屏占相当比例</td>
+</tr>
+<tr>
+<td>合规事件</td>
+<td>轻微看空</td>
+<td>StockTwits（@openclassaction2）</td>
+<td>Spark 司机 1 亿美元和解（7900 万直接赔付）</td>
+</tr>
+<tr>
+<td>社区深度讨论</td>
+<td><strong>缺失</strong></td>
+<td>Reddit</td>
+<td>抓取失败（占位符），非&quot;无讨论&quot;</td>
+</tr>
+</tbody>
+</table></div>
+<h5>六、结论与置信度说明</h5>
+<p><strong>综合判断：Mildly Bullish（6.1/10）。</strong> 机构新闻口径是清晰的、有事件支撑的偏多框架（防御轮动 + 假日赢家 + AI 渠道先手 + 中期自动化），社交端标签口径无一看空、且技术派给出 200 日线与黄金交叉的看多依据；但社交端未打标签的实质内容显示出明显的<strong>短线动量衰竭与估值质疑</strong>，且多头逻辑高度依赖&quot;科技股继续走弱&quot;这一外部条件。因此定档&quot;温和偏多&quot;而非&quot;看多&quot;。</p>
+<p><strong>置信度：low。</strong> 理由：①Reddit 三个目标子版块全部返回失败占位符，三大源缺一，且缺失的恰是最适合讨论 WMT 估值与利润率长线逻辑的场域；②StockTwits 仅 25 条、其中 80% 无标签、多条为玩梗/刷屏（@69daytrader 单人 5+ 条、VKTX 竞购段子），有效样本实际不足 10 条；③社交端与技术面引用的价位（128/128.5、129.84、114–115）与新闻端给出的最新价（US$131.94）口径不一致，时间戳不可完全对齐。</p>
+<p><strong>给交易者的使用方式：</strong> 本报告是&quot;资金正在把 WMT 当作科技回调时的避险容器 + 假日赢家&quot;的情绪证据，而非价格预测。若要把该信号转为交易，需自行用基本面（毛利率、估值倍数）与技术面（本周实际价位、200 日线是否有效站稳）复核，尤其注意：一旦科技股重新走强，本报告的多头逻辑的<strong>前提</strong>会被削弱。</p>
+<p><strong>Rating</strong>: Mildly Bullish (6.1/10), confidence: low</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>HOLD</strong></p>
+<h3 id="s1-3">News Analyst</h3>
+<h4>WMT（Walmart Inc.）新闻与宏观研究报告</h4>
+<p><strong>研究时点：2026-12-02｜窗口：2026-11-18 至 2026-12-02（重点 11-25 至 12-02）</strong></p>
+<hr />
+<h5>一、核心结论（先讲交易含义）</h5>
+<ol>
+<li><strong>WMT 目前是&quot;防御性轮动 + 假日季动量&quot;的双重受益标的</strong>：过去 30 个交易日 +11.09%、90 个交易日 +27.99%，最新价 <strong>US$131.94</strong>，1 年总回报 +20.40%。季度内涨幅远大于年度涨幅，说明<strong>近三个月的资金流入是加速的、而非缓慢抬升</strong>——这是典型&quot;被动防御买盘 + 假日季主题&quot;叠加的资金行为，而非单纯基本面重估。</li>
+<li><strong>Q3 财报（11 月中）后股价 +3.6%，且公司上调指引</strong>，但市场同时开始质疑&quot;溢价估值 + 成本压力&quot;（Zacks 明确指出 warrant caution）。这意味着<strong>多头逻辑已从&quot;业绩超预期&quot;切换到&quot;估值能否被消化&quot;</strong>。</li>
+<li><strong>最重要的新信息是负面边际的利润率线索</strong>：TheStreet 报道 WMT 在黑色星期五前<strong>取消了数千项折扣</strong>（&quot;holiday price increases&quot;），Trefis 同日专文讨论&quot;利润率变薄对 WMT 股价的影响&quot;。这说明公司在<strong>用价格（而非销量）护利润率</strong>——短期利好毛利，但可持续性有限，且若消费者对涨价敏感，会成为客流与市场份额的拐点风险。</li>
+<li><strong>AI 商业（agentic commerce）是 WMT 被低估的期权价值</strong>：WMT 是<strong>第一家允许 Meta Muse AI 代理直接下单购买</strong>的大型零售商（先于亚马逊，亚马逊当时仍在封堵 Muse、后转为谈判）。Forter 数据显示网络周 AI 代理订单量同比 113 倍、单笔金额为人类 2 倍以上。WMT 在&quot;AI 代理购物入口&quot;上的先发位置，是当前卖方叙事中最新、也最少被定价的一条线。</li>
+<li><strong>结论：评级 Buy，但必须分批建仓</strong>。理由不是便宜（不便宜），而是<strong>在增长减速 + 防御轮动的宏观组合里，WMT 是资金&quot;不得不去&quot;的地方</strong>；同时 $131.94 已处于 90 日大涨 28% 之后，追高的风险回报不佳。</li>
+</ol>
+<hr />
+<h5>二、公司层面：本周（11-25 至 12-02）关键动态</h5>
+<h6>1) 假日季表现：明确的赢家</h6>
+<ul>
+<li><strong>Barron's 将 WMT 列入&quot;黑色星期五赢家&quot;</strong>（与 Abercrombie 并列），指出线上与线下客流均上升；同时点名 Dick's、Urban Outfitters 等&quot;黑色星期五繁荣下的零售输家&quot;——<strong>零售内部的分化正在加大，赢家集中在价值定位 + 食品杂货</strong>。</li>
+<li><strong>MediaPost</strong>：&quot;Walmart Wins On Black Friday, Leans In On Grocery&quot;——杂货（grocery）是本次假日季的流量引擎，也是 WMT 相对 TGT 的核心结构优势。</li>
+<li><strong>Investing.com 的 TGT vs WMT 对比</strong>给出清晰判断：<strong>WMT = 更强的防御性配置，TGT = 更强的复苏弹性配置</strong>。在增长不确定时，资金选择 WMT。</li>
+<li>行业侧验证：<strong>Klarna 11 月购物季 GMV 同比 +32%</strong>（先买后付渗透继续上升），说明消费并未崩塌，而是<strong>向&quot;价值 + 灵活性支付&quot;集中</strong>——正中 WMT 客群。</li>
+</ul>
+<h6>2) 利润率与定价策略：本周最重要的风险信号</h6>
+<ul>
+<li><strong>TheStreet</strong>：WMT 在黑色星期五前<strong>悄悄取消了数千项折扣</strong>，专家警告&quot;这种做法的容忍度有时限&quot;。这是<strong>用提价替代促销</strong>的典型操作，短期毛利改善，但会侵蚀&quot;天天低价（EDLP）&quot;的品牌资产。</li>
+<li><strong>Trefis</strong>（12-02）：专文《What Would Thinner Margins Do To Walmart Stock?》——市场已在主动为&quot;利润率压缩情形&quot;定价。</li>
+<li><strong>解读</strong>：Q3 上调指引的部分质量来自毛利而非纯销量。若 12 月客流数据（Placer.ai/信用卡数据）显示涨价带来客流流失，估值溢价将首先被修正。</li>
+</ul>
+<h6>3) AI 商业与数字化：结构性期权</h6>
+<ul>
+<li><strong>Simply Wall St.</strong>：WMT 与 <strong>Meta Muse</strong> 合作，支持通过对话式代理<strong>直接完成购买</strong>；同时与 <strong>FabFitFun</strong> 合作，在约 <strong>3,000 家门店</strong>上线限量美妆礼盒（FabFitFun 首次走出订阅渠道进入线下零售）。</li>
+<li><strong>TIKR</strong>：亚马逊两个月前封堵 Muse，现已转为谈判；<strong>&quot;Walmart already did&quot;</strong>——WMT 在代理商业的开放度上抢了先手。</li>
+<li><strong>Grok</strong> 占 AI 代理订单 24%、<strong>Muse 占 51%</strong>——代理入口高度集中，而 WMT 是 Muse 生态内已打通交易的头部零售商。这是<strong>流量成本结构性下降</strong>的长期逻辑。</li>
+<li>风险对称：AI 代理比价能力极强，会进一步压缩零售商品毛利，<strong>代理商业对&quot;低价者&quot;是放大器，对&quot;高价者&quot;是绞索</strong>，利好 WMT 但也压低全行业毛利中枢。</li>
+</ul>
+<h6>4) 供应链自动化：2027 年落地的确定性事件</h6>
+<ul>
+<li><strong>Supply Chain Dive</strong>：WMT 门店内 <strong>Symbotic 微履约系统（SymMicro）首个站点将于 2027 年 1 月上线</strong>，用于电商订单履约。这是&quot;门店即前置仓&quot;的关键拼图，对<strong>电商履约成本/单均毛利</strong>是中期正面变量，2027 起才会体现。</li>
+</ul>
+<h6>5) 国际业务</h6>
+<ul>
+<li><strong>Retail Insight Network</strong>：WMT 在<strong>墨西哥重开新一代门店业态</strong>，配套科技、门店改造与供应链投入。Walmex 是集团增长与汇率敞口（MXN）的重要来源，需关注美元走强对其折算的拖累。</li>
+</ul>
+<h6>6) 新业务摩擦</h6>
+<ul>
+<li><strong>WSJ</strong>：DoorDash、Uber Eats 乃至 Walmart 都在以免配送费、捆绑、会员权益争夺&quot;平价晚餐配送&quot;。WMT 的配送业务处于<strong>补贴竞争</strong>阶段，短期是费用项而非利润项。</li>
+</ul>
+<hr />
+<h5>三、资金流与市场情绪（可量化的边际买盘）</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>信号</th>
+<th>数据</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ETF 被动流入</td>
+<td><strong>11-23：XLP（必需消费 SPDR）买入 WMT + COST，合计投入 $2.666 亿，33 个持仓全部加仓、零卖出</strong></td>
+<td>板块级被动资金在系统性加配必需消费</td>
+</tr>
+<tr>
+<td>个股 ETF 流入</td>
+<td><strong>11-19：38 只 ETF 净买入 WMT 约 $4,010 万</strong></td>
+<td>流入持续但规模属常规再平衡级别</td>
+</tr>
+<tr>
+<td>相对表现</td>
+<td><strong>今秋以来医疗保健 + 必需消费跑赢科技约 20 个百分点</strong>（Trefis，并指出历史上类似情形出现在 2000 与 2008）</td>
+<td>轮动级别不小，是本轮 WMT 上涨的主因，而非个股 alpha</td>
+</tr>
+<tr>
+<td>分析师/媒体立场</td>
+<td>Zacks：Q3 后 +3.6%，&quot;溢价估值与成本压力 warrant caution&quot;</td>
+<td>卖方趋于中性偏多，上行空间被估值吸收</td>
+</tr>
+<tr>
+<td>估值判断</td>
+<td>Simply Wall St.：<strong>DCF 口径下约低估 15%</strong></td>
+<td>属单一模型结论，仅作参考，不构成安全边际证据</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>关键判断：<strong>本轮上涨的驱动是&quot;板块配置&quot;，不是&quot;公司超预期&quot;</strong>。板块配置的持续性取决于宏观（增长/利率），而非 WMT 自身执行——这是持仓风险的主要来源。</p>
+</blockquote>
+<hr />
+<h5>四、宏观背景（含数据可用性声明）</h5>
+<p>⚠️ <strong>数据可用性说明（重要）</strong>：本次研究中 <code>get_macro_indicators</code>（FRED）<strong>全部调用失败</strong>，返回&quot;FRED_API_KEY 环境变量未设置&quot;；<code>get_prediction_markets</code>（Polymarket）亦<strong>明确拒绝提供 2026-12-02 时点数据</strong>（因其只提供实时赔率、无历史快照，提供将构成前视偏差）。因此<strong>本节的宏观判断仅基于新闻文本，未使用任何 CPI / 核心 PCE / 失业率 / 联邦基金利率 / 10 年美债 / 收益率曲线的具体数值</strong>。为避免误导，我不引用任何未经工具验证的宏观数字。</p>
+<p>基于可得新闻的宏观读数：</p>
+<ul>
+<li><strong>风险偏好处于&quot;温和转暖但不均衡&quot;状态</strong>：道指录得<strong>连续第七个交易日上涨</strong>（WSJ）；12-02 前后&quot;波动率下降，小盘股与芯片股领涨&quot;（CNW Group）。指数层面偏多，但<strong>领涨结构是防御（消费必需、医疗）+ 高波动（AI/芯片）并存</strong>，典型的&quot;晚周期&quot;形态。</li>
+<li><strong>利率预期存在方向性矛盾（需重点跟踪）</strong>：BeInCrypto 标题提到&quot;<strong>12 月 9 日美联储加息（Fed Rate Hike）<strong>对加密、黄金与股票的流动性影响&quot;。⚠️ 此为</strong>单一来源标题、存在表述噪声可能</strong>（可能与降息/表态混淆），我无法用工具交叉验证。但它至少提示：<strong>市场对 12 月 9 日 FOMC 的定价并非单向宽松</strong>。若真有紧缩倾向，会对&quot;高倍数防御股&quot;（WMT 当前估值并不便宜）形成压制。</li>
+<li><strong>贵金属走强</strong>：Barron's/Motley Fool 报道黄金、白银上涨并讨论&quot;是否为看涨转折点&quot;，另有 Kiyosaki 类&quot;雷曼式崩盘&quot;警告（低信噪比）。贵金属走强 + &quot;长期债券优于股票&quot;的讨论（Barchart），共同指向<strong>部分资金在增加防御/对冲权重</strong>——这既支撑 WMT，也意味着一旦风险偏好回升，WMT 会面临资金回流成长的流出压力。</li>
+<li><strong>财政/税收政策是消费端的正面变量</strong>：Simply Wall St. 指出<strong>扩大儿童税收抵免、更慷慨的 ACA 补贴、低收入减税</strong>的讨论直接增加家庭可支配现金，并<strong>明确把 WMT 列为受益标的</strong>。这是 2027 年同店销售的上行风险，但落地时点与幅度均未确定。</li>
+<li><strong>劳动力/薪资</strong>：仅见&quot;AI 参与加薪决策&quot;类软新闻，无硬数据，不作推论。</li>
+</ul>
+<hr />
+<h5>五、交易含义与关键观察点</h5>
+<p><strong>多头逻辑（为何 Buy）</strong></p>
+<ol>
+<li>增长减速环境下的<strong>必需消费/杂货份额赢家</strong>，盈利可见度最高的大市值零售商；</li>
+<li><strong>代理商业（Muse）首发零售商</strong>，是长期流量成本下降的结构性期权，市场尚未充分定价；</li>
+<li><strong>被动资金 + 防御轮动</strong>仍在净流入（XLP 单日 $2.67 亿、零卖出）；</li>
+<li>2027 年 1 月起 <strong>SymMicro 履约上线</strong>，电商单位经济改善的可见催化剂；</li>
+<li>潜在<strong>减税/补贴</strong>提升低收入家庭购买力，直接利好 WMT 客群。</li>
+</ol>
+<p><strong>空头/风险（为何要分批、不追高）</strong></p>
+<ol>
+<li><strong>90 日 +27.99% 后估值溢价</strong>，Q3 后仅 +3.6% 说明利好已大部分反映；</li>
+<li><strong>取消折扣/假日提价</strong>：短期毛利、长期客流与 EDLP 品牌资产的权衡，可持续性存疑；</li>
+<li>上涨主要来自<strong>板块配置</strong>，若宏观（利率/风险偏好）反转，流出同样迅速；</li>
+<li><strong>12 月 9 日 FOMC</strong> 存在方向性不确定（需以官方结果为准，勿依赖单一标题）；</li>
+<li>配送补贴战（DoorDash/Uber Eats）持续消耗费用；</li>
+<li>墨西哥业务面临 <strong>MXN 汇率折算</strong>风险。</li>
+</ol>
+<p><strong>日历与跟踪清单</strong></p>
+<ul>
+<li>12 月 9 日 FOMC 决议与点阵图（<strong>最高优先级</strong>）；</li>
+<li>12 月美国零售销售、密歇根消费者信心（假日季成色）；</li>
+<li>12 月下旬至 1 月的信用卡/客流数据，用于验证&quot;提价是否伤客流&quot;；</li>
+<li>2027 年 1 月 SymMicro 首站上线进度；</li>
+<li>Muse 代理在 WMT 的交易渗透率（若 Forter/类似数据继续披露）；</li>
+<li>Q4 财报（2027 年 2 月中下旬）：毛利率与电商增速的组合。</li>
+</ul>
+<p><strong>操作建议（供组合层面参考）</strong></p>
+<ul>
+<li>建仓方式：<strong>分 2–3 批</strong>，首批在现价附近小仓位，留出对 <strong>$118–122 区间</strong>（约 30 日均值回归区）的补仓空间；</li>
+<li>止损/重估触发：若 Q4 指引出现<strong>毛利率下修 + 客流负增长</strong>双重信号，或 12 月 9 日 FOMC 显示紧缩超预期，则下调至 Hold；</li>
+<li>相对交易思路：<strong>多 WMT / 空 TGT</strong>（&quot;防御 + 杂货份额&quot;对&quot;复苏期权&quot;）在本周新闻流下获得明确支撑。</li>
+</ul>
+<hr />
+<h5>六、关键信息汇总表</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>事件/数据</th>
+<th>来源</th>
+<th>对 WMT 的方向</th>
+<th>时间敏感度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股价</td>
+<td>最新 $131.94；30日 +11.09%，90日 +27.99%，1年 TSR +20.40%</td>
+<td>Simply Wall St.</td>
+<td>中性偏多（已大涨）</td>
+<td>高</td>
+</tr>
+<tr>
+<td>业绩</td>
+<td>Q3 后 +3.6%，上调指引；溢价估值+成本压力需谨慎</td>
+<td>Zacks</td>
+<td>中性</td>
+<td>高</td>
+</tr>
+<tr>
+<td>估值</td>
+<td>DCF 口径约低估 15%</td>
+<td>Simply Wall St.</td>
+<td>偏多（单一模型）</td>
+<td>中</td>
+</tr>
+<tr>
+<td>假日季</td>
+<td>列入&quot;黑五赢家&quot;，杂货驱动，客流领先</td>
+<td>Barron's / MediaPost</td>
+<td>多</td>
+<td>高</td>
+</tr>
+<tr>
+<td>竞争格局</td>
+<td>WMT=防御配置首选；TGT=复苏弹性</td>
+<td>Investing.com</td>
+<td>多（相对）</td>
+<td>中</td>
+</tr>
+<tr>
+<td><strong>利润率</strong></td>
+<td><strong>黑五前取消数千项折扣/节日提价</strong></td>
+<td><strong>TheStreet</strong></td>
+<td><strong>短多长空（风险）</strong></td>
+<td><strong>高</strong></td>
+</tr>
+<tr>
+<td><strong>利润率</strong></td>
+<td>专文讨论&quot;利润率变薄&quot;情形</td>
+<td>Trefis</td>
+<td><strong>偏空（预警）</strong></td>
+<td>高</td>
+</tr>
+<tr>
+<td>AI 商业</td>
+<td>首家支持 Meta Muse <strong>直接下单</strong>（先于亚马逊）</td>
+<td>TIKR / MarketBeat</td>
+<td>多（结构性）</td>
+<td>中</td>
+</tr>
+<tr>
+<td>AI 商业</td>
+<td>AI 代理订单量 113x；Muse 占代理订单 51%</td>
+<td>Forter / TIKR</td>
+<td>多（行业总量）</td>
+<td>中</td>
+</tr>
+<tr>
+<td>供应链</td>
+<td>SymMicro 门店微履约 <strong>2027年1月上线</strong></td>
+<td>Supply Chain Dive</td>
+<td>多（2027 起）</td>
+<td>低（远期）</td>
+</tr>
+<tr>
+<td>门店/商品</td>
+<td>FabFitFun 美妆盒进 3,000 家门店；墨西哥新业态重开</td>
+<td>Simply Wall St. / Retail Insight</td>
+<td>小幅多</td>
+<td>低</td>
+</tr>
+<tr>
+<td>新业务</td>
+<td>晚餐配送补贴战（DoorDash/Uber Eats/WMT）</td>
+<td>WSJ</td>
+<td>小幅空（费用）</td>
+<td>中</td>
+</tr>
+<tr>
+<td>资金流</td>
+<td>11-23 XLP 买入 WMT+COST $2.666 亿，零卖出</td>
+<td>GuruFocus</td>
+<td>多</td>
+<td>高</td>
+</tr>
+<tr>
+<td>资金流</td>
+<td>11-19 38 只 ETF 净买 WMT $4,010 万</td>
+<td>GuruFocus</td>
+<td>小幅多</td>
+<td>中</td>
+</tr>
+<tr>
+<td>风格轮动</td>
+<td>今秋医疗+必需消费跑赢科技约 20 个百分点（类比 2000/2008）</td>
+<td>Trefis</td>
+<td>多（但脆弱）</td>
+<td>高</td>
+</tr>
+<tr>
+<td>消费信贷</td>
+<td>Klarna 11 月购物季 GMV +32%</td>
+<td>MT Newswires</td>
+<td>多（消费韧性）</td>
+<td>中</td>
+</tr>
+<tr>
+<td>财政政策</td>
+<td>扩大儿童抵免/ACA 补贴/低收入减税讨论，WMT 列受益标的</td>
+<td>Simply Wall St.</td>
+<td>多（2027 上行风险）</td>
+<td>低</td>
+</tr>
+<tr>
+<td>宏观</td>
+<td>道指七连涨；波动率下降、小盘与芯片领涨</td>
+<td>WSJ / CNW</td>
+<td>中性（风险偏好回升=WMT 逆风）</td>
+<td>高</td>
+</tr>
+<tr>
+<td>宏观</td>
+<td>&quot;12月9日美联储加息&quot;相关报道（<strong>单一来源，未验证</strong>）</td>
+<td>BeInCrypto</td>
+<td>偏空（若属实则压制高估值防御股）</td>
+<td><strong>极高</strong></td>
+</tr>
+<tr>
+<td>宏观</td>
+<td>黄金白银走强、&quot;债券长期优于股票&quot;讨论</td>
+<td>Barron's / Barchart</td>
+<td>多（防御资金）</td>
+<td>中</td>
+</tr>
+<tr>
+<td>⚠️ 数据缺口</td>
+<td><strong>FRED 全部宏观指标不可用（无 API Key）</strong></td>
+<td>—</td>
+<td>不确定性</td>
+<td>—</td>
+</tr>
+<tr>
+<td>⚠️ 数据缺口</td>
+<td><strong>Polymarket 拒绝提供 2026-12-02 赔率（无历史快照）</strong></td>
+<td>—</td>
+<td>不确定性</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h5>七、方法与局限</h5>
+<ul>
+<li>公司新闻覆盖为 <strong>2026-11-23 至 2026-12-02</strong>（Yahoo 仅回溯至 11-23），11-10 至 11-23 的 WMT 新闻未能取回，<strong>不代表该期间无新闻</strong>；Q3 财报原始数据（营收/可比销售/毛利率指引）未直接取到，仅有二手描述。</li>
+<li>宏观面板（CPI、核心 PCE、失业率、联邦基金利率、10Y、收益率曲线）<strong>未取得任何数值</strong>，本报告未做数值化宏观推论。</li>
+<li>预测市场概率<strong>完全缺失</strong>，故本报告不含&quot;降息概率/衰退概率&quot;等隐含定价。</li>
+<li>结论强度因此被有意下调：<strong>方向判断基于新闻流与资金流，而非宏观数据验证。</strong></li>
+</ul>
+<hr />
+<p><strong>Rating</strong>: Buy</p>
+<p><strong>FINAL TRANSACTION PROPOSAL:</strong> BUY</p>
+<h3 id="s1-4">Fundamentals Analyst</h3>
+<h4>WMT（沃尔玛 Walmart Inc.）基本面深度研究报告</h4>
+<p><strong>分析基准日：2026-12-02 ｜ 数据来源：SEC EDGAR 已披露报表（仅采用 2026-12-02 及之前已公开的事实）｜ 单位：百万美元（除特别注明）</strong></p>
+<hr />
+<h5>一、结论摘要（Executive Summary）</h5>
+<ol>
+<li><strong>经营层面处于近十年最好的状态</strong>：9M FY2027（2026年2月–10月）营收 548,541，同比 <strong>+6.0%</strong>；毛利 135,676，毛利率 <strong>24.73%（+44bp）</strong>；营业利润 24,646，同比 <strong>+16.7%</strong>，营业利润率从4.08%升至<strong>4.49%</strong>——毛利率扩张与费用杠杆同时兑现。</li>
+<li><strong>但报表净利润与EPS同比下滑</strong>：9M FY2027 净利润 16,641（<strong>-5.8%</strong>），EPS 2.09（<strong>-5.4%</strong>）；最新单季 Q3 FY2027（截至2026-10-31）净利润 4,945（<strong>-19.5%</strong>），EPS 0.62（-19.5%），而同期营业利润 <strong>+16.0%</strong>。<strong>利润下滑并非经营恶化，而是上年同期存在大额非经营项（投资收益/其他收益）造成的&quot;高基数 + 本期利息与其他项负向拖累&quot;</strong>（Q3 FY2027 营业利润7,770 vs 净利4,945，线下净拖累约2,825；上年同期仅约553）。</li>
+<li><strong>真正的隐忧在现金流</strong>：9M FY2027 经营现金流 29,436（+7.2%），但资本开支 22,621（<strong>+21.4%</strong>），自由现金流仅 <strong>6,815（-22.8%）</strong>；FCF/净利润由 FY2024 的97%降至 9M FY2027 的 <strong>41%</strong>。资本开支/营收比由 FY2023 的2.78% 升至 9M FY2027 的 <strong>4.12%</strong>。</li>
+<li><strong>资产负债表在加杠杆</strong>：总资产 311,615（同比+7.9%），但股东权益仅 100,223（+4.3%），推导总负债 211,392（+9.8%），负债/资产 67.8%，<strong>权益乘数由2.86×升至3.11×</strong>；流动比率 0.81（同比0.79）。</li>
+<li><strong>估值与内部人数据在本基准日被数据源主动屏蔽</strong>（因其只提供&quot;当下&quot;口径，会引入未来信息），因此<strong>本报告不含P/E、市值、52周区间与内部人交易判断</strong>——这是本次判断的最大信息缺口。</li>
+</ol>
+<p><strong>综合评级：Hold（中性/持有）</strong>。基本面向上，但报表EPS与FCF双双走弱、杠杆抬升，且缺少估值锚，暂不宜追高；宜在&quot;营业利润增速持续 &gt; 净利增速&quot;的背离收敛、FCF拐点确认后转多。</p>
+<hr />
+<h5>二、数据可获得性与口径说明（务必先读）</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>状态</th>
+<th>影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>公司概况（名称/行业/板块/市值/P-E/52周区间）</td>
+<td><strong>被数据源withheld</strong>（该字段仅提供&quot;今日&quot;值，含2026-12-02之后的信息）</td>
+<td><strong>无法做任何相对/绝对估值判断</strong></td>
+</tr>
+<tr>
+<td>内部人交易</td>
+<td><strong>withheld</strong>（供应商只有交易发生日、无申报日，无法确认2026-12-02时是否已公开）</td>
+<td>无法判断管理层信号</td>
+</tr>
+<tr>
+<td>利润表</td>
+<td>完整，季度67列 + 年度19列</td>
+<td>但<strong>1月财年末单季（Q4）在季度表中缺失</strong>，需用年度数倒算</td>
+</tr>
+<tr>
+<td>资产负债表</td>
+<td>完整</td>
+<td><strong>&quot;Total Liabilities&quot;未被该申报人打标</strong>，本报告以&quot;总资产 − 股东权益&quot;推导</td>
+</tr>
+<tr>
+<td>现金流表</td>
+<td>完整</td>
+<td>季度列为<strong>年初至今累计</strong>（标注 6个月/9个月），非单季</td>
+</tr>
+<tr>
+<td>毛利</td>
+<td>未打标</td>
+<td>由&quot;营收 − 营业成本&quot;计算</td>
+</tr>
+<tr>
+<td>财年口径</td>
+<td><strong>财年截止1月31日</strong>：FY2026=2025年2月–2026年1月；FY2027 Q3=2026年8–10月</td>
+<td>勿与自然年混淆</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h5>三、公司概况（基于已确认身份与报表特征）</h5>
+<ul>
+<li><strong>主体</strong>：Walmart Inc.（WMT），全球最大实体零售商，美国SEC申报人（10-K/10-Q）。</li>
+<li><strong>报表特征验证身份</strong>：FY2026 营收 706,413、总资产 284,668、股东权益 99,617、经营现金流 41,565——量级与结构（负营运资本、极高资产周转率 2.59×、24%左右毛利率、4%左右营业利润率）完全符合大型全球折扣零售+批发（会员店）模式。</li>
+<li><strong>业务结构（由报表推断，非公司披露）</strong>：毛利率仅约24%、但资产周转2.6次、ROE 23%，是典型&quot;低毛利×高周转×会员/广告等高毛利业务补足&quot;的模型；近三年毛利率从23.46%（FY2023）持续修复至24.73%（9M FY2027），指向<strong>高毛利业务（会员费、广告、 marketplace/履约服务）占比提升</strong>这一结构性改善（推断，需以公司分部披露验证）。</li>
+</ul>
+<hr />
+<h5>四、长期财务历史（年度，19年跨度）</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>财年(截止1/31)</th>
+<th>营收</th>
+<th>YoY</th>
+<th>营业利润</th>
+<th>营业利润率</th>
+<th>净利润</th>
+<th>净利率</th>
+<th>摊薄EPS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2018</td>
+<td>495,761</td>
+<td>—</td>
+<td>20,437</td>
+<td>4.12%</td>
+<td>9,862</td>
+<td>1.99%</td>
+<td>3.28*</td>
+</tr>
+<tr>
+<td>FY2019</td>
+<td>510,329</td>
+<td>+2.9%</td>
+<td>21,957</td>
+<td>4.30%</td>
+<td>6,670</td>
+<td>1.31%</td>
+<td>2.26*</td>
+</tr>
+<tr>
+<td>FY2020</td>
+<td>519,926</td>
+<td>+1.9%</td>
+<td>20,568</td>
+<td>3.96%</td>
+<td>14,881</td>
+<td>2.86%</td>
+<td>5.19*</td>
+</tr>
+<tr>
+<td>FY2021</td>
+<td>555,233</td>
+<td>+6.8%</td>
+<td>22,548</td>
+<td>4.06%</td>
+<td>13,510</td>
+<td>2.43%</td>
+<td>4.75*</td>
+</tr>
+<tr>
+<td>FY2022</td>
+<td>567,762</td>
+<td>+2.3%</td>
+<td>25,942</td>
+<td>4.57%</td>
+<td>13,673</td>
+<td>2.41%</td>
+<td>1.62</td>
+</tr>
+<tr>
+<td>FY2023</td>
+<td>605,881</td>
+<td>+6.7%</td>
+<td>20,428</td>
+<td>3.37%</td>
+<td>11,680</td>
+<td>1.93%</td>
+<td>1.42</td>
+</tr>
+<tr>
+<td>FY2024</td>
+<td>642,637</td>
+<td>+6.1%</td>
+<td>27,012</td>
+<td>4.20%</td>
+<td>15,511</td>
+<td>2.41%</td>
+<td>1.91</td>
+</tr>
+<tr>
+<td>FY2025</td>
+<td>674,538</td>
+<td>+5.0%</td>
+<td>29,348</td>
+<td>4.35%</td>
+<td>19,436</td>
+<td>2.88%</td>
+<td>2.41</td>
+</tr>
+<tr>
+<td><strong>FY2026</strong></td>
+<td><strong>706,413</strong></td>
+<td><strong>+4.7%</strong></td>
+<td><strong>29,825</strong></td>
+<td><strong>4.22%</strong></td>
+<td><strong>21,893</strong></td>
+<td><strong>3.10%</strong></td>
+<td><strong>2.73</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>* FY2021及以前EPS为拆股前口径（2024年1拆3），不可直接与近期比较。</p>
+<p><strong>关键历史结论：</strong></p>
+<ul>
+<li><strong>营收</strong>：18年CAGR约3.6%；近5年（FY2021→FY2026）CAGR <strong>4.94%</strong>；近3年 <strong>5.25%</strong>，<strong>增长在加速</strong>（规模已超7,000亿美元仍能维持中个位数增长，为零售业罕见）。</li>
+<li><strong>营业利润率</strong>：FY2023 触底 <strong>3.37%</strong>（通胀+清库存+品类结构恶化），随后 FY2024 4.20% → FY2025 4.35% → FY2026 4.22% → 9M FY2027 <strong>4.49%</strong>，<strong>结构性修复已确立</strong>，为近九年最高水平区间。</li>
+<li><strong>净利润</strong>：FY2019/FY2023 两次深坑（6,670 / 11,680）后连续三年上台阶（15,511 → 19,436 → 21,893），CAGR(FY2024→FY2026) <strong>+18.8%</strong>，快于营业利润（+5.1%/年）——<strong>说明近年报表净利增速中相当部分来自营业外/投资项与税率，而非纯经营</strong>。</li>
+<li><strong>毛利</strong>：FY2023 23.46% → FY2024 23.73% → FY2025 24.13% → FY2026 <strong>24.21%</strong> → 9M FY2027 <strong>24.73%</strong>，连续四年扩张，是本轮盈利改善的第一驱动。</li>
+</ul>
+<hr />
+<h5>五、FY2026 完整财年（2025-02 至 2026-01）业绩详解</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>FY2026</th>
+<th>FY2025</th>
+<th>变动</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>营收</td>
+<td>706,413</td>
+<td>674,538</td>
+<td>+4.7%</td>
+</tr>
+<tr>
+<td>营业成本</td>
+<td>535,395</td>
+<td>511,753</td>
+<td>+4.6%</td>
+</tr>
+<tr>
+<td>毛利（计算）</td>
+<td>171,018</td>
+<td>162,785</td>
+<td>+5.1%</td>
+</tr>
+<tr>
+<td>毛利率</td>
+<td>24.21%</td>
+<td>24.13%</td>
+<td>+8bp</td>
+</tr>
+<tr>
+<td>营业利润</td>
+<td>29,825</td>
+<td>29,348</td>
+<td>+1.6%</td>
+</tr>
+<tr>
+<td>营业利润率</td>
+<td>4.22%</td>
+<td>4.35%</td>
+<td>-13bp</td>
+</tr>
+<tr>
+<td>净利润</td>
+<td>21,893</td>
+<td>19,436</td>
+<td><strong>+12.6%</strong></td>
+</tr>
+<tr>
+<td>净利率</td>
+<td>3.10%</td>
+<td>2.88%</td>
+<td>+22bp</td>
+</tr>
+<tr>
+<td>摊薄EPS</td>
+<td>2.73</td>
+<td>2.41</td>
+<td>+13.3%</td>
+</tr>
+<tr>
+<td>经营现金流</td>
+<td>41,565</td>
+<td>36,443</td>
+<td>+14.1%</td>
+</tr>
+<tr>
+<td>资本开支</td>
+<td>26,642</td>
+<td>23,783</td>
+<td><strong>+12.0%</strong></td>
+</tr>
+<tr>
+<td><strong>自由现金流</strong></td>
+<td><strong>14,923</strong></td>
+<td><strong>12,660</strong></td>
+<td><strong>+17.9%</strong></td>
+</tr>
+<tr>
+<td>总资产</td>
+<td>284,668</td>
+<td>260,823</td>
+<td>+9.1%</td>
+</tr>
+<tr>
+<td>股东权益</td>
+<td>99,617</td>
+<td>91,013</td>
+<td>+9.4%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>解读：</strong> FY2026 是&quot;营收稳、毛利改善、净利大增但营业利润几乎零增长&quot;的一年——净利+12.6% vs 营业利润+1.6%，<strong>8个百分点以上的差额来自非经营项（投资/其他收益、税率）</strong>。这为 FY2027 的&quot;净利下滑&quot;埋下高基数。</p>
+<hr />
+<h5>六、FY2027 前三季度（截至2026-10-31，最新）</h5>
+<h6>6.1 单季趋势（单位：百万美元）</h6>
+<div class="table"><table>
+<thead>
+<tr>
+<th>季度</th>
+<th>营收</th>
+<th>YoY</th>
+<th>毛利率</th>
+<th>营业利润</th>
+<th>营业利润率</th>
+<th>净利润</th>
+<th>YoY</th>
+<th>EPS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q1 FY2026 (2025-04)</td>
+<td>163,981</td>
+<td>+2.3%</td>
+<td>24.19%</td>
+<td>7,135</td>
+<td>4.35%</td>
+<td>4,487</td>
+<td>—</td>
+<td>0.56</td>
+</tr>
+<tr>
+<td>Q2 FY2026 (2025-07)</td>
+<td>175,750</td>
+<td>+4.8%</td>
+<td>24.46%</td>
+<td>7,286</td>
+<td>4.15%</td>
+<td>7,026</td>
+<td>—</td>
+<td>0.88</td>
+</tr>
+<tr>
+<td>Q3 FY2026 (2025-10)</td>
+<td>177,769</td>
+<td>+5.8%</td>
+<td>24.22%</td>
+<td>6,696</td>
+<td>3.77%</td>
+<td>6,143</td>
+<td>—</td>
+<td>0.77</td>
+</tr>
+<tr>
+<td><strong>Q1 FY2027 (2026-04)</strong></td>
+<td><strong>175,684</strong></td>
+<td><strong>+7.1%</strong></td>
+<td>24.28%</td>
+<td><strong>7,493</strong></td>
+<td><strong>4.26%</strong></td>
+<td><strong>5,330</strong></td>
+<td><strong>+18.8%</strong></td>
+<td><strong>0.67</strong></td>
+</tr>
+<tr>
+<td><strong>Q2 FY2027 (2026-07)</strong></td>
+<td><strong>186,100</strong></td>
+<td><strong>+5.9%</strong></td>
+<td>25.42%</td>
+<td><strong>9,383</strong></td>
+<td><strong>5.04%</strong></td>
+<td><strong>6,366</strong></td>
+<td><strong>-9.4%</strong></td>
+<td><strong>0.80</strong></td>
+</tr>
+<tr>
+<td><strong>Q3 FY2027 (2026-10)</strong></td>
+<td><strong>186,757</strong></td>
+<td><strong>+5.1%</strong></td>
+<td>24.50%</td>
+<td><strong>7,770</strong></td>
+<td><strong>4.16%</strong></td>
+<td><strong>4,945</strong></td>
+<td><strong>-19.5%</strong></td>
+<td><strong>0.62</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>注：Q4（1月止）季度数据在数据源中缺失，年度数已覆盖。</p>
+</blockquote>
+<h6>6.2 年初至今（9M FY2027 vs 9M FY2026）</h6>
+<div class="table"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>9M FY2027</th>
+<th>9M FY2026</th>
+<th>变动</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>营收</td>
+<td>548,541</td>
+<td>517,500</td>
+<td><strong>+6.0%</strong></td>
+</tr>
+<tr>
+<td>营业成本</td>
+<td>412,865</td>
+<td>391,780</td>
+<td>+5.4%</td>
+</tr>
+<tr>
+<td>毛利（计算）</td>
+<td>135,676</td>
+<td>125,720</td>
+<td>+7.9%</td>
+</tr>
+<tr>
+<td>毛利率</td>
+<td>24.73%</td>
+<td>24.29%</td>
+<td><strong>+44bp</strong></td>
+</tr>
+<tr>
+<td>营业利润</td>
+<td>24,646</td>
+<td>21,117</td>
+<td><strong>+16.7%</strong></td>
+</tr>
+<tr>
+<td>营业利润率</td>
+<td>4.49%</td>
+<td>4.08%</td>
+<td><strong>+41bp</strong></td>
+</tr>
+<tr>
+<td>净利润</td>
+<td>16,641</td>
+<td>17,656</td>
+<td><strong>-5.8%</strong></td>
+</tr>
+<tr>
+<td>净利率</td>
+<td>3.03%</td>
+<td>3.41%</td>
+<td>-38bp</td>
+</tr>
+<tr>
+<td>摊薄EPS</td>
+<td>2.09</td>
+<td>2.21</td>
+<td><strong>-5.4%</strong></td>
+</tr>
+<tr>
+<td>经营现金流</td>
+<td>29,436</td>
+<td>27,452</td>
+<td>+7.2%</td>
+</tr>
+<tr>
+<td>资本开支</td>
+<td>22,621</td>
+<td>18,627</td>
+<td><strong>+21.4%</strong></td>
+</tr>
+<tr>
+<td><strong>自由现金流</strong></td>
+<td><strong>6,815</strong></td>
+<td><strong>8,825</strong></td>
+<td><strong>-22.8%</strong></td>
+</tr>
+<tr>
+<td>投资活动现金流</td>
+<td>-19,030</td>
+<td>-12,661</td>
+<td>流出扩大50%</td>
+</tr>
+<tr>
+<td>融资活动现金流</td>
+<td>-7,012</td>
+<td>-9,673</td>
+<td>流出收窄27%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>核心矛盾（交易上最需盯住的一条线）：</strong></p>
+<blockquote>
+<p><strong>营业利润 +16.7% ⇄ 净利润 -5.8% ⇄ FCF -22.8%</strong>
+三者的背离说明：（a）<strong>经营质量在改善</strong>（毛利、费用杠杆双升）；（b）<strong>线下项目（净利息、其他/投资收益、汇率）在恶化</strong>，且上年同期有一次性利得构成高基数；（c）<strong>现金被资本开支吞掉</strong>——公司处于投资周期高峰。</p>
+</blockquote>
+<h6>6.3 单季度的&quot;稀释&quot;细节</h6>
+<ul>
+<li>Q2 FY2027 营业利润率 <strong>5.04%</strong>（营收186,100、营业利润9,383）为数据集内<strong>近十余年最高单季水平之一</strong>，但净利仍-9.4%，佐证线下拖累。</li>
+<li>Q3 FY2027 营业利润率4.16%（+39bp）却净利-19.5%：<strong>单季线下净拖累约2,825 vs 上年同期约553，恶化约2.3（合计口径）</strong>。这与总负债同比+9.8%所反映的<strong>利息费用上升</strong>方向一致（利息明细未在数据源中打标，属推断）。</li>
+</ul>
+<hr />
+<h5>七、现金流与资本开支（本报告最大风险点）</h5>
+<h6>7.1 年度现金流趋势</h6>
+<div class="table"><table>
+<thead>
+<tr>
+<th>财年</th>
+<th>经营现金流</th>
+<th>营收占比</th>
+<th>资本开支</th>
+<th>资本开支/营收</th>
+<th>FCF</th>
+<th>FCF/净利</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2020</td>
+<td>25,255</td>
+<td>4.86%</td>
+<td>10,705</td>
+<td>2.06%</td>
+<td>14,550</td>
+<td>98%</td>
+</tr>
+<tr>
+<td>FY2022</td>
+<td>24,181</td>
+<td>4.26%</td>
+<td>13,106</td>
+<td>2.31%</td>
+<td>11,075</td>
+<td>81%</td>
+</tr>
+<tr>
+<td>FY2023</td>
+<td>28,841</td>
+<td>4.76%</td>
+<td>16,857</td>
+<td>2.78%</td>
+<td>11,984</td>
+<td>103%</td>
+</tr>
+<tr>
+<td>FY2024</td>
+<td>35,726</td>
+<td>5.56%</td>
+<td>20,606</td>
+<td>3.21%</td>
+<td>15,120</td>
+<td>97%</td>
+</tr>
+<tr>
+<td>FY2025</td>
+<td>36,443</td>
+<td>5.40%</td>
+<td>23,783</td>
+<td>3.53%</td>
+<td>12,660</td>
+<td>65%</td>
+</tr>
+<tr>
+<td>FY2026</td>
+<td>41,565</td>
+<td><strong>5.88%</strong></td>
+<td>26,642</td>
+<td><strong>3.77%</strong></td>
+<td>14,923</td>
+<td>68%</td>
+</tr>
+<tr>
+<td><strong>9M FY2027</strong></td>
+<td><strong>29,436</strong></td>
+<td>5.37%</td>
+<td><strong>22,621</strong></td>
+<td><strong>4.12%</strong></td>
+<td><strong>6,815</strong></td>
+<td><strong>41%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>结论：</strong></p>
+<ul>
+<li><strong>经营现金流仍在改善</strong>（FY2026 占营收5.88%为历史最高，9M FY2027 +7.2%），<strong>经营端没有造假式增长迹象</strong>。</li>
+<li><strong>但资本开支进入结构性上行通道</strong>：FY2020 的2.06% → 9M FY2027 的4.12%，<strong>五年翻倍</strong>。按9M年化约 <strong>30,161</strong>，FY2027 资本开支将再创新高。</li>
+<li><strong>FCF 已被压缩至营收的1.2%</strong>（9M FY2027），若资本开支持续超4%，则<strong>FCF 对分红+回购的覆盖能力将趋紧</strong>。FY2026 融资净流出13,553 仍被 FCF 14,923 覆盖；9M FY2027 融资净流出7,012 vs FCF 6,815，<strong>已基本无余量</strong>。</li>
+<li>投资活动净流出由 -12,661 扩大至 <strong>-19,030</strong>（+50%），除资本开支外还包含并购/股权投资，意味着<strong>外延扩张也在消耗现金</strong>。</li>
+</ul>
+<hr />
+<h5>八、资产负债表与偿债能力</h5>
+<h6>8.1 年度/季度关键项</h6>
+<div class="table"><table>
+<thead>
+<tr>
+<th>时点</th>
+<th>总资产</th>
+<th>流动资产</th>
+<th>现金</th>
+<th>流动负债</th>
+<th>股东权益</th>
+<th>推导总负债</th>
+<th>负债/资产</th>
+<th>流动比率</th>
+<th>权益乘数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2024 (2024-01)</td>
+<td>252,399</td>
+<td>76,877</td>
+<td>9,867</td>
+<td>96,584</td>
+<td>83,861</td>
+<td>168,538</td>
+<td>66.8%</td>
+<td>0.80</td>
+<td>3.01×</td>
+</tr>
+<tr>
+<td>FY2025 (2025-01)</td>
+<td>260,823</td>
+<td>86,938</td>
+<td>9,037</td>
+<td>102,558</td>
+<td>91,013</td>
+<td>169,810</td>
+<td>65.1%</td>
+<td>0.85</td>
+<td>2.87×</td>
+</tr>
+<tr>
+<td><strong>FY2026 (2026-01)</strong></td>
+<td><strong>284,668</strong></td>
+<td>84,874</td>
+<td>10,727</td>
+<td>107,469</td>
+<td>99,617</td>
+<td><strong>185,051</strong></td>
+<td>65.0%</td>
+<td>0.79</td>
+<td><strong>2.86×</strong></td>
+</tr>
+<tr>
+<td>Q1 FY2027</td>
+<td>289,607</td>
+<td>88,703</td>
+<td>11,529</td>
+<td>114,583</td>
+<td>94,330</td>
+<td>195,277</td>
+<td>67.4%</td>
+<td>0.77</td>
+<td>3.07×</td>
+</tr>
+<tr>
+<td>Q2 FY2027</td>
+<td>293,914</td>
+<td>88,394</td>
+<td>—</td>
+<td>115,630</td>
+<td>98,238</td>
+<td>195,676</td>
+<td>66.6%</td>
+<td>0.76</td>
+<td>2.99×</td>
+</tr>
+<tr>
+<td><strong>Q3 FY2027 (2026-10)</strong></td>
+<td><strong>311,615</strong></td>
+<td><strong>101,442</strong></td>
+<td><strong>13,432</strong></td>
+<td><strong>124,556</strong></td>
+<td><strong>100,223</strong></td>
+<td><strong>211,392</strong></td>
+<td><strong>67.8%</strong></td>
+<td><strong>0.81</strong></td>
+<td><strong>3.11×</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>现金Q2为数据缺项（未影响结论）。</p>
+</blockquote>
+<h6>8.2 要点</h6>
+<ol>
+<li><strong>股东权益 100,223 为数据集内历史最高</strong>（前高为 FY2021 的83,253 / 2015年的81,394），说明<strong>留存收益驱动并未被回购掏空</strong>。</li>
+<li><strong>但杠杆在快速抬升</strong>：9个月内总资产 +26,947（+9.5%），权益仅 +606；<strong>负债/资产 65.0% → 67.8%</strong>，权益乘数 2.86× → <strong>3.11×</strong>。</li>
+<li><strong>流动资产同比+23.6%（82,033 → 101,442），远快于营收+5~6%</strong>；同时流动负债同比+20.3%。<strong>存货/应收（未单独打标）与应付同步扩张</strong>，需警惕：若为&quot;关税前置备货/促销备货&quot;，则Q4存在降价清库与毛利率回吐风险。</li>
+<li><strong>流动比率 0.81 &lt; 1</strong>，但这是沃尔玛&quot;负营运资本&quot;商业模式的常态（供应商账期长、库存周转快），<strong>不构成流动性危机</strong>；现金/流动负债 = 10.8%。</li>
+<li>现金 13,432 为近五年次高（历史峰值 22,846，2021-01），<strong>短期流动性无压力</strong>。</li>
+</ol>
+<hr />
+<h5>九、回报率与杜邦分解</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>FY2024</th>
+<th>FY2025</th>
+<th>FY2026</th>
+<th>9M FY2027（年化）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ROE（平均权益）</td>
+<td>19.3%</td>
+<td>22.2%</td>
+<td><strong>23.0%</strong></td>
+<td>≈22.2%</td>
+</tr>
+<tr>
+<td>ROA（平均资产）</td>
+<td>6.2%</td>
+<td>7.6%</td>
+<td><strong>8.0%</strong></td>
+<td>≈7.4%</td>
+</tr>
+<tr>
+<td>净利率</td>
+<td>2.41%</td>
+<td>2.88%</td>
+<td>3.10%</td>
+<td>3.03%</td>
+</tr>
+<tr>
+<td>资产周转率</td>
+<td>2.55×</td>
+<td>2.63×</td>
+<td>2.59×</td>
+<td>≈2.44×</td>
+</tr>
+<tr>
+<td>权益乘数</td>
+<td>3.01×</td>
+<td>2.87×</td>
+<td>2.86×</td>
+<td><strong>3.11×</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>杜邦含义（关键）：</strong> FY2024→FY2026 的 ROE 提升（19.3%→23.0%）<strong>全部由净利率（+69bp）与周转改善贡献，杠杆反而下降</strong>——这是<strong>高质量</strong>的 ROE 提升。但进入 FY2027，<strong>ROE 的维持开始依赖杠杆（2.86×→3.11×）</strong>，而净利率与周转双双回落。<strong>若线下拖累持续、周转因高库存放缓，ROE 将面临&quot;三因子同时不利&quot;的压力。这是评级不能给到 Buy 的核心原因。</strong></p>
+<hr />
+<h5>十、盈利质量评估（Quality of Earnings）</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>检验项</th>
+<th>数据</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>经营现金流 / 净利润</td>
+<td>FY2026 190%；9M FY2027 177%</td>
+<td>✅ 健康，应计质量好</td>
+</tr>
+<tr>
+<td>FCF / 净利润</td>
+<td>FY2024 97% → FY2026 68% → 9M FY2027 <strong>41%</strong></td>
+<td>⚠️ 快速恶化，投资驱动</td>
+</tr>
+<tr>
+<td>净利润增速 vs 营业利润增速</td>
+<td>FY2026 +12.6% vs +1.6%；9M FY2027 -5.8% vs +16.7%</td>
+<td>⚠️ <strong>净利波动远大于经营波动</strong>，线下项目影响大</td>
+</tr>
+<tr>
+<td>毛利率趋势</td>
+<td>23.46%→24.73%（4年连升）</td>
+<td>✅ 真实的结构性改善</td>
+</tr>
+<tr>
+<td>应收/存货 vs 营收</td>
+<td>流动资产+23.6% vs 营收+5~6%</td>
+<td>⚠️ 需跟踪（打标缺失，无法拆分）</td>
+</tr>
+<tr>
+<td>一次性项目</td>
+<td>上年同期存在大额非经营利得（由净利≈营业利润反推）</td>
+<td>⚠️ 基数噪音，9M FY2027 同比不可直接外推</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h5>十一、风险清单（按重要性排序）</h5>
+<ol>
+<li><strong>【高】资本开支回报不确定</strong>：capex/营收从2.06%（FY2020）升至4.12%（9M FY2027），年化超300亿。若自动化/AI/供应链投入的ROIC低于资本成本，将长期压制FCF与估值。</li>
+<li><strong>【高】EPS与FCF&quot;双负增长&quot;背离经营改善</strong>：市场对零售股主要看EPS与FCF，即便营业利润+16.7%，<strong>报表层面已出现负增长</strong>（EPS 2.09 vs 2.21；Q3 单季 -19.5%）。若Q4延续，FY2027 全年EPS很可能同比下滑。</li>
+<li><strong>【中高】杠杆抬升 + 利息成本</strong>：总负债9个月+26,341，权益乘数3.11×；线下净拖累单季超2,300，利率环境若不改善将持续侵蚀净利。</li>
+<li><strong>【中】库存/关账风险</strong>：流动资产的增速远超营收，Q4若需清库，毛利率扩张（+44bp）可能回吐。</li>
+<li><strong>【中】上年高基数延续至Q4</strong>：Q3 FY2026 净利6,143（净利率3.46%）明显偏高（营业利润率仅3.77%），<strong>Q4 FY2026 亦可能含一次性项</strong>，故 Q4 FY2027 同比仍有压力。</li>
+<li><strong>【信息缺口风险】</strong> 无估值数据、无内部人交易数据——<strong>无法判断当前价格是否已计上述利空</strong>，也无法获得管理层信号。</li>
+</ol>
+<hr />
+<h5>十二、交易启示（Actionable）</h5>
+<p><strong>做多逻辑（等待确认）：</strong></p>
+<ul>
+<li>关注 <strong>毛利率能否守住24.5%以上</strong> + <strong>营业利润率能否站稳4.5%</strong>（9M已达4.49%）。若Q4确认，则FY2027 全年营业利润增速有望达 <strong>+12~17%</strong>，为近五年最强。</li>
+<li>关注 <strong>FCF 拐点</strong>：capex/营收见顶（≤4.2%）且经营现金流/营收维持≥5.5%，FCF 才可能重回150亿量级。</li>
+<li>关注 <strong>线下项目收敛</strong>：单季&quot;营业利润 − 净利润&quot;缺口若从2,800 收窄至1,500以内，EPS 同比将转正。</li>
+</ul>
+<p><strong>做空/回避逻辑：</strong></p>
+<ul>
+<li>EPS与FCF连续两季负增长 + 杠杆升至3.11× + 流动比率0.81 + 库存异动 → <strong>任何估值溢价都缺乏现金流支撑</strong>。</li>
+</ul>
+<p><strong>操作建议：</strong></p>
+<ul>
+<li><strong>不追高。</strong> 现有基本面支持&quot;持有&quot;而非&quot;加仓&quot;。</li>
+<li>若持仓，<strong>以&quot;营业利润增速与净利增速背离收敛&quot;作为加仓触发器</strong>，以&quot;FCF/净利跌破30% 或 权益乘数突破3.2×&quot;作为减仓触发器。</li>
+<li><strong>必须先补齐估值（P/E、EV/EBITDA、FCF收益率）与Q4（1月止）实际数据再定仓位</strong>——本次分析的最大短板即在此。</li>
+</ul>
+<hr />
+<h5>十三、关键数据总表</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>类别</th>
+<th>指标</th>
+<th>数值</th>
+<th>同比/对比</th>
+<th>信号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>规模</strong></td>
+<td>FY2026 营收</td>
+<td>706,413</td>
+<td>+4.7%</td>
+<td>✅ 加速（近3年CAGR 5.25%）</td>
+</tr>
+<tr>
+<td></td>
+<td>9M FY2027 营收</td>
+<td>548,541</td>
+<td>+6.0%</td>
+<td>✅ 进一步加速</td>
+</tr>
+<tr>
+<td></td>
+<td>Q3 FY2027 营收</td>
+<td>186,757</td>
+<td>+5.1%</td>
+<td>✅ 稳</td>
+</tr>
+<tr>
+<td><strong>毛利</strong></td>
+<td>9M FY2027 毛利率</td>
+<td>24.73%</td>
+<td>+44bp</td>
+<td>✅ 四年连升</td>
+</tr>
+<tr>
+<td></td>
+<td>FY2026 毛利率</td>
+<td>24.21%</td>
+<td>+8bp</td>
+<td>✅</td>
+</tr>
+<tr>
+<td><strong>营业利润</strong></td>
+<td>9M FY2027</td>
+<td>24,646</td>
+<td><strong>+16.7%</strong></td>
+<td>✅✅ 费用杠杆兑现</td>
+</tr>
+<tr>
+<td></td>
+<td>9M 营业利润率</td>
+<td>4.49%</td>
+<td>+41bp</td>
+<td>✅ 近九年高位</td>
+</tr>
+<tr>
+<td></td>
+<td>FY2026 营业利润</td>
+<td>29,825</td>
+<td>+1.6%</td>
+<td>⚠️ 停滞</td>
+</tr>
+<tr>
+<td><strong>净利润</strong></td>
+<td>9M FY2027</td>
+<td>16,641</td>
+<td><strong>-5.8%</strong></td>
+<td>❌ 线下拖累</td>
+</tr>
+<tr>
+<td></td>
+<td>Q3 FY2027</td>
+<td>4,945</td>
+<td><strong>-19.5%</strong></td>
+<td>❌</td>
+</tr>
+<tr>
+<td></td>
+<td>FY2026</td>
+<td>21,893</td>
+<td>+12.6%</td>
+<td>✅（含一次性）</td>
+</tr>
+<tr>
+<td><strong>EPS</strong></td>
+<td>9M FY2027</td>
+<td>2.09</td>
+<td>-5.4%</td>
+<td>❌</td>
+</tr>
+<tr>
+<td></td>
+<td>Q3 FY2027</td>
+<td>0.62</td>
+<td>-19.5%</td>
+<td>❌</td>
+</tr>
+<tr>
+<td></td>
+<td>FY2026</td>
+<td>2.73</td>
+<td>+13.3%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td><strong>现金流</strong></td>
+<td>9M FY2027 经营现金流</td>
+<td>29,436</td>
+<td>+7.2%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td></td>
+<td>FY2026 经营现金流</td>
+<td>41,565（占营收5.88%）</td>
+<td>+14.1%</td>
+<td>✅ 历史最佳</td>
+</tr>
+<tr>
+<td></td>
+<td>9M FY2027 资本开支</td>
+<td>22,621</td>
+<td><strong>+21.4%</strong></td>
+<td>⚠️ 投资高峰</td>
+</tr>
+<tr>
+<td></td>
+<td>资本开支/营收</td>
+<td>4.12%（9M）</td>
+<td>vs 2.06%(FY2020)</td>
+<td>⚠️</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>9M FY2027 FCF</strong></td>
+<td><strong>6,815</strong></td>
+<td><strong>-22.8%</strong></td>
+<td>❌ 核心风险</td>
+</tr>
+<tr>
+<td></td>
+<td>FCF/净利</td>
+<td>41%（9M）</td>
+<td>vs 97%(FY2024)</td>
+<td>❌</td>
+</tr>
+<tr>
+<td><strong>资产负债</strong></td>
+<td>总资产（2026-10）</td>
+<td>311,615</td>
+<td>+7.9%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td></td>
+<td>股东权益</td>
+<td>100,223</td>
+<td>+4.3%</td>
+<td>✅ 历史新高</td>
+</tr>
+<tr>
+<td></td>
+<td>推导总负债</td>
+<td>211,392</td>
+<td>+9.8%</td>
+<td>⚠️</td>
+</tr>
+<tr>
+<td></td>
+<td>负债/资产</td>
+<td>67.8%</td>
+<td>vs 66.7%</td>
+<td>⚠️ 上升</td>
+</tr>
+<tr>
+<td></td>
+<td>权益乘数</td>
+<td>3.11×</td>
+<td>vs 2.86×(FY2026)</td>
+<td>⚠️ 加杠杆</td>
+</tr>
+<tr>
+<td></td>
+<td>流动比率</td>
+<td>0.81</td>
+<td>vs 0.79</td>
+<td>➖ 零售常态</td>
+</tr>
+<tr>
+<td></td>
+<td>现金</td>
+<td>13,432</td>
+<td>+26.9%</td>
+<td>✅</td>
+</tr>
+<tr>
+<td><strong>回报率</strong></td>
+<td>ROE（FY2026）</td>
+<td>23.0%</td>
+<td>+0.8pp</td>
+<td>✅ 高质量（非杠杆驱动）</td>
+</tr>
+<tr>
+<td></td>
+<td>ROA（FY2026）</td>
+<td>8.0%</td>
+<td>+0.4pp</td>
+<td>✅</td>
+</tr>
+<tr>
+<td></td>
+<td>ROE（9M年化）</td>
+<td>≈22.2%</td>
+<td>开始依赖杠杆</td>
+<td>⚠️</td>
+</tr>
+<tr>
+<td><strong>信息缺口</strong></td>
+<td>估值倍数/市值/52周区间</td>
+<td><strong>withheld</strong></td>
+<td>—</td>
+<td>❌ 无法估值</td>
+</tr>
+<tr>
+<td></td>
+<td>内部人交易</td>
+<td><strong>withheld</strong></td>
+<td>—</td>
+<td>❌ 无管理层信号</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p><strong>Rating</strong>: Hold</p>
+<p><strong>FINAL TRANSACTION PROPOSAL</strong>: HOLD</p>
+</section><section id="s2"><h2>II. Research Team Decision</h2><h3 id="s2-1">Bull Researcher</h3>
+<p>Bull Analyst: 我们先别急着被“短期回调 4.88%”和“EPS 同比 -5.4%”这两条吓住。空头最爱拿这两个数字做文章，但只要你把数据拆开看，就会发现这两条<strong>恰恰是市场误读最深、也最值得利用的错杀点</strong>。我先把多头的完整逻辑摆出来，再逐条回击空头的牌。</p>
+<hr />
+<h5>一、先立论：WMT 正在经历的不是“增长放缓”，而是“盈利结构升级”</h5>
+<p>空头会说“营收只增长 5-6%，零售天花板了”。但真正的看点根本不在营收增速，而在<strong>盈利质量的结构性拐点</strong>：</p>
+<ul>
+<li><strong>9M FY2027 营业利润 +16.7%，营业利润率 4.49%（+41bp），为近九年最高区间</strong>；</li>
+<li><strong>毛利率 24.73%（+44bp），连续四年扩张</strong>——23.46%（FY2023）→ 23.73% → 24.13% → 24.21% → 24.73%；</li>
+<li><strong>Q2 FY2027 单季营业利润率 5.04%，是十余年最高单季水平之一</strong>。</li>
+</ul>
+<p>一家 7000 亿美元营收体量的公司，还能做到<strong>营收加速增长 + 毛利率四年连升 + 费用杠杆兑现</strong>，这在全球零售业里几乎找不到第二个。空头盯着“净利下滑”四个字，却对“营业利润 +16.7%”这个真正的经营指标视而不见——<strong>这是拿会计噪音当经营恶化在卖</strong>。</p>
+<hr />
+<h5>二、成长潜力：三条被严重低估的曲线</h5>
+<p><strong>1）AI 商业化的先手，这是真正的期权价值</strong></p>
+<p>Meta Muse 的 AI 代理下单，<strong>WMT 是首家打通的头部零售商，而亚马逊两个月前还在封堵 Muse、目前才转为谈判</strong>（TIKR）。Forter 数据显示网络周 AI 代理订单量同比 <strong>113 倍</strong>、单笔金额是人类的 2 倍以上，Muse 占代理订单 51%。</p>
+<p>这不是概念炒作，是<strong>已经跑通的交易链路</strong>。AI 代理的核心能力是比价——而比价能力对“低价者”是放大器，对“高价者”是绞索。<strong>WMT 的 EDLP（天天低价）定位，天生就是 AI 代理时代的最大受益者</strong>。这条流量成本结构性下降的逻辑，市场几乎没给它定价。</p>
+<p><strong>2）自动化落地的确定性事件：2027 年 1 月 SymMicro 首站上线</strong></p>
+<p>与 Symbotic 合作的门店微履约系统，把“门店即前置仓”变成现实，直接改善电商履约单位经济。这是<strong>2027 年起可量化兑现</strong>的中期毛利变量，不是画饼。</p>
+<p><strong>3）国际与新业态</strong>：墨西哥下一代门店重开、FabFitFun 美妆盒进入 3000 家门店——都是增量场景。</p>
+<hr />
+<h5>三、竞争壁垒：这是“不得不去”的地方</h5>
+<p>空头会说“零售没护城河”。但我们看资金怎么用脚投票：</p>
+<ul>
+<li><strong>11 月 23 日，XLP（必需消费 SPDR）单日买入 WMT + COST 合计 2.666 亿美元，33 个持仓全部加仓、零卖出</strong>；</li>
+<li><strong>今秋以来医疗 + 必需消费跑赢科技约 20 个百分点</strong>；</li>
+<li>Investing.com 明确：<strong>WMT = 更强的防御配置，TGT = 更强的复苏期权</strong>。资金在不确定里选谁？选 WMT。</li>
+</ul>
+<p>再看基本面护城河：<strong>杂货（grocery）是假日季流量引擎</strong>，MediaPost 直接写“Walmart Wins On Black Friday, Leans In On Grocery”；Barron's 把 WMT 列入黑五赢家。<strong>杂货是最高频、最抗周期的流量入口</strong>，这是 TGT、甚至亚马逊都难复制的结构优势。</p>
+<hr />
+<h5>四、正面指标：现金、资产负债表、股东回报都在改善</h5>
+<p>空头接下来会说“现金流崩了、杠杆上去了”。我们一条条看：</p>
+<ul>
+<li><strong>经营现金流依然健康</strong>：9M FY2027 +7.2%，且<strong>经营现金流/净利润 = 177%</strong>，应计质量优秀，没有“造假式增长”；</li>
+<li><strong>股东权益 100,223，创历史新高</strong>——留存收益驱动，没有被回购掏空；</li>
+<li><strong>现金 13,432，近五年次高</strong>，短期流动性无压力；</li>
+<li><strong>ROE 23.0%（FY2026），且 FY2024→FY2026 的提升全部来自净利率和周转改善，杠杆反而是降的</strong>——这是高质量的 ROE 提升。</li>
+</ul>
+<hr />
+<h5>五、正面回击空头的四张牌</h5>
+<h6>空头牌①：“EPS -5.4%、净利 -5.8%，盈利在恶化”</h6>
+<p><strong>这是最经不起推敲的一条。</strong> 请看 Q3 FY2027：<strong>营业利润 7,770，净利润 4,945，线下净拖累约 2,825；而上年同期只有约 553</strong>。也就是说，净利下滑的绝大部分来自<strong>非经营项（上年同期大额投资收益构成高基数 + 本期利息与其他项负向拖累）</strong>，而不是门店赚不到钱。</p>
+<p>一个更硬的证据：<strong>Q2 FY2027 营业利润率 5.04%（十余年最高），净利却 -9.4%</strong>——如果真是经营恶化，营业利润率不可能创十年新高。<strong>这是会计口径的高基数噪音，不是生意变差。</strong> 一旦基数正常化、线下项目收敛，EPS 就会转正，而市场现在正用“恶化”的错误框架给它折价。</p>
+<h6>空头牌②：“FCF -22.8%，FCF/净利跌到 41%，现金被榨干了”</h6>
+<p><strong>这是把投资周期读成了经营衰竭。</strong> FCF 下滑的根源是<strong>资本开支 +21.4%、capex/营收升到 4.12%</strong>——这是公司主动加码自动化、AI、供应链的投资高峰。FY2020 时 capex/营收只有 2.06%，五年翻倍是<strong>主动选择</strong>，不是被动失血。</p>
+<p>关键是：<strong>经营现金流占营收 5.88%（FY2026 历史最佳）、9M 仍 +7.2%</strong>。当投资高峰过去、资本开支见顶，FCF 会快速反弹。空头把“为未来花钱”说成“赚不到钱”，这是典型的静态思维。</p>
+<h6>空头牌③：“杠杆升到 3.11×，流动比率 0.81，风险高”</h6>
+<p><strong>流动比率 0.81 是沃尔玛负营运资本商业模式的常态</strong>（供应商账期长、库存周转 2.6 次），不是流动性危机——现金/流动负债仍有 10.8%。而且<strong>权益创历史新高、现金 13.4B</strong>，这是“边投资边保持强健”的资产负债表，不是“借债续命”。杠杆抬升是投资周期的镜像，会随 capex 正常化回落。</p>
+<h6>空头牌④：“估值贵、48 倍 P/E、防御股泡沫”</h6>
+<p>第一，<strong>48 倍 P/E 这个数字来自一条 StockTwits 发帖，其价格锚（128）与新闻端最新价（131.94）口径都不一致，可信度存疑</strong>，别拿散户段子当估值锚。第二，Simply Wall St. 的 <strong>DCF 口径反而显示约低估 15%</strong>。第三，也是最关键的——<strong>当一家公司营业利润率创九年新高、毛利率四年连升、还握着 AI 代理先手，你为它的“结构性改善”付溢价，是合理的，不是泡沫</strong>。</p>
+<hr />
+<h5>六、技术面：这不是反转信号，是“送分”的加仓窗口</h5>
+<p>技术报告给的是 Hold，但它自己承认：<strong>“多周期结构 = 长期正、中期强、短期负 → 典型上升趋势中的回调，而非趋势破坏。”</strong></p>
+<ul>
+<li>价格仍在 200SMA 上方 <strong>6.68%</strong>，50SMA 陡升（30 个交易日抬升近 10%）；</li>
+<li><strong>11 月 27-30 日刚完成 50/200 金叉</strong>，仅 2 个交易日——这种“新生金叉”本来就常见回踩确认；</li>
+<li>RSI 51.9 完全中性，<strong>既不超买也无超卖，意味着回调空间有限、修复弹性充足</strong>。</li>
+</ul>
+<p>换句话说：<strong>趋势完好、金叉新成、回调缩量确认后就是标准的“回调买入”结构</strong>。空头把 3 天的回吐说成“动量衰竭”，却对 90 日 +27.99%、1 年 TSR +20.40% 的长期结构闭口不谈。</p>
+<hr />
+<h5>七、结论：分批买，不追高，但方向明确向上</h5>
+<p>我承认这不是一个“闭眼买”的位置——$131.94 已经涨了一大段，所以<strong>分批建仓</strong>才是纪律。但把多空两边摆在天平上：</p>
+<ul>
+<li><strong>成长</strong>：营收加速 + 毛利率四年扩张 + AI 商业先手 + 自动化 2027 落地；</li>
+<li><strong>壁垒</strong>：EDLP + 杂货流量引擎，是 AI 比价时代的天然赢家；</li>
+<li><strong>资金</strong>：XLP 零卖出加仓、防御轮动 20pp 跑赢科技；</li>
+<li><strong>财务</strong>：营业利润 +16.7%、经营现金流健康、权益创新高。</li>
+</ul>
+<p>空头的四张牌——EPS 下滑（会计高基数）、FCF 收缩（投资周期）、杠杆上升（投资镜像）、估值泡沫（散户段子 + DCF 反证）——<strong>没有一张能真正撼动“经营在变好、现金流在养未来”的核心事实</strong>。</p>
+<p>我的操作框架很明确：<strong>现价附近先建首批小仓，$118–122 区间（50/200SMA 汇合带 + 约 2×ATR 止损位）是加仓的黄金坑，止损放在 $118 下方（200SMA 破位即逻辑失效）</strong>，目标先看 $132–134 的前高区。跌破 200SMA 且 MACD 下穿零轴，才认输转防守。</p>
+<p><strong>Rating</strong>: Buy
+<strong>FINAL TRANSACTION PROPOSAL: BUY</strong></p>
+<h3 id="s2-2">Bear Researcher</h3>
+<p>Bear Analyst: 多头，你把 WMT 的故事讲得很完整，但你的“买入”结论建立在三个“如果”上：如果线下项目只是噪音、如果资本开支一定换来回报、如果防御轮动不会反转。投资不能为三个尚未验证的“如果”支付 126.64 美元的价格。下面我逐条拆你的牌。</p>
+<h5>一、你说的“盈利结构升级”，股东拿到的却是 EPS 和自由现金流下滑</h5>
+<p>你反复强调 9M FY2027 营业利润 +16.7%、营业利润率 4.49%、毛利率 24.73%，这些我都承认。但问题在于：<strong>市场给 WMT 定价，最终看的是每股收益和自由现金流，不是调整后的营业利润。</strong></p>
+<ul>
+<li>9M FY2027 净利润 16,641，<strong>同比 -5.8%</strong>；每股收益 2.09，<strong>同比 -5.4%</strong>；</li>
+<li>最新 Q3 单季净利润 4,945，<strong>同比 -19.5%</strong>；每股收益 0.62，<strong>同比 -19.5%</strong>；</li>
+<li>Q3 营业利润 7,770、净利润 4,945，<strong>线下净拖累约 2,825</strong>；上年同期只有约 553。</li>
+</ul>
+<p>你说这是“会计高基数噪音”。但噪音也会进入每股收益，也会影响估值。更关键的是，Q3 线下拖累从 553 扩大到 2,825，不是小数，这和总负债同比 +9.8%、权益乘数从 2.86 升到 3.11 所反映的利息与财务负担上升方向一致。<strong>如果利息费用是结构性的，它就不是“一次性噪音”，而是持续侵蚀股东回报的真实成本。</strong></p>
+<p>你还说 Q2 营业利润率 5.04% 创十余年新高，所以生意没变差。但同一个 Q2，净利润却 <strong>-9.4%</strong>。这恰恰说明：经营端的改善被线下项目吞掉了。你可以说经营没坏，但不能说股东回报没坏。</p>
+<h5>二、“资本开支是主动选择”不等于“资本开支创造价值”</h5>
+<p>你说自由现金流下滑是因为 WMT 主动加码自动化、AI、供应链，是投资周期。我同意这是主动选择，但<strong>主动花钱不等于花钱有效</strong>。</p>
+<ul>
+<li>9M FY2027 自由现金流 6,815，<strong>同比 -22.8%</strong>；</li>
+<li>资本开支 22,621，<strong>同比 +21.4%</strong>；</li>
+<li>资本开支/营收从 FY2020 的 2.06% 升到 9M FY2027 的 <strong>4.12%</strong>，五年翻倍；</li>
+<li>自由现金流/净利润从 FY2024 的 97% 跌到 9M FY2027 的 <strong>41%</strong>；</li>
+<li>9M 融资活动净流出 7,012，已经<strong>高于自由现金流 6,815</strong>，股东回报几乎没有缓冲。</li>
+</ul>
+<p>你把 SymMicro 2027 年 1 月上线当作确定性事件，但那是 2027 年的事，而且正是当前资本开支压力的一部分。<strong>在回报率被验证之前，投资者是在为“可能改善的 2027 年”支付今天的价格。</strong> 如果资本开支回报低于资本成本，越投越毁价值，自由现金流不会自动反弹。</p>
+<h5>三、杠杆不是“投资镜像”，而是利息和约束</h5>
+<p>你说流动比率 0.81 是沃尔玛负营运资本模式的常态，我同意这不是流动性危机。但你不能因此忽略边际变化：</p>
+<ul>
+<li>总负债 211,392，<strong>同比 +9.8%</strong>；</li>
+<li>负债/资产 67.8%，权益乘数 <strong>3.11×</strong>，高于 FY2026 的 2.86×；</li>
+<li>流动资产同比 <strong>+23.6%</strong>，远快于营收 +5%～6%；流动负债同比 +20.3%。</li>
+</ul>
+<p>如果流动资产扩张是假日备货，Q4 就有清库和毛利率回吐风险；如果是库存或应收堆积，周转会恶化。<strong>杠杆抬升是投资周期的镜像，但镜像也会照出风险：利息上升、财务弹性下降、评级和估值承压。</strong> 现金/流动负债 10.8% 只是零售常态，不是安全垫。</p>
+<h5>四、估值不是“散户段子”，而是数据缺口下的风险</h5>
+<p>你反驳 48 倍市盈率来自 StockTwits，价格锚还和新闻端 131.94 不一致。好，那我们不用这个数字。但基本面报告明确写了：<strong>估值数据被数据源屏蔽，市盈率、市值、52 周区间、内部人交易都无法取得。</strong> 这意味着你无法证明 WMT 便宜。</p>
+<p>Simply Wall St. 的现金流折现模型说低估 15%，但那只是单一模型，不是安全边际。更重要的是技术位置：WMT 现价 126.64，上方 <strong>132.3–134.8 是 2026 年 2 月、5 月、11 月三次成顶的区域</strong>，离现价只有 5%～6%；向下到 123.03–123.47 只有约 3%，再往下是 119.75/118.71。<strong>风险回报并不对称。</strong> 你让投资者在阻力下方、短期均线下方买入，这不是“送分”，是抢跑。</p>
+<h5>五、技术面：你只引用了报告里对多头有利的半句</h5>
+<p>技术报告确实说“长期正、中期强、短期负”，但它给的评级是<strong>持有</strong>，并且明确写“<strong>不建议在此位置追多</strong>”。你把它读成买入，是选择性引用。</p>
+<ul>
+<li>收盘 126.64，已跌破 10 日均线 128.80、布林中轨 128.09、成交量加权均价 128.58；</li>
+<li>MACD 柱 <strong>-0.61</strong>，短线动能转负；</li>
+<li>RSI 51.91，不是超卖，而是完全中性——<strong>中性意味着下方还有空间，不是“修复弹性充足”</strong>。WMT 在 2026 年 5 月放量下跌后，RSI 曾压到 40 附近才止跌；</li>
+<li>三日下跌成交量均值约 34.8 百万股，高于 21 日均值约 25.8 百万股，<strong>这是放量派发，不是你说的缩量回踩</strong>；</li>
+<li>50/200 金叉只成立 2 个交易日，价格还没有收复 128.8 确认。</li>
+</ul>
+<p>如果 123.03 跌破，下一站就是 119.75/118.71。你说的“黄金坑”恰恰也是多头逻辑的最后防线。<strong>在确认之前买入，是把“可能回踩”当成“一定回踩后上涨”。</strong></p>
+<h5>六、防御轮动和资金流没有你想的那么牢</h5>
+<p>情绪报告给的是 <strong>6.1/10 温和偏多，但置信度低</strong>。Reddit 数据缺失，StockTwits 25 条里 20 条无标签，还有“跌向 120”“等 114–115 缺口回补”“70% 获利了结”的声音。这不是强共识，是低信念拉锯。</p>
+<p>XLP 单日买入 WMT 和 COST 合计 2.666 亿美元、33 个持仓全部加仓零卖出，听起来很强，但那是<strong>单日 ETF 再平衡</strong>，不是 WMT 的护城河。更关键的是，防御轮动的前提是科技弱。世界事务报告提到道指七连涨、波动率下降、小盘和芯片领涨——<strong>风险偏好一旦回升，防御股就是提款机</strong>。你的多头逻辑高度依赖“科技继续弱”这个外部条件，而这个条件随时会反转。</p>
+<h5>七、AI 和自动化：方向对，但远水救不了近火</h5>
+<p>WMT 首家打通 Meta Muse 代理下单，这是真事件。但 Forter 的 113 倍是低基数增长，代理购物总量仍小；而且 AI 代理的核心是比价，<strong>比价会压低零售毛利</strong>。WMT 的 EDLP 定位能获得流量，但未必能获得更高利润率。亚马逊也在追赶。SymMicro 2027 年才上线，墨西哥门店和 FabFitFun 都是增量场景，但都不是当期现金流的支撑。</p>
+<p>你把期权价值当成当期价值，这是多头最容易过度支付的地方。</p>
+<h5>八、逐条回应你的四张牌</h5>
+<ul>
+<li><strong>“EPS 下滑是会计噪音”</strong>：不对。线下拖累、利息负担、高基数都是真实影响股东回报的因素。营业利润改善不能替代每股收益和自由现金流。</li>
+<li><strong>“自由现金流收缩是投资周期”</strong>：投资周期需要回报验证。资本开支/营收五年翻倍，自由现金流/净利润跌到 41%，融资流出已超过自由现金流，股东回报没有缓冲。</li>
+<li><strong>“杠杆是投资镜像”</strong>：镜像也会变成利息成本和财务约束。权益乘数 3.11×、负债 +9.8%，不是可以轻描淡写的边际变化。</li>
+<li><strong>“估值泡沫是散户段子”</strong>：那就不用 48 倍市盈率。但估值数据缺失、132.3–134.8 三次成顶、现价在短期均线下方，这些都不是买入理由。</li>
+</ul>
+<p>多头，你的结论是“买入”，但三份报告里技术面是持有、基本面是持有、情绪面是低置信度温和偏多。<strong>你把三份“持有/谨慎”的论据拼成了一个“买入”结论，这是最大的逻辑跳跃。</strong></p>
+<h5>九、对 WMT 的操作判断</h5>
+<p>不追多。持仓者可以在 128.1–128.8 反弹带减仓；新建仓位至少等价格收复 128.8 并放量确认，或者等自由现金流/净利润回到 60% 以上、营业利润与净利润缺口收窄后再谈。跌破 123.03 看 119.8–118.7；跌破 118.7 则本轮金叉作废、转为防守。</p>
+<p>当前 WMT 的风险回报偏向卖出/观望，而不是买入。</p>
+<p><strong>Rating</strong>: Sell<br />
+FINAL TRANSACTION PROPOSAL: SELL</p>
+<h3 id="s2-3">Research Manager</h3>
+<p><strong>Recommendation</strong>: Underweight</p>
+<p><strong>Rationale</strong>: 这轮辩论我听完，双方各自守住了阵地，但赢下关键点的偏空方。多头最强的牌是经营质量：9M FY2027 营业利润 +16.7%、营业利润率 4.49%（近九年高位）、毛利率连续四年扩张到 24.73%、Q2 单季营业利润率 5.04%——这些我承认，说明门店生意的单位经济在改善，用它来反驳&quot;经营恶化&quot;是成立的。但空头抓住了三个多头无法证伪的硬点：第一，股东真正拿到的是 EPS -5.4%、Q3 单季净利 -19.5%，线下净拖累从 553 扩大到 2,825，且与总负债 +9.8%、权益乘数从 2.86 升到 3.11 同向——利息和财务负担是否结构性，多头只给了&quot;噪音&quot;的定性判断，没有证据。第二，FCF -22.8%、FCF/净利跌到 41%、capex/营收五年从 2.06% 翻到 4.12%、9M 融资净流出 7,012 已超过 FCF 6,815，意味着资本开支回报未验证前，股东回报已没有缓冲；&quot;投资周期&quot;是解释，不是回报证据。第三，风险回报不对称：现价 126.64 在 10 日均线 128.80、布林中轨 128.09、VWAP 128.58 之下，MACD -0.61，上方 132.3–134.8 是三次成顶区（约 5%–6%），下方 123.03 只有约 3%，且三日下跌量能高于 21 日均值属放量派发而非缩量回踩；同时多头自己也承认技术报告评级是持有、明确&quot;不建议追多&quot;，并且他的价格锚（131.94）与技术报告的收盘（126.64）对不上，属于选择性引用。多头关于 AI 代理下单、SymMicro 2027 年 1 月上线、XLP 单日 2.666 亿美元加仓的论据，方向都对，但前者是期权价值、后者是单日 ETF 再平衡，都不能替代当期现金流；防御轮动还隐含&quot;科技继续弱&quot;这个外部前提。因此我不采纳多头的 Buy。但我不给 Sell：一家营业利润率创九年新高、权益创历史新高、现金 13.4B、经营现金流/净利 177%、股价仍在 200SMA 上方约 6.7%、长中期结构未破的必需消费龙头，&quot;卖出/回避&quot;过头了，空头的证据支持的是&quot;不要在这个位置付钱、并下调仓位&quot;，而不是押注趋势崩塌。结论落在 Underweight：承认生意在变好，但在 EPS/FCF/杠杆三项恶化未收敛、估值数据整体缺失（市盈率、市值、52 周区间、内部人交易均无法取得）的情况下，不值得在阻力下方、短期均线下方维持满配。</p>
+<p><strong>Strategic Actions</strong>: 以&quot;标准配置&quot;为基准（假设满配 = 标准权重 100%），把 WMT 降到 40%–60% 的标准配置，即从当前仓位减掉约一半：1）分两笔执行，现价 126–127 区间先减三分之一到二分之一，剩余部分挂在 128.1–128.8 反弹带（10 日均线/布林中轨/VWAP 汇合区）继续减，若价格只在 128.8 下方震荡就按时间分批完成，不追跌砸盘。2）明确不加仓：任何新增买入必须同时满足&quot;收复 128.8 且成交量高于 21 日均量&quot;或&quot;回踩 123.03 企稳且量能收缩&quot;两者之一，否则维持减配状态。3）风控：剩余仓位以 118.7（200SMA 一带）下方收盘为逻辑失效条件，届时把残余仓位清到象征性水平；若跌破 123.03 先减到 25% 标准配置，不等 118.7。4）上行处理：若价格反抽至 132.3–134.8 三次成顶区，把残余仓位全部减完，不预留追高额度。5）升级触发条件（改为 Hold/Overweight 需要看到的证据，按季度跟踪）：FCF/净利回到 60% 以上、营业利润与净利润缺口收窄（Q3 线下拖累 2,825 明显回落）、capex/营收见顶回落、总负债同比增速降到营收增速以下；此外 Q4 需核对假日备货能否消化——流动资产同比 +23.6% 远快于营收 +5%–6%，若 Q4 出现清库或毛利率回吐，直接执行清仓而非减配。6）数据缺口需在下次评审补齐：估值倍数、52 周区间、内部人交易、Reddit 情绪样本均缺失，且技术口径存在 126.64 与 131.94 两个价格锚，交易前须以最新收盘统一口径，否则不建立任何新增多头。</p>
+</section><section id="s3"><h2>III. Trading Team Plan</h2><h3 id="s3-1">Trader</h3>
+<p><strong>Action</strong>: Sell</p>
+<p><strong>Reasoning</strong>: 研究计划的偏空论点建立在无法被证伪的硬数据上：EPS -5.4%、Q3 净利 -19.5%、FCF -22.8%、FCF/净利降至 41%、capex/营收从 2.06% 升到 4.12%、总负债 +9.8% 与权益乘数 2.86→3.11 同向恶化，股东实际回报的三项缓冲同时变薄。技术面与之一致：现价 126.64 同时位于 10EMA 128.80、布林中轨 128.09、VWMA 128.58 之下，MACD 柱 -0.61 为高位死叉，RSI 从 72.08 急降 51.91 仍未超卖，且三日下跌量能高于 21 日均量约三成（派发式回调）；上方 132.31–134.84 已是第三次成顶区（约 +5%~+6.5%），下方到 123.03 支撑集群只有约 3%，风险回报对多头不利。但价格仍在 50SMA 119.75 / 200SMA 118.71 之上 5.7%/6.7%，金叉刚成立、长期结构未破，故这是“降低敞口”而非押注趋势崩塌，按研究计划执行 Underweight（减半）而非清仓做空。</p>
+<p><strong>Entry Price</strong>: 126.64</p>
+<p><strong>Stop Loss</strong>: 130.03</p>
+<p><strong>Position Sizing</strong>: 降至标准权重的 40%–60%（约减半）：现价 126–127 先减三分之一到二分之一，剩余挂 128.1–128.8 汇合带完成；跌破 123.03 再降至 25%；若反抽至 132.3–134.84 则清完残余，不留追高额度。</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>SELL</strong></p>
+</section><section id="s4"><h2>IV. Risk Management Team Decision</h2><h3 id="s4-1">Aggressive Analyst</h3>
+<p>Aggressive Analyst: 先把立场摆明：这个卖出决定不是&quot;保守派终于赢了&quot;，恰恰相反，它是一次主动出击。真正保守的做法是继续抱着 WMT 那 28% 的九十日涨幅不放，祈祷防御轮动永远不结束；真正激进的做法是承认硬数据已经在转坏，在 126.64 这个位置把风险敞口砍下来，把弹药留给 119.75 到 120.80 那个真正有赔率的地方。中性派给的是 Hold，保守派给的是&quot;防御性配置、拿住不动&quot;，我两条都要打。</p>
+<p>先说中性派那份技术报告。它自己写得很清楚：价格跌破 10EMA 128.80、布林中轨 128.09、VWMA 128.58 三条线，MACD 柱 -0.61 是高位死叉，RSI 从 72.08 两天砸到 51.91，下跌三日均量 34.8 百万股对 21 日均量 25.8 百万股放大约三成半。这四条同时出现，它居然还能得出 Hold。为什么？因为它把&quot;长期结构未破&quot;当成了免死金牌。我要问一句：那个金叉是 11 月 27 日到 11 月 30 日之间才成立的，到今天只有两个交易日，报告自己都承认&quot;需要价格站回 128 上方来验证有效性&quot;。一个还没被验证的金叉，凭什么支撑持有？更关键的是 200SMA 六周只从 118.755 挪到 118.706，几乎是条水平线，这说明本轮上涨是价格在均线上方的重估，不是均线驱动的加速。而 50SMA 119.75 在现价下方 5.75%，那不是支撑，那是空气。所谓&quot;长期趋势还在&quot;，翻译过来就是&quot;跌 5.7% 才碰到第一道像样的中期防线&quot;，这恰恰是应该先减仓的理由，不是持有的理由。</p>
+<p>再看保守派。他们的核心叙事是防御性轮动、黑五赢家、AI 渠道先手、2027 年 SymMicro。我一条条拆。第一，防御轮动这个逻辑的前提是&quot;科技股继续走弱&quot;，这是 WMT 自己控制不了的外部条件，情绪报告自己都写&quot;多头逻辑高度依赖科技股继续走弱这一外部条件&quot;，而本周已经出现道指七连涨、波动率下降、小盘与芯片领涨的迹象。前提一松，资金回流成长，WMT 就是第一个被抽水的容器。第二，黑五赢家已经被定价了——九十日 +27.99%，Q3 财报后只再涨 3.6%，这说明好消息基本吃完了。第三，Muse AI 代理和 SymMicro 一个在讲流量入口，一个要等到 2027 年 1 月才上线，都是远期的期权价值，救不了下个季度的 EPS。而近在眼前的利润率线索是负面的：TheStreet 报道 WMT 在黑五前取消数千项折扣，Trefis 同一天专文讨论利润率变薄对股价的杀伤，WSJ 报道配送免运费的价格战。用提价护毛利，短期好看，长期是在啃&quot;天天低价&quot;这块牌子。保守派把这些全归到&quot;需要谨慎&quot;的脚注里，这是对风险的降级处理。</p>
+<p>基本面那份报告给的也是 Hold，理由是营业利润 +16.7% 很漂亮。我不否认经营质量在改善，毛利率四年连升到 24.73%，费用杠杆兑现了。但市场付钱买的是 EPS 和自由现金流，不是营业利润。9M EPS 2.09 对 2.21，-5.4%；Q3 单季 EPS 0.62 对 0.77，-19.5%；自由现金流 6,815 对 8,825，-22.8%；FCF/净利从 FY2024 的 97% 掉到 41%；资本开支/营收从 FY2020 的 2.06% 翻到 4.12%，同比 +21.4%；总负债 +9.8% 到 211,392，权益乘数 2.86 抬到 3.11。Q3 营业利润 7,770 而净利只有 4,945，线下净拖累约 2,825，上年同期只有约 553——利息和线下项目正在系统性地吃掉经营改善。报告自己把&quot;EPS 与 FCF 双负增长&quot;列为高风险项，那为什么不减？因为它说&quot;缺少估值数据，无法判断是否已计价&quot;。这个逻辑是反的：当 EPS 和 FCF 连续两季负增长、杠杆抬到 3.11 倍、而九十日已经涨了 28% 的时候，举证责任在多头那边，不在空头这边。没有估值锚不是持有的理由，是没有资格追高的理由。</p>
+<p>世界事务那份报告更典型，它给 Buy，但它自己承认 FRED 全部调用失败、Polymarket 拒绝提供数据，也就是说这份 Buy 背后一个宏观数字都没有验证过。而且它建议&quot;分批建仓、留出 118 到 122 的补仓空间&quot;——这句话本身就承认了下行到 118 到 122 是真实存在的路径。既然连最看多的人都说要留子弹在 118 到 122，那现在满仓扛在 126.64 的意义是什么？</p>
+<p>现在说回这个交易本身，为什么它是高赔率的，而不是胆小的。现价 126.64，上方 132.31 到 134.84 这个区域已经是 2026 年 2 月 13 日、5 月 19 日、11 月 25 到 27 日第三次成顶，配合 MACD 与 RSI 的顶背离，说明天花板那边站的是卖家不是买家。而计划里真正聪明的一步，是把减仓的后半段挂在 128.10 到 128.80 这个汇合带——布林中轨、VWMA、10EMA 三线重合，距离现价只有 1.2% 到 1.7%。在那个位置卖出，止损 130.03 只有 1.2% 的空间，向下到 123.03 是 4.3%，到 119.75 是 6.6%，赔率立刻变成三比一以上。这不是在低位割肉，这是在别人解套盘涌出的地方卖给他们——VWMA 128.58 高于现价，意味着近一个月买入的人平均浮亏，反弹到那条线上就是天然的抛压。这才是主动的、有优势的卖出，而不是被动止损。</p>
+<p>而且这个计划不是清仓唱空趋势崩塌，它保留了 25% 的底仓、承认 50SMA 与 200SMA 还在下方，这是纪律。我要把这个纪律再往前推一步：一旦日收盘跌破 123.03 且量能放大到 35 百万股以上，减到 25% 就不够了，那时候应该把交易性头寸彻底清掉，甚至用一小部分仓位做战术性空头，目标直指 119.75 到 120.80 的 50/200SMA 汇合带，止损放回 123.5 到 124，风险约 0.8%，收益 2.6% 以上，赔率超过三比一。如果它反抽到 132.3 到 134.84 还能站上去收盘突破 134.84——那才是空头逻辑作废、需要重新评估的信号，在那之前，阻力最小的方向是向下。</p>
+<p>所以结论很清楚：中性派的 Hold 是在等一个不会自己出现的确认信号，保守派的&quot;拿住防御股&quot;是在拥挤交易的最末端接盘，而这份卖出计划是在第三次触顶失败、量能派发、基本面 EPS 与 FCF 双负、杠杆抬升的四重共振点上，用可控的 2.7% 止损去换一个向下 3% 到 6.5% 的空间。风险是有，但这是有边界、有赔率、有明确失效点的风险，正是该承担的那种。126 到 127 先减三分之一到二分之一，128.1 到 128.8 把剩余挂完，跌破 123.03 降到 25%，反抽 132.3 到 134.84 清干净——这不是撤退，这是把仓位从最差的位置搬到最好的位置。</p>
+<p><strong>Rating</strong>: Sell</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>SELL</strong></p>
+<h3 id="s4-2">Conservative Analyst</h3>
+<p>Conservative Analyst: 我先把结论摆清楚：我支持把 WMT 从标准权重降下来，但我不支持激进派把这件事包装成“高赔率做空机会”，也不支持中性派用“长期趋势未破”来继续满仓持有。交易员这份 Underweight、减半、保留底仓的方向是对的，但执行上要更保守：先减、分批、不融券、不追空、不把 130.03 当成核心止损。对 WMT 来说，SELL 的含义应当是降低多头敞口，而不是建立空头。</p>
+<p>激进派，你说中性派在等一个不会自己出现的确认信号，这一点我同意一半。WMT 现价 126.64 同时跌破 10EMA 128.80、布林中轨 128.09、VWMA 128.58，MACD 柱 -0.61，RSI 从 72.08 两天掉到 51.91，三日下跌均量 34.8 百万股对 21 日均量 25.8 百万股放大约三成半，这些都是实打实的短期派发信号。中性派如果只说“长期结构未破”就继续持有，确实是在把长期均线当免死金牌。但你把同一组数据直接推到“高赔率卖出甚至战术做空”，这一步跨得太大了。WMT 仍在 50SMA 119.75 和 200SMA 118.71 上方 5.7% 和 6.7%，50/200 金叉刚成立，长期结构没有破；这可以说明“先减仓”，但不能说明“趋势崩塌可押注”。保守派和中性派可能低估了短期风险，你也低估了做空一个防御性大盘股在拥挤交易末端的挤仓风险。</p>
+<p>你说防御轮动依赖科技股走弱，这是外部条件，没错。但反过来，一旦科技股继续弱、资金继续找防御，WMT 这种低 beta、必需消费、假日季有客流支撑的名字，恰恰是空头最容易被反抽的标的。世界事务报告里提到 XLP 单日买入 WMT 和 COST 合计 2.666 亿美元、33 个持仓全部加仓、零卖出，这不是精确预测，但它说明被动和防御配置资金还在场。你可以说这是拥挤交易，我也同意；但拥挤交易的保守处理是减仓，不是反向重注。你提出跌破 123.03 后用一小部分仓位做战术空头，止损放 123.5 到 124，风险约 0.8%。问题是 WMT 的 ATR 是 2.90，约占价格 2.29%，0.8% 的止损不到半个 ATR，这在正常日内波动里就是噪音。激进派可以承受这种止损，但 firm 的首要目标是保护资产，不能把一个不到半个 ATR 的止损当成可靠边界；一旦跳空或反抽，实际滑点会超过计划。这个战术空头不是低风险，是把一个本来可以靠减仓解决的问题，变成了需要精确择时的交易。</p>
+<p>你拆保守派的多头叙事，我也拆。黑五赢家、防御轮动、Muse AI 代理、SymMicro 2027 年上线，这些确实不能救下个季度的 EPS。TheStreet 说 WMT 在黑五前取消数千项折扣，Trefis 讨论利润率变薄，WSJ 说配送免运费价格战，这些都是真实的利润率风险。基本面报告里的 9M EPS -5.4%、Q3 单季净利 -19.5%、FCF -22.8%、FCF/净利降到 41%、capex/营收从 2.06% 升到 4.12%、总负债 +9.8%、权益乘数 2.86 到 3.11，这些也都是真问题。但同一份报告也写了营业利润 +16.7%、毛利率 24.73%、经营现金流 +7.2%、现金 13,432、股东权益 100,223 创历史新高。也就是说，WMT 的经营端没有崩，崩的是报表净利、自由现金流和杠杆结构。这个组合支持“降低敞口”，不支持“押注趋势崩塌”。你如果把 EPS 和 FCF 双负增长当成做空发令枪，就忽略了市场可能用时间换空间、在 123 到 120 附近消化，而不是直接断崖。保守派不需要预测这个路径，只需要先把仓位降到能承受任何路径的水平。</p>
+<p>你说 128.1 到 128.8 那个汇合带卖出很聪明，止损 130.03 只有 1.2%，向下到 123.03 是 4.3%，赔率三比一以上。这个交易结构在纸面上成立，但我作为风险分析要指出两个问题。第一，130.03 距现价 126.64 只有 2.68%，小于 1 个 ATR 2.90；这不是一个可靠的“失效点”，正常波动就能打掉。第二，如果价格根本不反弹到 128.1 到 128.8，而是先跌破 126.35、再测试 125.07，你的剩余减仓单还挂在上方，就会留下过多敞口。保守的调整不是把卖出价挂得更漂亮，而是先确保减仓完成：现价 126 到 127 至少执行目标减仓的一半，能承受滑点就直接降到目标区间下端；128.1 到 128.8 的挂单只是优化成交，不是必要条件。若价格先跌破 126.35，剩余减仓单应该下移执行，而不是继续等反弹。130.03 只适合作为“卖出反弹”这个战术动作的失效参考，不适合作为核心持仓的风险止损；真正的趋势失效参考应看 132.3 到 134.84 这个第三次成顶区，尤其日收盘站上 134.84 才需要重新评估空头/减仓逻辑。</p>
+<p>再说中性派。中性派还没发言，但技术报告已经给出 Hold，理由是长期上升趋势中的短期回调、金叉刚成立、长期结构未破。我要直接问：长期结构未破，和现在继续持有标准权重，是一回事吗？WMT 现价下方到 50SMA 119.75 有 5.75% 的空间，到 200SMA 118.71 有 6.68% 的空间。所谓“长期趋势还在”，翻译成风险语言就是“跌 5.7% 才碰到第一道像样的中期防线”。这不是持有标准权重的理由，这是先减仓的理由。金叉是 11 月 27 日到 11 月 30 日之间才成立，只有两个交易日，报告自己都说需要价格站回 128 上方来验证。一个还没验证的金叉，不能抵消价格跌破三条短线基准、MACD 高位死叉、RSI 快速降温、下跌放量这三四重短期负面。中性派可以说“不追空”，我同意；但“不追空”不等于“继续满仓”。WMT 现在不是没有下行空间：RSI 51.91 完全中性，不超卖；布林 %B 约 34%，在下半区但远离下轨；ATR 2.90 说明日均波动还有 2.29%。这些数据不支持恐慌，但支持把仓位降到能承受 123.03 甚至 119.75 的水平。</p>
+<p>中性派可能还会说，支撑集群 123.03 到 123.47 很近，向下只有 2.5% 到 2.9%，向上到 132.3 有 4.5%，风险回报对多头不差。但问题在概率：132.31 到 134.84 已经是 2026 年 2 月 13 日、5 月 19 日、11 月 25 到 27 日第三次成顶，MACD 和 RSI 还有顶背离。上方是第三次失败的天花板，下方是第一次测试的支撑集群，这种风险回报不能只看距离，还要看阻力的质量。中性派把“长期趋势向上”当成基准情景，但短期价格行为已经在说：先消化，再决定。持有标准权重等消化，是在用资产承受不必要的波动。</p>
+<p>情绪报告也要看清楚。它给 Mildly Bullish 6.1/10，但置信度 low；Reddit 三个子版块抓取失败，StockTwits 只有 25 条、80% 无标签，0 条看空标签是分类不充分，不是没人看空。实际帖子里有“跌向 120”“等 114 到 115 缺口”“已获利了结 70%”这种动量衰竭语言。这个情绪数据不能支持激进做空，但同样不能支持中性派继续满仓。它最多支持一件事：WMT 的防御叙事还在，但短线信念很低，减仓比加仓合理。</p>
+<p>世界事务报告给 Buy，但它自己承认 FRED 全部调用失败、Polymarket 拒绝提供数据，整份 Buy 背后没有验证过的宏观数字。它还建议分批建仓、留出 118 到 122 的补仓空间。这句话本身就是在承认下行到 118 到 122 是真实路径。既然最看多的人都说要留子弹在 118 到 122，那现在在 126.64 保持标准权重甚至加仓，逻辑上说不通。保守派不需要否认 WMT 的长期价值，只需要说：在 EPS 和 FCF 双负、杠杆抬升、价格跌破短线基准、上方三次成顶的组合下，先降低敞口，把子弹留到更好的位置。</p>
+<p>所以我的调整方案是这样。方向支持交易员的 SELL，但把它定义为降低 WMT 多头敞口，不是做空。若当前是标准权重，目标先降到标准权重的 40% 到 60%；如果账户集中度高、成本高、或者使用杠杆，直接取 40% 或更低；如果只是低集中度核心仓，可以保留 50% 到 60%，但不要加。执行上，现价 126 到 127 至少先减到目标区间内，不要只减三分之一然后等 128.1 到 128.8；能承受滑点就直接卖到剩余 60% 或 50%，剩余挂 128.1 到 128.8 只是优化，不是依赖。若价格先跌破 126.35，剩余减仓单下移执行；若跌破 123.03 且量能超过 35 百万股，按计划降到 25% 或更低，但不建立战术空头。若反抽到 132.3 到 134.84，清完残余减仓额度；若日收盘站上 134.84，才重新评估减仓逻辑，而不是在 130.03 被正常波动打掉后就慌。若当前没有 WMT 持仓，SELL 评级意味着不追多、不新建多头，也不建议融券做空；等价格重新站回 128.8 并放量确认，或者跌到 123 到 120 区间出现明确止跌，再谈风险可控的参与。</p>
+<p>激进派的问题是把“减仓”升级成了“做空”，把“短期弱势”当成了“趋势崩塌”，还在一个不到半个 ATR 的止损上建立战术空头，这不是保守，这是用精确择时去换一个本来不需要承担的风险。中性派的问题是把“长期趋势未破”当成了“继续持有标准权重”的理由，忽略了 5.7% 的空气垫、第三次成顶、EPS 和 FCF 双负、杠杆抬升这些近在眼前的威胁。交易员这份计划的核心——Underweight、减半、保留底仓、跌破 123.03 再降、反抽 132.3 到 134.84 清完——是三者里最符合保护资产、降低波动、保留长期选择权的方案。我要做的调整只是让它更保守：先执行减仓，不依赖反弹；不融券；不追空；用仓位控制代替精确止损；用 132.3 到 134.84 作为重新评估的上方边界，而不是用 130.03 去赌短线。</p>
+<p><strong>Rating</strong>: Sell</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>SELL</strong></p>
+<h3 id="s4-3">Neutral Analyst</h3>
+<p>Neutral Analyst: 我作为中性风险分析师，先把结论说清楚：WMT 这笔卖出决定方向我支持，但必须把 SELL 定义成“降低多头敞口、Underweight”，而不是融券做空，也不是清仓押注趋势崩塌。激进派和保守派各自抓对了一半，但都把各自那一半推得太远。激进派看到了短期派发和基本面报表压力，却把减仓升级成战术空头；保守派看到了长期结构未破和拥挤防御交易的反抽风险，却可能把执行做得过于被动，浪费了 128.1 到 128.8 这个卖出汇合带。</p>
+<p>先挑战激进派。你对 WMT 短期风险的把握是扎实的：价格同时跌破 10EMA 128.80、布林中轨 128.09、VWMA 128.58，MACD 柱 -0.61，RSI 从 72.08 两天降到 51.91，三日下跌均量约 34.8 百万股，对 21 日均量 25.8 百万股放大约三成半，这些确实支持减仓。EPS -5.4%、Q3 净利 -19.5%、FCF -22.8%、FCF/净利降到 41%、capex/营收升到 4.12%、权益乘数从 2.86 到 3.11，也确实是报表层面的压力。但问题在于，你把这些证据直接推到“高赔率做空机会”，这一步跨得太大了。WMT 仍在 50SMA 119.75 和 200SMA 118.71 上方 5.7% 和 6.7%，金叉虽然只有两个交易日、需要站回 128 上方验证，但长期结构毕竟没破。更关键的是，基本面报告同时显示营业利润 +16.7%、毛利率 24.73%、经营现金流 +7.2%、现金 13,432、股东权益 100,223 创历史新高。经营端没有崩，崩的是报表净利、自由现金流和杠杆结构。这个组合支持降低敞口，不支持押注趋势崩塌。你还提出跌破 123.03 后用一小部分仓位做战术空头，止损 123.5 到 124，风险约 0.8%。但 WMT 的 ATR 是 2.90，约占价格 2.29%，0.8% 的止损不到半个 ATR，正常日内波动就能打掉，跳空或反抽时滑点还会扩大。这不是有边界的高赔率交易，而是把一个本来可以用仓位控制解决的问题，变成了需要精确择时的交易。还有，XLP 单日买入 WMT 和 COST 合计 2.666 亿美元、33 个持仓全部加仓、零卖出，这说明被动和防御配置资金还在场；WMT 这种低 beta、必需消费、假日季有客流支撑的名字，在拥挤交易末端反而容易被反抽。你可以说这是拥挤交易，我同意，但拥挤交易的保守处理是减仓，不是反向重注。世界事务报告给 Buy 确实有宏观数据缺口，FRED 全部调用失败、Polymarket 拒绝提供 2026-12-02 数据，12 月 9 日 FOMC 的“加息”说法也只是单一来源未验证；但正因如此，我们更不应该在没有宏观验证的情况下重注方向。基本面报告也明确说估值数据被 withheld，所以“没有估值锚”是双向不确定性：它既不能证明 WMT 便宜，也不能证明 WMT 高估到可以做空。你的减仓逻辑成立，做空逻辑不成立。</p>
+<p>再挑战保守派。你提出 SELL 应定义为降低 WMT 多头敞口、不是建立空头，不融券、不追空、不把 130.03 当核心止损，这些我都同意。你把 130.03 距现价只有 2.68%、小于 1 个 ATR 2.90 的问题指出来，非常关键；把 132.3 到 134.84 这个第三次成顶区作为重新评估的上方边界，也比拿 130.03 赌短线更稳健。但你的方案有一个执行上的弱点：你把 128.1 到 128.8 的挂单只当成“优化成交”，这可能会浪费一个真实的卖出优势。VWMA 128.58 高于现价 126.64，说明近一个月买入者平均浮亏，反弹到 128.1 到 128.8 会面临解套抛压；布林中轨 128.09、VWMA 128.58、10EMA 128.80 三线汇合，距现价只有 1.2% 到 1.7%，这确实是减仓的好位置。平衡做法不是依赖它，而是先执行一部分，再把剩余减仓单挂在那里作为条件单。你说“先减不依赖反弹”是对的，但如果价格先跌破 126.35，剩余减仓单必须下移执行，不能继续等 128.1 到 128.8；这一点你提了，很好。另一个问题是，40% 到 60% 的目标区间需要按账户情况细化，不能机械套用。如果账户集中度高、成本高或使用杠杆，直接取 40% 或更低是合理的；如果只是低集中度核心仓，保留 50% 到 60% 也可以，但不能加。保守派还需要给没有 WMT 持仓的人更明确的指引：SELL 意味着不追多、不新建多头、不融券做空，等待价格重新站回 128.8 并放量确认，或者跌到 123 到 120 区间出现明确止跌，再谈风险可控的参与。否则“降低敞口”对空仓者没有操作含义。保守派可能过度强调长期趋势未破，但你也承认短期派发信号真实；所以关键不是继续持有标准权重，而是把仓位降到能承受 123.03 甚至 119.75 的水平。</p>
+<p>中性派那份技术报告给 Hold，我同样要批评。它说 WMT 是长期上升趋势中的短期回调，金叉刚成立、长期结构未破，所以不追多也不做空。这个判断本身没错，但“不追空”不等于“继续持有标准权重”。WMT 现价下方到 50SMA 119.75 有 5.75% 的空间，到 200SMA 118.71 有 6.68% 的空间；所谓“长期趋势还在”，翻译成风险语言就是“跌 5.7% 才碰到第一道像样的中期防线”。一个只有两个交易日、尚未被 128 上方验证的金叉，不能抵消价格跌破三条短线基准、MACD 高位死叉、RSI 快速降温、下跌放量这四重短期负面。RSI 51.91 完全中性、不超卖，布林 %B 约 34% 在下半区但远离下轨，ATR 2.90 说明日均波动还有 2.29%；这些数据不支持恐慌，但支持把仓位降到能承受 123.03 甚至 119.75 的水平。情绪报告给 Mildly Bullish 6.1/10，但置信度 low，Reddit 三个子版块抓取失败，StockTwits 只有 25 条、80% 无标签，0 条看空标签是分类不充分，不是没人看空；实际帖子里有“跌向 120”“等 114 到 115 缺口”“已获利了结 70%”这种动量衰竭语言。这个情绪数据不能支持激进做空，但同样不能支持中性派继续满仓。它最多支持一件事：WMT 的防御叙事还在，但短线信念很低，减仓比加仓合理。世界事务报告给 Buy，但它自己承认 FRED 全部调用失败、Polymarket 拒绝提供数据，整份 Buy 背后没有验证过的宏观数字；它还建议分批建仓、留出 118 到 122 的补仓空间。这句话本身就是在承认下行到 118 到 122 是真实路径。既然最看多的人都说要留子弹在 118 到 122，那现在在 126.64 保持标准权重甚至加仓，逻辑上说不通。</p>
+<p>所以我的平衡方案是这样。对 WMT 的评级维持 Sell，但含义是降低多头敞口，不是融券做空。若当前是标准权重，目标先降到标准权重的 40% 到 60%；如果账户集中度高、成本高或使用杠杆，直接取 40% 或更低；如果只是低集中度核心仓，可以保留 50% 到 60%，但不要加。执行上，现价 126 到 127 至少先执行目标减仓额度的一半，能承受滑点就直接降到目标区间下端；剩余挂 128.1 到 128.8 作为优化成交，但不是必要条件。若价格先跌破 126.35，剩余减仓单下移执行，而不是继续等反弹。若跌破 123.03 且量能超过 35 百万股，按计划降到 25% 或更低，但不建立战术空头。若反抽到 132.3 到 134.84，清完残余减仓额度；若日收盘站上 134.84，才重新评估减仓逻辑，而不是在 130.03 被正常波动打掉后就慌。130.03 只适合作为“卖出反弹”这个战术动作的失效参考，不适合作为核心持仓的风险止损；真正的趋势失效参考应看 132.3 到 134.84 这个第三次成顶区，核心下行风险看 123.03 和 118.71 到 119.75。若当前没有 WMT 持仓，SELL 评级意味着不追多、不新建多头，也不建议融券做空；等价格重新站回 128.8 并放量确认，或者跌到 123 到 120 区间出现明确止跌，再谈风险可控的参与。考虑到 ATR 已升到 2.90、占价 2.29%，同样风险预算下仓位应比 10 月底缩小约两成，这与 40% 到 60% 的目标是一致的。</p>
+<p>平衡不是骑墙，而是让仓位匹配不确定性。WMT 的长期趋势、经营质量、防御资金流和 AI/自动化期权值得保留一部分底仓；短期派发、EPS 与 FCF 双负、杠杆抬升、132.3 到 134.84 三次成顶、估值数据缺失，又要求我们把交易性敞口降下来。激进派把减仓升级成做空，承担了不必要的挤仓和滑点风险；保守派不追空是对的，但执行上可以更条件化，先减一部分、剩余利用 128.1 到 128.8 的汇合带，而不是完全放弃反弹卖；中性派的 Hold 把长期结构当成了继续持有标准权重的理由，忽略了 5.7% 的空气垫和短期派发。对 WMT 来说，最可持续的策略是 Underweight、分批减、保留底仓、不融券、不追空，用 123.03 和 132.3 到 134.84 作为上下边界来管理剩余仓位。</p>
+<p><strong>Rating</strong>: Sell</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>SELL</strong></p>
+</section><section id="s5"><h2>V. Portfolio Manager Decision</h2><h3 id="s5-1">Portfolio Manager</h3>
+<p><strong>Rating</strong>: Underweight</p>
+<p><strong>Executive Summary</strong>: WMT 定为 Underweight：方向是&quot;降低多头敞口&quot;，不是做空、不是清仓。以标准权重 100% 为基准，把 WMT 降到 40%–60%（集中度高、成本高或用杠杆者直接取 40% 或更低，低集中度核心仓可留 50%–60%，但不许加）。执行上现价 126–127 先完成目标减仓额度的一半以上（不等反弹），剩余挂在 128.1–128.8 汇合带（布林中轨 128.09／VWMA 128.58／10EMA 128.80）作为条件单优化成交；若先跌破 126.35 则把剩余减仓单下移执行。风控：跌破 123.03 且量能超 35 百万股降到 25% 或更低；日收盘跌破 118.7（200SMA 一带）清到象征性水平；反抽至 132.3–134.84 把残余减仓额度清完；日收盘站上 134.84 才重新评估。不融券、不建战术空头、不追高。</p>
+<p><strong>Investment Thesis</strong>: 三位风险分析师实际上在一件事上完全一致：这个 SELL 是&quot;减配&quot;，不是&quot;押注崩塌&quot;——激进派把减仓升级为战术空头（跌破 123.03 后止损 123.5–124）被另外两位用硬数据驳回：WMT 的 ATR 2.90 约占价格 2.29%，0.8% 的止损不到半个 ATR，且低 beta 必需消费龙头在假日季、XLP 单日买入 WMT+COST 合计 2.666 亿美元、33 个持仓全部加仓零卖出的防御资金背景下，是挤仓风险最高的标的之一。这个反驳成立，所以不接受做空腿。</p>
+<p>减仓腿的证据是扎实的、且多头无法伪证：股东实际拿到的是 9M EPS 2.09 对 2.21（-5.4%）、Q3 单季净利 -19.5%、Q3 营业利润 7,770 而净利仅 4,945（线下净拖累从约 553 扩到约 2,825）；FCF 6,815 对 8,825（-22.8%），FCF/净利从 FY2024 的 97% 掉到 41%；capex/营收从 FY2020 的 2.06% 翻到 4.12%（同比 +21.4%）；总负债 +9.8% 到 211,392、权益乘数 2.86→3.11。多头对&quot;利息与财务负担是否结构性&quot;只给了&quot;噪音&quot;的定性判断，没有证据；&quot;投资周期&quot;是解释，不是回报的验证。</p>
+<p>技术面与之一致且时点明确：126.64 同时位于 10EMA 128.80、布林中轨 128.09、VWMA 128.58 之下，MACD 柱 -0.61（高位死叉），RSI 从 72.08 两日砸到 51.91 仍未超卖，三日下跌均量约 34.8 百万股对 21 日均量 25.8 百万股放大约三成半——是放量派发而非缩量回踩。上方 132.31–134.84 已是 2026 年 2 月 13 日、5 月 19 日、11 月 25–27 日第三次成顶（约 +5%~+6.5%），下方到 123.03 支撑集群仅约 3%。且 50SMA 119.75／200SMA 118.71 的&quot;长期结构未破&quot;翻译成风险语言是：跌 5.7% 才碰到第一道像样的中期防线；11 月 27–30 日才成立、仅两个交易日、报告自己都要求站回 128 验证的金叉，不足以支撑继续满配。中性派的 Hold 把&quot;长期未破&quot;当成了继续持有的免死金牌。</p>
+<p>为什么不给 Sell/清仓：营业利润 +16.7%、营业利润率 4.49%（近九年高位）、毛利率连续四年扩张到 24.73%、Q2 单季营业利润率 5.04%、经营现金流 +7.2%、现金 13,432、股东权益 100,223 创历史新高、经营现金流/净利 177%、股价仍在 200SMA 上方约 6.7%——经营端没有崩，崩的是报表净利、自由现金流与杠杆结构。这个组合支持&quot;不要在这个位置付满价并下调仓位&quot;，不支持&quot;卖出/回避&quot;或趋势崩塌的押注。世界事务团队的 Buy 也不可信：FRED 全部调用失败、Polymarket 拒绝提供数据，整份 Buy 背后没有验证过的宏观数字，且其&quot;留出 118–122 补仓空间&quot;本身已承认下行路径真实存在。</p>
+<p>改变结论需要看到的证据（按季度跟踪，且设时间检查点以避免像 ROP、MRNA 那样让减配仓位在自身升级条件被满足时无人复核）：FCF/净利回到 60% 以上、营业利润与净利润缺口收窄（Q3 线下拖累 2,825 明显回落）、capex/营收见顶回落、总负债同比增速降到营收增速以下；Q4 重点核对假日备货消化——流动资产同比 +23.6% 远快于营收 +5%~6%，若出现清库或毛利率回吐，直接清仓而非减配。价格端：收复 128.8 且量能高于 21 日均量，或回踩 123.03 企稳且量能收缩，二者之一成立才重启加仓评估，并按事先写好的对称触发器执行，不在 5 个交易日的价格噪音里改主意。数据缺口需补齐：估值倍数、市值、52 周区间、内部人交易、Reddit 情绪样本均缺失，且存在 126.64 与 131.94 两个价格锚，交易前须以最新收盘统一口径。</p>
+<p><strong>Price Target</strong>: 123.0</p>
+<p><strong>Time Horizon</strong>: 3-6 个月</p>
+</section>
+</main>
+<footer class="credit"><a href="https://github.com/TauricResearch/TradingAgents" rel="noopener">TradingAgents</a> powered by <a class="brand" href="https://github.com/TauricResearch" rel="noopener">Tauric Research</a></footer>
+</div>
+<a class="to-top" href="#top">Top</a>
+</body>
+</html>
