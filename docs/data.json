@@ -42,7 +42,12 @@
      "reason": "三连跌回调信号",
      "ref_price": 57.51,
      "est_shares": 24,
-     "ai": null
+     "ai": {
+      "rating": "Underweight",
+      "rating_zh": "减持",
+      "agrees": false,
+      "report": "ai/2026-12-04_PYPL.html"
+     }
     }
    ],
    "position": {
@@ -1222,8 +1227,8 @@
  ],
  "ai": {
   "model": "deepseek-flash",
-  "runs": 19,
-  "total_cost": 3.87,
+  "runs": 20,
+  "total_cost": 4.09,
   "currency": "CNY"
  }
 }
