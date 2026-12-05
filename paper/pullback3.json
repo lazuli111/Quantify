@@ -7,11 +7,25 @@
   "entry_date": "2026-12-03",
   "entry_price": 125.2626,
   "shares": 10,
-  "held_days": 1,
+  "held_days": 2,
   "entry_fees": 0.12526259694671632,
   "stop": null
  },
- "pending": [],
+ "pending": [
+  {
+   "action": "sell",
+   "symbol": "WMT",
+   "reason": "收盘高于前一天最高价",
+   "ref_price": 126.76
+  },
+  {
+   "action": "buy",
+   "symbol": "PYPL",
+   "reason": "三连跌回调信号",
+   "ref_price": 57.51,
+   "est_shares": 24
+  }
+ ],
  "trades": [
   {
    "symbol": "AMAT",
@@ -317,6 +331,11 @@
    "date": "2026-12-03",
    "equity": 1385.14,
    "qqq": 672.16
+  },
+  {
+   "date": "2026-12-04",
+   "equity": 1392.34,
+   "qqq": 654.41
   }
  ],
  "quota_used_hkd": {
@@ -330,5 +349,5 @@
   "2026-12"
  ],
  "fees_paid": 11.840933727552548,
- "last_processed": "2026-12-03"
+ "last_processed": "2026-12-04"
 }
