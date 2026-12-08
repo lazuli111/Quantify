@@ -1,31 +1,17 @@
 {
  "start_date": "2026-10-13",
  "capital": 1300.0,
- "cash": 124.73667546625074,
+ "cash": 15.81401925185719,
  "position": {
-  "symbol": "WMT",
-  "entry_date": "2026-12-03",
-  "entry_price": 125.2626,
-  "shares": 10,
-  "held_days": 2,
-  "entry_fees": 0.12526259694671632,
+  "symbol": "PYPL",
+  "entry_date": "2026-12-07",
+  "entry_price": 57.9089,
+  "shares": 24,
+  "held_days": 1,
+  "entry_fees": 0.1389814585647583,
   "stop": null
  },
- "pending": [
-  {
-   "action": "sell",
-   "symbol": "WMT",
-   "reason": "收盘高于前一天最高价",
-   "ref_price": 126.76
-  },
-  {
-   "action": "buy",
-   "symbol": "PYPL",
-   "reason": "三连跌回调信号",
-   "ref_price": 57.51,
-   "est_shares": 24
-  }
- ],
+ "pending": [],
  "trades": [
   {
    "symbol": "AMAT",
@@ -143,6 +129,19 @@
    "fees": 0.27,
    "pnl": 11.65,
    "ret_pct": 0.87
+  },
+  {
+   "symbol": "WMT",
+   "entry_date": "2026-12-03",
+   "entry_price": 125.26,
+   "exit_date": "2026-12-07",
+   "exit_price": 128.12,
+   "shares": 10.0,
+   "held_days": 2,
+   "reason": "收盘高于前一天最高价",
+   "fees": 0.25,
+   "pnl": 28.28,
+   "ret_pct": 2.258
   }
  ],
  "skipped": [],
@@ -336,18 +335,23 @@
    "date": "2026-12-04",
    "equity": 1392.34,
    "qqq": 654.41
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 1403.97,
+   "qqq": 644.16
   }
  ],
  "quota_used_hkd": {
   "2026-10": 59992.19397083817,
   "2026-11": 82858.65834819488,
-  "2026-12": 30741.978430065537
+  "2026-12": 51575.57260711327
  },
  "months_charged": [
   "2026-10",
   "2026-11",
   "2026-12"
  ],
- "fees_paid": 11.840933727552548,
- "last_processed": "2026-12-04"
+ "fees_paid": 12.10803108879675,
+ "last_processed": "2026-12-07"
 }
