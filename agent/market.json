@@ -1,768 +1,278 @@
 {
- "updated": "2026-12-08T04:10+00:00",
+ "updated": "2026-12-08T06:30+00:00",
  "marks": {
-  "XBIUSDT": {
-   "mark": 161.83,
-   "funding_rate": 0.00027944,
-   "next_funding": 1796716800000
-  },
-  "NETUSDT": {
-   "mark": 367.31765372,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "ORCLUSDT": {
-   "mark": 95.75,
-   "funding_rate": 0.00021996,
-   "next_funding": 1796716800000
-  },
-  "CEGUSDT": {
-   "mark": 244.2,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "EWZUSDT": {
-   "mark": 31.00855865,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "CRDOUSDT": {
-   "mark": 97.59,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "FLEXUSDT": {
-   "mark": 71.02,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "FRHCUSDT": {
-   "mark": 141.12551389,
-   "funding_rate": 0.00146768,
-   "next_funding": 1796716800000
-  },
-  "EWZSUSDT": {
-   "mark": 11.035,
-   "funding_rate": -0.00335252,
-   "next_funding": 1796716800000
-  },
-  "AAPLUSDT": {
-   "mark": 348.72337692,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "HOODUSDT": {
-   "mark": 68.92,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "NIOUSDT": {
-   "mark": 2.363,
-   "funding_rate": 2.772e-05,
-   "next_funding": 1796716800000
-  },
-  "DDOGUSDT": {
-   "mark": 176.01,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "ANTUSDT": {
-   "mark": 115.82,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "AMCUSDT": {
-   "mark": 3.25380724,
-   "funding_rate": -0.00140544,
-   "next_funding": 1796716800000
-  },
-  "TTWOUSDT": {
-   "mark": 231.92726269,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "EIDOUSDT": {
-   "mark": 10.72995574,
-   "funding_rate": -0.01357049,
-   "next_funding": 1796716800000
-  },
-  "NFLXUSDT": {
-   "mark": 59.2332378,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "TZAUSDT": {
-   "mark": 49.51314108,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "BNCUSDT": {
-   "mark": 2.53754795,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "GTLBUSDT": {
-   "mark": 54.165972,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "ZSUSDT": {
-   "mark": 276.4,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "ARMUSDT": {
-   "mark": 157.46821182,
-   "funding_rate": 4.195e-05,
-   "next_funding": 1796716800000
-  },
-  "COINUSDT": {
-   "mark": 97.51,
-   "funding_rate": 1.15e-05,
-   "next_funding": 1796716800000
-  },
-  "WDCUSDT": {
-   "mark": 304.72429238,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "MDBUSDT": {
-   "mark": 259.78966701,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "AAOIUSDT": {
-   "mark": 36.71,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "MRNAUSDT": {
-   "mark": 259.41,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "NVDAUSDT": {
-   "mark": 133.29147399,
-   "funding_rate": 0.00010879,
-   "next_funding": 1796716800000
-  },
-  "COHRUSDT": {
-   "mark": 248.56,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "ETNUSDT": {
-   "mark": 331.29021634,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "SHOPUSDT": {
-   "mark": 148.50374427,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "BWETUSDT": {
-   "mark": 810.98,
-   "funding_rate": 0.00170072,
-   "next_funding": 1796716800000
-  },
-  "SKHYUSDT": {
-   "mark": 127.35990562,
-   "funding_rate": 0.00025786,
-   "next_funding": 1796716800000
-  },
-  "SPYUSDT": {
-   "mark": 723.23,
-   "funding_rate": 1.672e-05,
-   "next_funding": 1796716800000
-  },
-  "AKAMUSDT": {
-   "mark": 107.66487262,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "MCDUSDT": {
-   "mark": 284.00690134,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "PYPLUSDT": {
-   "mark": 57.78,
-   "funding_rate": -2.45e-05,
-   "next_funding": 1796716800000
-  },
-  "STRCUSDT": {
-   "mark": 91.37,
-   "funding_rate": 0.0007934,
-   "next_funding": 1796716800000
-  },
-  "RDWUSDT": {
-   "mark": 6.724,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "AMATUSDT": {
-   "mark": 317.46192646,
-   "funding_rate": 5.624e-05,
-   "next_funding": 1796716800000
-  },
-  "NOKUSDT": {
-   "mark": 7.84484205,
-   "funding_rate": 0.00049559,
-   "next_funding": 1796716800000
-  },
-  "DJTUSDT": {
-   "mark": 3.4870226,
-   "funding_rate": -0.00035708,
-   "next_funding": 1796716800000
-  },
-  "ACNUSDT": {
-   "mark": 247.78247939,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "PFEUSDT": {
-   "mark": 28.95,
-   "funding_rate": 0.0006935,
-   "next_funding": 1796716800000
-  },
-  "HIMSUSDT": {
-   "mark": 14.53525566,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "HUTUSDT": {
-   "mark": 57.52,
-   "funding_rate": 0.00215516,
-   "next_funding": 1796716800000
-  },
-  "ONDSUSDT": {
-   "mark": 4.11723605,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "ZMUSDT": {
-   "mark": 89.79,
-   "funding_rate": -0.00087662,
-   "next_funding": 1796716800000
-  },
-  "APLDUSDT": {
-   "mark": 13.51,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "GPROUSDT": {
-   "mark": 0.50411295,
-   "funding_rate": -0.00125428,
-   "next_funding": 1796716800000
-  },
-  "ZCSHUSDT": {
-   "mark": 20.31,
-   "funding_rate": 0.00152178,
-   "next_funding": 1796716800000
-  },
-  "XOMUSDT": {
-   "mark": 162.26,
-   "funding_rate": -0.00069157,
-   "next_funding": 1796716800000
-  },
-  "RKLBUSDT": {
-   "mark": 55.52292374,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "GSUSDT": {
-   "mark": 804.71490561,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "MRVLUSDT": {
-   "mark": 150.40908597,
-   "funding_rate": 7.098e-05,
-   "next_funding": 1796716800000
-  },
-  "USDEXUSDT": {
-   "mark": 3.75786551,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "VRTUSDT": {
-   "mark": 178.82,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "TSLAUSDT": {
-   "mark": 369.58134601,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "QCOMUSDT": {
-   "mark": 157.65187933,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "UBERUSDT": {
-   "mark": 64.01,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "MRKUSDT": {
-   "mark": 143.08222824,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "PATHUSDT": {
-   "mark": 10.32,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "AMGNUSDT": {
-   "mark": 479.94,
-   "funding_rate": -0.00018924,
-   "next_funding": 1796716800000
-  },
-  "AMDUSDT": {
-   "mark": 438.85936978,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "GOOGLUSDT": {
-   "mark": 288.76357167,
-   "funding_rate": 0.0002542,
-   "next_funding": 1796716800000
-  },
-  "MUUSDT": {
-   "mark": 691.0623988,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "BABAUSDT": {
-   "mark": 87.80524476,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "CRMUSDT": {
-   "mark": 180.1,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "QNTXUSDT": {
-   "mark": 50.16,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "EWTUSDT": {
-   "mark": 86.2,
-   "funding_rate": -0.00011652,
-   "next_funding": 1796716800000
-  },
-  "HPEUSDT": {
-   "mark": 44.58,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "DKNGUSDT": {
-   "mark": 17.64,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "JNJUSDT": {
-   "mark": 267.27,
-   "funding_rate": -0.00135736,
-   "next_funding": 1796716800000
-  },
-  "METAUSDT": {
-   "mark": 655.02828096,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "TEMUSDT": {
-   "mark": 61.57,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "TSMUSDT": {
-   "mark": 346.15683962,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "VUSDT": {
-   "mark": 433.56,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "MSFTUSDT": {
-   "mark": 460.02404757,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "COSTUSDT": {
-   "mark": 1092.3255475,
-   "funding_rate": -0.00030136,
-   "next_funding": 1796716800000
-  },
-  "LYTEUSDT": {
-   "mark": 14.94,
-   "funding_rate": 0.00375847,
-   "next_funding": 1796716800000
-  },
-  "AMDLUSDT": {
-   "mark": 31.86278343,
-   "funding_rate": -0.00049725,
-   "next_funding": 1796716800000
-  },
-  "BOTUSDT": {
-   "mark": 19.82584325,
-   "funding_rate": 7.124e-05,
-   "next_funding": 1796716800000
-  },
-  "ABBVUSDT": {
-   "mark": 288.45,
-   "funding_rate": -0.00030502,
-   "next_funding": 1796716800000
-  },
-  "NVOUSDT": {
-   "mark": 40.97897007,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "SECZUSDT": {
-   "mark": 5.91710941,
-   "funding_rate": 0.00012641,
-   "next_funding": 1796716800000
-  },
-  "SHAZUSDT": {
-   "mark": 21.99338803,
-   "funding_rate": 0.00325673,
-   "next_funding": 1796716800000
-  },
-  "SMRUSDT": {
-   "mark": 3.31028498,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "PAYPUSDT": {
-   "mark": 12.64521,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "UVXYUSDT": {
-   "mark": 21.05418333,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "AGPUUSDT": {
-   "mark": 5.551,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "OKLOUSDT": {
-   "mark": 18.87,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "NBISUSDT": {
-   "mark": 96.89151753,
-   "funding_rate": 0.0001781,
-   "next_funding": 1796716800000
-  },
-  "SPCXUSDT": {
-   "mark": 130.07,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "VKTXUSDT": {
-   "mark": 32.16419291,
-   "funding_rate": 0.0009644,
-   "next_funding": 1796716800000
-  },
-  "JPMUSDT": {
-   "mark": 315.16,
-   "funding_rate": -1.553e-05,
-   "next_funding": 1796716800000
-  },
-  "TEAMUSDT": {
-   "mark": 133.64212988,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "CRWVUSDT": {
-   "mark": 47.0024512,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "SMHUSDT": {
-   "mark": 430.65365989,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "KSTRUSDT": {
-   "mark": 19.33,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "SQQQUSDT": {
-   "mark": 46.25,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "SONYUSDT": {
-   "mark": 26.21893258,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "DELLUSDT": {
-   "mark": 341.66141606,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "RAMUSDT": {
-   "mark": 4.797,
-   "funding_rate": -0.00073737,
-   "next_funding": 1796716800000
-  },
-  "AXTIUSDT": {
-   "mark": 35.1616658,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "TXNUSDT": {
-   "mark": 277.88,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "AMZNUSDT": {
-   "mark": 256.04,
-   "funding_rate": 3.95e-06,
-   "next_funding": 1796716800000
-  },
-  "WENUSDT": {
-   "mark": 9.68060774,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "SNPSUSDT": {
-   "mark": 402.35645184,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "SOXXUSDT": {
-   "mark": 134.29333768,
-   "funding_rate": 0.00024744,
-   "next_funding": 1796716800000
-  },
-  "RUMUSDT": {
-   "mark": 4.01248686,
-   "funding_rate": 0.00139517,
-   "next_funding": 1796716800000
-  },
-  "DRAMUSDT": {
-   "mark": 40.30791369,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "APPUSDT": {
-   "mark": 391.34630287,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "USARUSDT": {
-   "mark": 6.854,
-   "funding_rate": -0.00021622,
-   "next_funding": 1796716800000
-  },
-  "CRMLUSDT": {
-   "mark": 2.72630133,
-   "funding_rate": -0.00056734,
-   "next_funding": 1796716800000
-  },
-  "SOXLUSDT": {
-   "mark": 35.08130132,
-   "funding_rate": 5.946e-05,
-   "next_funding": 1796716800000
-  },
-  "BSPUSDT": {
-   "mark": 42.44281914,
-   "funding_rate": 0.00050175,
-   "next_funding": 1796716800000
-  },
-  "STMUSDT": {
-   "mark": 41.62,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "BBXUSDT": {
-   "mark": 10.28543671,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "MDTUSDT": {
-   "mark": 94.07923968,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "RIVNUSDT": {
-   "mark": 11.88528424,
+  "GEVUSDT": {
+   "mark": 741.08,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
   "IGVUSDT": {
-   "mark": 98.89280702,
-   "funding_rate": -0.00107907,
+   "mark": 99.33065121,
+   "funding_rate": -4.314e-05,
    "next_funding": 1796716800000
   },
-  "TMFUSDT": {
-   "mark": 28.99481023,
+  "RDWUSDT": {
+   "mark": 6.78506298,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "FLNCUSDT": {
-   "mark": 5.1675868,
-   "funding_rate": 0.00038274,
-   "next_funding": 1796716800000
-  },
-  "BRKBUSDT": {
-   "mark": 578.05,
+  "SMHUSDT": {
+   "mark": 433.86677334,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "TWSTUSDT": {
-   "mark": 108.7175071,
-   "funding_rate": 0.00038429,
-   "next_funding": 1796716800000
-  },
-  "CRWDUSDT": {
-   "mark": 248.2,
+  "SONYUSDT": {
+   "mark": 26.08473536,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "PANWUSDT": {
-   "mark": 463.03178341,
+  "NIOUSDT": {
+   "mark": 2.36144417,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "CRCLUSDT": {
-   "mark": 45.45011545,
-   "funding_rate": 0.0,
+  "AXTIUSDT": {
+   "mark": 35.75,
+   "funding_rate": 0.00013436,
    "next_funding": 1796716800000
   },
-  "FWDIUSDT": {
-   "mark": 2.98248682,
+  "PLTRUSDT": {
+   "mark": 179.59178595,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
   "QQQUSDT": {
-   "mark": 648.00546499,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "GLWUSDT": {
-   "mark": 108.97,
-   "funding_rate": 0.00019659,
-   "next_funding": 1796716800000
-  },
-  "IWMUSDT": {
-   "mark": 271.77,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "CYPHUSDT": {
-   "mark": 1.53097068,
-   "funding_rate": 0.00030144,
-   "next_funding": 1796716800000
-  },
-  "AVGOUSDT": {
-   "mark": 313.608793,
-   "funding_rate": 0.00013633,
-   "next_funding": 1796716800000
-  },
-  "CIENUSDT": {
-   "mark": 277.13566148,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "IBKRUSDT": {
-   "mark": 76.16,
-   "funding_rate": 0.00042205,
-   "next_funding": 1796716800000
-  },
-  "CATUSDT": {
-   "mark": 569.4616656,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "KOUSDT": {
-   "mark": 96.17597289,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "IBMUSDT": {
-   "mark": 268.24,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "TBTUSDT": {
-   "mark": 38.79961566,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "OXYUSDT": {
-   "mark": 54.69,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "NUUSDT": {
-   "mark": 12.06520286,
+   "mark": 650.10274414,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
   "EWYUSDT": {
-   "mark": 145.91564582,
-   "funding_rate": 0.00019597,
-   "next_funding": 1796716800000
-  },
-  "URNMUSDT": {
-   "mark": 37.62,
-   "funding_rate": 2.483e-05,
-   "next_funding": 1796716800000
-  },
-  "PLTRUSDT": {
-   "mark": 178.71883736,
+   "mark": 147.90541145,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "MUUUSDT": {
-   "mark": 12.08,
+  "MDBUSDT": {
+   "mark": 261.0704142,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "ANETUSDT": {
-   "mark": 194.12168232,
-   "funding_rate": 0.00209157,
+  "ARMUSDT": {
+   "mark": 159.47030112,
+   "funding_rate": 4.754e-05,
+   "next_funding": 1796716800000
+  },
+  "QNTXUSDT": {
+   "mark": 50.61060628,
+   "funding_rate": -0.00054818,
+   "next_funding": 1796716800000
+  },
+  "TZAUSDT": {
+   "mark": 49.2520969,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "TXNUSDT": {
+   "mark": 279.276517,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "PENGUSDT": {
+   "mark": 42.14,
+   "funding_rate": 7.951e-05,
+   "next_funding": 1796716800000
+  },
+  "RKLBUSDT": {
+   "mark": 55.90818298,
+   "funding_rate": 1.354e-05,
+   "next_funding": 1796716800000
+  },
+  "SKDDUSDT": {
+   "mark": 7.4783826,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "COINUSDT": {
+   "mark": 98.67,
+   "funding_rate": 0.00013201,
+   "next_funding": 1796716800000
+  },
+  "HOODUSDT": {
+   "mark": 69.54134416,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "FRHCUSDT": {
+   "mark": 140.54630918,
+   "funding_rate": 0.00089517,
    "next_funding": 1796716800000
   },
   "EBAYUSDT": {
-   "mark": 109.58,
-   "funding_rate": 0.00053356,
+   "mark": 109.64774741,
+   "funding_rate": 6.67e-06,
    "next_funding": 1796716800000
   },
-  "DISUSDT": {
-   "mark": 133.04986907,
+  "IBITUSDT": {
+   "mark": 26.94407657,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "NOWUSDT": {
-   "mark": 83.85533923,
+  "CSCOUSDT": {
+   "mark": 110.88,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "MVLLUSDT": {
-   "mark": 8.80919775,
+  "SOXLUSDT": {
+   "mark": 35.91926888,
+   "funding_rate": 1.72e-06,
+   "next_funding": 1796716800000
+  },
+  "UVXYUSDT": {
+   "mark": 20.65973497,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "EWJUSDT": {
-   "mark": 89.72,
+  "ONDSUSDT": {
+   "mark": 4.1337224,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "MPUSDT": {
+   "mark": 37.94,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "NVDLUSDT": {
+   "mark": 10.72966003,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "EQTUSDT": {
+   "mark": 50.29953495,
+   "funding_rate": -0.00225006,
+   "next_funding": 1796716800000
+  },
+  "DRAMUSDT": {
+   "mark": 40.88558843,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "AMDUSDT": {
+   "mark": 445.38,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "VRTUSDT": {
+   "mark": 180.55,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "AMCUSDT": {
+   "mark": 3.25707491,
+   "funding_rate": -0.00015715,
+   "next_funding": 1796716800000
+  },
+  "WDCUSDT": {
+   "mark": 306.99059137,
+   "funding_rate": 0.00015006,
+   "next_funding": 1796716800000
+  },
+  "MRKUSDT": {
+   "mark": 143.17748494,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "OXYUSDT": {
+   "mark": 54.58942568,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "MARAUSDT": {
+   "mark": 4.815,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "NBISUSDT": {
+   "mark": 98.37928518,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "METAUSDT": {
+   "mark": 657.85,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "SOXXUSDT": {
+   "mark": 135.41,
+   "funding_rate": 0.00018882,
+   "next_funding": 1796716800000
+  },
+  "RDDTUSDT": {
+   "mark": 97.88,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "EWTUSDT": {
+   "mark": 86.82348447,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "VSTUSDT": {
+   "mark": 130.14173443,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "LITEUSDT": {
+   "mark": 573.17166141,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "STMUSDT": {
+   "mark": 42.09301021,
+   "funding_rate": 0.00024685,
+   "next_funding": 1796716800000
+  },
+  "AMDLUSDT": {
+   "mark": 32.7619149,
+   "funding_rate": -0.00043675,
+   "next_funding": 1796716800000
+  },
+  "ANTUSDT": {
+   "mark": 116.9142782,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "HIMSUSDT": {
+   "mark": 14.60473275,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "CRWVUSDT": {
+   "mark": 47.67733225,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "URNMUSDT": {
+   "mark": 37.67105319,
+   "funding_rate": 0.00059929,
+   "next_funding": 1796716800000
+  },
+  "SNXXUSDT": {
+   "mark": 17.75941626,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "ALABUSDT": {
+   "mark": 194.41710122,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "TSLAUSDT": {
+   "mark": 369.42,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "ETNUSDT": {
+   "mark": 332.5147276,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
@@ -771,268 +281,758 @@
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "UNHUSDT": {
-   "mark": 358.43,
+  "INTWUSDT": {
+   "mark": 5.1235459,
+   "funding_rate": 0.00019443,
+   "next_funding": 1796716800000
+  },
+  "DKNGUSDT": {
+   "mark": 17.64,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "SMCIUSDT": {
-   "mark": 23.05,
+  "APLDUSDT": {
+   "mark": 13.65815376,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "LLYUSDT": {
-   "mark": 1427.5486622,
+  "CEGUSDT": {
+   "mark": 245.39,
    "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "NVOUSDT": {
+   "mark": 40.97196235,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "KSTRUSDT": {
+   "mark": 19.35241122,
+   "funding_rate": 0.00125592,
+   "next_funding": 1796716800000
+  },
+  "CRMLUSDT": {
+   "mark": 2.74654835,
+   "funding_rate": -0.0006632,
+   "next_funding": 1796716800000
+  },
+  "NUUSDT": {
+   "mark": 12.08,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "NOKUSDT": {
+   "mark": 7.89050666,
+   "funding_rate": 1.397e-05,
+   "next_funding": 1796716800000
+  },
+  "COHRUSDT": {
+   "mark": 252.14201376,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "XOMUSDT": {
+   "mark": 162.36782151,
+   "funding_rate": -0.00029203,
    "next_funding": 1796716800000
   },
   "GDXUSDT": {
-   "mark": 83.10603768,
+   "mark": 83.2,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "SNDKUSDT": {
-   "mark": 92.65135005,
+  "ZCSHUSDT": {
+   "mark": 20.60671725,
+   "funding_rate": 0.00159496,
+   "next_funding": 1796716800000
+  },
+  "MRVLUSDT": {
+   "mark": 152.07,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "MSTUUSDT": {
-   "mark": 5.55095023,
-   "funding_rate": -0.00122527,
-   "next_funding": 1796716800000
-  },
-  "IBITUSDT": {
-   "mark": 26.58686495,
+  "UNHUSDT": {
+   "mark": 358.81742818,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "KORUUSDT": {
-   "mark": 7.25336415,
-   "funding_rate": 0.00010588,
-   "next_funding": 1796716800000
-  },
-  "SOFIUSDT": {
-   "mark": 12.79,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "EQTUSDT": {
-   "mark": 50.24,
-   "funding_rate": -0.00092612,
-   "next_funding": 1796716800000
-  },
-  "MELIUSDT": {
-   "mark": 1470.16481999,
+  "CATUSDT": {
+   "mark": 570.97023581,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
   "WMTUSDT": {
-   "mark": 125.57,
+   "mark": 125.33,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "IRENUSDT": {
-   "mark": 13.59823683,
+  "BNCUSDT": {
+   "mark": 2.56375775,
+   "funding_rate": 0.00059875,
+   "next_funding": 1796716800000
+  },
+  "USARUSDT": {
+   "mark": 6.94153492,
+   "funding_rate": -7.529e-05,
+   "next_funding": 1796716800000
+  },
+  "GOOGLUSDT": {
+   "mark": 289.94,
+   "funding_rate": 0.00029937,
+   "next_funding": 1796716800000
+  },
+  "DDOGUSDT": {
+   "mark": 177.0108136,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "SNXXUSDT": {
-   "mark": 17.33926398,
+  "PYPLUSDT": {
+   "mark": 57.8,
+   "funding_rate": -0.00037861,
+   "next_funding": 1796716800000
+  },
+  "RAMUSDT": {
+   "mark": 4.93638214,
+   "funding_rate": -0.00198869,
+   "next_funding": 1796716800000
+  },
+  "TEMUSDT": {
+   "mark": 62.06127537,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "XLEUSDT": {
-   "mark": 62.61623426,
+  "AGPUUSDT": {
+   "mark": 5.563,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "ASTSUSDT": {
-   "mark": 27.37463257,
+  "FWDIUSDT": {
+   "mark": 3.00699427,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "BEUSDT": {
-   "mark": 202.35,
+  "IBMUSDT": {
+   "mark": 268.34,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "CCJUSDT": {
-   "mark": 65.33,
+  "SKHYUSDT": {
+   "mark": 129.66,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "BMNRUSDT": {
-   "mark": 11.86634878,
+  "VUSDT": {
+   "mark": 433.57760539,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "SNOWUSDT": {
-   "mark": 284.51,
-   "funding_rate": -7.284e-05,
+  "ANETUSDT": {
+   "mark": 195.4408421,
+   "funding_rate": 0.00087175,
    "next_funding": 1796716800000
   },
-  "ASMLUSDT": {
-   "mark": 1354.38125843,
+  "BOTUSDT": {
+   "mark": 20.00567651,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "BXUSDT": {
-   "mark": 120.11185137,
-   "funding_rate": -0.00044586,
-   "next_funding": 1796716800000
-  },
-  "RDDTUSDT": {
-   "mark": 97.4786931,
+  "GSUSDT": {
+   "mark": 806.78,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "INTWUSDT": {
-   "mark": 5.042,
-   "funding_rate": 0.00026417,
-   "next_funding": 1796716800000
-  },
-  "CBRSUSDT": {
-   "mark": 100.52869648,
+  "SHOPUSDT": {
+   "mark": 148.23772678,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "MARAUSDT": {
-   "mark": 4.80244124,
+  "PFEUSDT": {
+   "mark": 28.97550035,
+   "funding_rate": 0.00089362,
+   "next_funding": 1796716800000
+  },
+  "CRCLUSDT": {
+   "mark": 46.13,
+   "funding_rate": 5.335e-05,
+   "next_funding": 1796716800000
+  },
+  "JPMUSDT": {
+   "mark": 315.75,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "INTCUSDT": {
-   "mark": 56.76891483,
-   "funding_rate": 8.681e-05,
+  "CRDOUSDT": {
+   "mark": 98.64,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "EWZUSDT": {
+   "mark": 31.07,
+   "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
   "BITOUSDT": {
-   "mark": 12.48737043,
-   "funding_rate": 0.00037622,
+   "mark": 12.65173154,
+   "funding_rate": 8.356e-05,
    "next_funding": 1796716800000
   },
-  "TERUSDT": {
-   "mark": 227.24,
+  "AMATUSDT": {
+   "mark": 320.93323768,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "TQQQUSDT": {
-   "mark": 47.76853947,
-   "funding_rate": 8e-08,
-   "next_funding": 1796716800000
-  },
-  "SKUUUSDT": {
-   "mark": 11.02,
-   "funding_rate": -0.0007284,
-   "next_funding": 1796716800000
-  },
-  "IONQUSDT": {
-   "mark": 31.58,
+  "TEAMUSDT": {
+   "mark": 133.71006512,
    "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "MSTUUSDT": {
+   "mark": 5.76658394,
+   "funding_rate": -0.00058104,
+   "next_funding": 1796716800000
+  },
+  "GTLBUSDT": {
+   "mark": 54.21862019,
+   "funding_rate": 8.696e-05,
+   "next_funding": 1796716800000
+  },
+  "MCDUSDT": {
+   "mark": 284.1,
+   "funding_rate": 0.00032535,
+   "next_funding": 1796716800000
+  },
+  "TWSTUSDT": {
+   "mark": 107.54,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "SECZUSDT": {
+   "mark": 5.978,
+   "funding_rate": 0.0014325,
    "next_funding": 1796716800000
   },
   "SOXSUSDT": {
-   "mark": 49.82698592,
-   "funding_rate": -0.00064705,
+   "mark": 48.51911685,
+   "funding_rate": -0.00018434,
    "next_funding": 1796716800000
   },
-  "VSTUSDT": {
-   "mark": 129.89,
-   "funding_rate": 0.00020786,
-   "next_funding": 1796716800000
-  },
-  "TSLLUSDT": {
-   "mark": 8.88,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "ARTYUSDT": {
-   "mark": 59.37801335,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "CVNAUSDT": {
-   "mark": 74.542659,
-   "funding_rate": -0.0002241,
-   "next_funding": 1796716800000
-  },
-  "SKDDUSDT": {
-   "mark": 7.759,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "PENGUSDT": {
-   "mark": 41.68731276,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "PDDUSDT": {
-   "mark": 86.99,
-   "funding_rate": 4.875e-05,
-   "next_funding": 1796716800000
-  },
-  "LITEUSDT": {
-   "mark": 568.24391383,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "ALABUSDT": {
-   "mark": 192.14520834,
-   "funding_rate": -0.00012754,
-   "next_funding": 1796716800000
-  },
-  "ADBEUSDT": {
-   "mark": 214.58965828,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "LRCXUSDT": {
-   "mark": 194.73831821,
-   "funding_rate": 0.00020864,
-   "next_funding": 1796716800000
-  },
-  "GMEUSDT": {
-   "mark": 25.72,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "BACUSDT": {
-   "mark": 46.55,
-   "funding_rate": -0.00083148,
-   "next_funding": 1796716800000
-  },
-  "GEVUSDT": {
-   "mark": 741.76,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "MPUSDT": {
-   "mark": 37.67209131,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "KLACUSDT": {
-   "mark": 142.89,
-   "funding_rate": 0.0,
-   "next_funding": 1796716800000
-  },
-  "CSCOUSDT": {
-   "mark": 110.84,
+  "PAYPUSDT": {
+   "mark": 12.62,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
   "MSTRUSDT": {
-   "mark": 63.76,
+   "mark": 64.91,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
-  "NVDLUSDT": {
-   "mark": 10.61200495,
+  "AKAMUSDT": {
+   "mark": 107.71,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "TSMUSDT": {
+   "mark": 348.46,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "MDTUSDT": {
+   "mark": 94.11713754,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "INTCUSDT": {
+   "mark": 57.25,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "VKTXUSDT": {
+   "mark": 32.24,
+   "funding_rate": 0.0006433,
+   "next_funding": 1796716800000
+  },
+  "BRKBUSDT": {
+   "mark": 577.18,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "FLEXUSDT": {
+   "mark": 71.20667986,
+   "funding_rate": 0.00062789,
+   "next_funding": 1796716800000
+  },
+  "ZMUSDT": {
+   "mark": 89.79,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "PDDUSDT": {
+   "mark": 86.87590793,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "IBKRUSDT": {
+   "mark": 76.35684148,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "PATHUSDT": {
+   "mark": 10.33,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "DISUSDT": {
+   "mark": 132.83,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "ASMLUSDT": {
+   "mark": 1363.01,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "HUTUSDT": {
+   "mark": 57.95576328,
+   "funding_rate": 0.00175092,
+   "next_funding": 1796716800000
+  },
+  "BWETUSDT": {
+   "mark": 809.3260232,
+   "funding_rate": 0.00031207,
+   "next_funding": 1796716800000
+  },
+  "JNJUSDT": {
+   "mark": 267.43,
+   "funding_rate": -0.00169172,
+   "next_funding": 1796716800000
+  },
+  "TMFUSDT": {
+   "mark": 28.9,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "AMGNUSDT": {
+   "mark": 479.71,
+   "funding_rate": -0.00066357,
+   "next_funding": 1796716800000
+  },
+  "MUUSDT": {
+   "mark": 699.44373757,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "EIDOUSDT": {
+   "mark": 10.68791525,
+   "funding_rate": -0.00651291,
+   "next_funding": 1796716800000
+  },
+  "USDEXUSDT": {
+   "mark": 3.78827464,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "AAPLUSDT": {
+   "mark": 348.8,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "TSLLUSDT": {
+   "mark": 8.871,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "EWZSUSDT": {
+   "mark": 11.08417153,
+   "funding_rate": -0.00193005,
+   "next_funding": 1796716800000
+  },
+  "AVGOUSDT": {
+   "mark": 315.64,
+   "funding_rate": 4.057e-05,
+   "next_funding": 1796716800000
+  },
+  "SPYUSDT": {
+   "mark": 724.91,
+   "funding_rate": 3.528e-05,
+   "next_funding": 1796716800000
+  },
+  "GMEUSDT": {
+   "mark": 25.74279413,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "XLEUSDT": {
+   "mark": 62.59,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "LRCXUSDT": {
+   "mark": 197.01,
+   "funding_rate": 6.337e-05,
+   "next_funding": 1796716800000
+  },
+  "STRCUSDT": {
+   "mark": 91.47,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "SHAZUSDT": {
+   "mark": 22.42348265,
+   "funding_rate": 0.0038863,
+   "next_funding": 1796716800000
+  },
+  "QCOMUSDT": {
+   "mark": 158.67,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "ADBEUSDT": {
+   "mark": 214.68966812,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "MUUUSDT": {
+   "mark": 12.34993337,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "MELIUSDT": {
+   "mark": 1479.28370924,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "DJTUSDT": {
+   "mark": 3.52120186,
+   "funding_rate": -0.00033962,
+   "next_funding": 1796716800000
+  },
+  "RUMUSDT": {
+   "mark": 4.02018629,
+   "funding_rate": 0.00109848,
+   "next_funding": 1796716800000
+  },
+  "TERUSDT": {
+   "mark": 228.97838679,
+   "funding_rate": 0.00013375,
+   "next_funding": 1796716800000
+  },
+  "DELLUSDT": {
+   "mark": 345.3774687,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "ORCLUSDT": {
+   "mark": 96.70931742,
+   "funding_rate": 0.00016704,
+   "next_funding": 1796716800000
+  },
+  "BMNRUSDT": {
+   "mark": 12.02624778,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "WENUSDT": {
+   "mark": 9.7016825,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "UBERUSDT": {
+   "mark": 64.0,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "NFLXUSDT": {
+   "mark": 59.15,
+   "funding_rate": 5.236e-05,
+   "next_funding": 1796716800000
+  },
+  "BSPUSDT": {
+   "mark": 42.47834869,
+   "funding_rate": 0.00159042,
+   "next_funding": 1796716800000
+  },
+  "CRMUSDT": {
+   "mark": 180.06273873,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "FLNCUSDT": {
+   "mark": 5.19612298,
+   "funding_rate": 0.00016484,
+   "next_funding": 1796716800000
+  },
+  "AMZNUSDT": {
+   "mark": 256.9,
+   "funding_rate": 9.818e-05,
+   "next_funding": 1796716800000
+  },
+  "ZSUSDT": {
+   "mark": 276.79658488,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "SQQQUSDT": {
+   "mark": 45.8,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "COSTUSDT": {
+   "mark": 1092.03077436,
+   "funding_rate": -0.00036608,
+   "next_funding": 1796716800000
+  },
+  "KORUUSDT": {
+   "mark": 7.52984299,
+   "funding_rate": 0.00023631,
+   "next_funding": 1796716800000
+  },
+  "CCJUSDT": {
+   "mark": 65.52,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "CYPHUSDT": {
+   "mark": 1.552,
+   "funding_rate": 6.927e-05,
+   "next_funding": 1796716800000
+  },
+  "IWMUSDT": {
+   "mark": 272.33874995,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "SNDKUSDT": {
+   "mark": 93.95,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "CIENUSDT": {
+   "mark": 279.47728002,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "GPROUSDT": {
+   "mark": 0.51050521,
+   "funding_rate": -0.00077498,
+   "next_funding": 1796716800000
+  },
+  "CBRSUSDT": {
+   "mark": 101.72316099,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "GLWUSDT": {
+   "mark": 109.76383515,
+   "funding_rate": 0.00020571,
+   "next_funding": 1796716800000
+  },
+  "CVNAUSDT": {
+   "mark": 74.57558796,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "CRWDUSDT": {
+   "mark": 250.00509064,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "LYTEUSDT": {
+   "mark": 15.0248938,
+   "funding_rate": 0.00255658,
+   "next_funding": 1796716800000
+  },
+  "ASTSUSDT": {
+   "mark": 27.64,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "OKLOUSDT": {
+   "mark": 19.0112503,
+   "funding_rate": 0.00010973,
+   "next_funding": 1796716800000
+  },
+  "SMRUSDT": {
+   "mark": 3.334,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "MVLLUSDT": {
+   "mark": 8.98285567,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "NVDAUSDT": {
+   "mark": 133.92,
+   "funding_rate": 0.00011701,
+   "next_funding": 1796716800000
+  },
+  "PANWUSDT": {
+   "mark": 464.51,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "BEUSDT": {
+   "mark": 204.66617227,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "SPCXUSDT": {
+   "mark": 130.4,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "NETUSDT": {
+   "mark": 368.74284696,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "LLYUSDT": {
+   "mark": 1428.35,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "ABBVUSDT": {
+   "mark": 288.84,
+   "funding_rate": -0.00011781,
+   "next_funding": 1796716800000
+  },
+  "MSFTUSDT": {
+   "mark": 461.26,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "TTWOUSDT": {
+   "mark": 232.38799482,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   },
   "HDUSDT": {
-   "mark": 352.19,
+   "mark": 351.47149773,
+   "funding_rate": 0.00019927,
+   "next_funding": 1796716800000
+  },
+  "KLACUSDT": {
+   "mark": 143.93476531,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "BACUSDT": {
+   "mark": 46.58,
+   "funding_rate": -0.00022213,
+   "next_funding": 1796716800000
+  },
+  "SNOWUSDT": {
+   "mark": 285.95,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "SOFIUSDT": {
+   "mark": 12.8348636,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "SMCIUSDT": {
+   "mark": 23.28080076,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "BXUSDT": {
+   "mark": 120.18343394,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "ARTYUSDT": {
+   "mark": 59.80926665,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "SNPSUSDT": {
+   "mark": 403.2715431,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "MRNAUSDT": {
+   "mark": 260.97062583,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "IONQUSDT": {
+   "mark": 32.04,
+   "funding_rate": 1.574e-05,
+   "next_funding": 1796716800000
+  },
+  "HPEUSDT": {
+   "mark": 44.98417571,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "NOWUSDT": {
+   "mark": 84.00773222,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "ACNUSDT": {
+   "mark": 247.83,
+   "funding_rate": -0.00119161,
+   "next_funding": 1796716800000
+  },
+  "RIVNUSDT": {
+   "mark": 11.9,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "TQQQUSDT": {
+   "mark": 48.23699763,
+   "funding_rate": 6.434e-05,
+   "next_funding": 1796716800000
+  },
+  "BABAUSDT": {
+   "mark": 87.92,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "TBTUSDT": {
+   "mark": 38.83229263,
+   "funding_rate": 0.00065764,
+   "next_funding": 1796716800000
+  },
+  "IRENUSDT": {
+   "mark": 13.75559511,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "APPUSDT": {
+   "mark": 392.90799818,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "SKUUUSDT": {
+   "mark": 11.40593757,
+   "funding_rate": -0.00018865,
+   "next_funding": 1796716800000
+  },
+  "EWJUSDT": {
+   "mark": 89.96,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "AAOIUSDT": {
+   "mark": 37.28210221,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "KOUSDT": {
+   "mark": 96.15,
+   "funding_rate": 0.0,
+   "next_funding": 1796716800000
+  },
+  "XBIUSDT": {
+   "mark": 161.92,
+   "funding_rate": 0.00087265,
+   "next_funding": 1796716800000
+  },
+  "BBXUSDT": {
+   "mark": 10.336,
    "funding_rate": 0.0,
    "next_funding": 1796716800000
   }
