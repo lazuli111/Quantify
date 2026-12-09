@@ -455,7 +455,7 @@ The 5-day alpha of +3.1% (raw +5.4%) ran against the Underweight call, but five 
 
 <!-- ENTRY_END -->
 
-[2026-11-30 | KDP | Underweight | pending]
+[2026-11-30 | KDP | Underweight | +2.0% | +3.6% | 5d | resolved:2026-12-07]
 
 DECISION:
 **Rating**: Underweight
@@ -483,6 +483,9 @@ DECISION:
 **Price Target**: 33.5
 
 **Time Horizon**: 3-6 个月（至 2027-02-25 Q4 财报与 2027 年初分拆条款披露）
+
+REFLECTION:
+KDP returned +2.0% over five trading days and beat SPY by +3.6%, so the Underweight directional call was wrong in this window, though five days is far too short to judge a 3–6 month thesis. The rebound undercuts the near-term negative risk/reward and sell-into-strength timing layer, but does not refute the leverage, dilution, or margin concerns behind the structural case. Next time, separate the structural Underweight from short-horizon timing: predefine a relative-alpha invalidation trigger or use options, and do not let a five-day print validate or overturn a multi-quarter thesis.
 
 <!-- ENTRY_END -->
 
@@ -533,6 +536,21 @@ DECISION:
 **Price Target**: 54.6
 
 **Time Horizon**: 3-6 months
+
+<!-- ENTRY_END -->
+
+[2026-12-08 | NXPI | Overweight | pending]
+
+DECISION:
+**Rating**: Overweight
+
+**Executive Summary**: 方向偏多但不满配：目标敞口=标准配置权重，事件窗口内最多只建标准权重 1/6 的观察仓，以 FOMC 后第一个交易日收盘站住 248.50 为硬门槛再补到 1/3。三档加仓改为收盘确认制（取消 248–250 盘中限价单），日收盘跌破 248.50 暂停并减 1/3，收盘跌破 244.43 降至标准权重 ≤1/4 且停止加仓；因 244.4 止损距仅约 0.76 个 ATR（ATR 14.05、5.51%），单笔风险预算应压到组合净值 0.5–0.75% 以缩小仓位，而不是放宽止损后放大仓位。时间跨度 3–6 个月，并附约五个交易日的强制复核点。
+
+**Investment Thesis**: 牛方在"实质"上胜出：2026Q3 营收 37.86 亿美元（+19.3%）、毛利率 57.8%（2018 年以来最高）、EPS 3.48（+40%）；9M 经营现金流 29.09 亿已超 2025 全年 28.20 亿，自由现金流 27.10 亿（+66.3%），9M 返还约 86% FCF，净杠杆 1.1–1.2x EBITDA、权益 120.88 亿、流动比率 2.12x。尤其关键的是熊方"EPS 被污染"的质疑被接住：剔除 Q1 2026 约 4.5–5.5 亿一次性处置收益后，9M 经常性 EPS 仍约 9.2（+50%）、TTM 约 11.0，高于 2022 年峰值 10.55–10.70；叠加 UBS 交流中汽车/工业需求强劲、backlog 增长、交期拉长、Q4 指引约 +18%，中期方向偏多，足以否掉保守派"零新增+砍到 1/4 以下"的一刀切。但熊方在两点上未被驳回，因此不给 Buy：一是 ATR 错配——255.08→244.43 仅 10.65 美元、约 0.76 个 ATR，对三天跌 11.07%、单日区间 254.39–263.38 的标的是噪声位，跳空可穿；二是纪律矛盾——计划写明"FOMC 窗口不做事件前加仓"，而首批正在 12 月 8–9 日窗口内执行，激进派全程未正面回应。量价证据亦偏空：12-04 下跌量 599.6 万 > 12-03 上涨量 522.7 万、收在当日区间下 8%、跌破 10 EMA 260.91/布林中轨 258.07/VWMA 255.81、MACD 柱 2.28→0.17、50/200 SMA 金叉仅差 0.03（248.50/248.47），价格距均线簇 2.65% 不到半个 ATR。故采纳中性派调整：FOMC 作硬门槛、首批拆小、第二档改收盘确认、止损与仓位按 ATR 匹配。近期教训亦支持此处理：11-30 KDP、11-23 ROP、11-18 MRNA 三次 Underweight 均在五个交易日内逆势，说明不应让短周期价格信号主导多季度论点，且价格触发的减仓必须挂约五个交易日的复核点，否则仓位会在自设的再升级条件被满足时仍处于被砍状态。未采纳：高盛 12-03 下调并上调 TI/美光属链内相对换仓（同日股价 +8%、随后三日 -11.07%，两个方向的解读都过度），伯恩斯坦名单是相对抗跌而非买入评级，StockTwits 11 条样本/Reddit 缺失的报告自评 5.1/10 零权重，ADI beat 后指引杀 17% 是有用警示但 setup 相反，Capex/营收 1.9%（历史 6–8%）且投资活动连续净流入 +508/+271/+94 使 FCF 含"少花钱与资产处置"，属双面刃、仅列验证项。会改变判断的：Capex/营收回到 ≥3%，或连续两季指引超预期且毛利率 ≥57%，或收盘重回 260.91 上方并伴随成交额约 350 万股与 MACD 柱重新扩张至 1.0 以上 → 上调至满配/Buy；Capex/营收连续 2–3 年低于 2% → 下调至 Underweight；收盘跌破 244.43 → 降至 ≤1/4 并承认跳空可使止损失效。数据缺口：估值倍数、内部人数据、卖方一致预期与目标价分布、期权隐含波动率与持仓结构均不可得，情绪数据低置信度，因此 270–280 仅作技术性减仓带，安全边际来自仓位与纪律而非估值折价。
+
+**Price Target**: 275.0
+
+**Time Horizon**: 3-6 个月（含约 5 个交易日的强制复核点）
 
 <!-- ENTRY_END -->
 

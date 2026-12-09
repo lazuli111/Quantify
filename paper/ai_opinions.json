@@ -298,5 +298,20 @@
   "minutes": 5.0,
   "cost": 0.22,
   "currency": "CNY"
+ },
+ {
+  "date": "2026-12-08",
+  "symbol": "NXPI",
+  "strategies": [
+   "三连跌深回调"
+  ],
+  "rating": "Overweight",
+  "rating_zh": "增持",
+  "agrees": true,
+  "report": "ai/2026-12-08_NXPI.html",
+  "model": "deepseek-flash",
+  "minutes": 4.3,
+  "cost": 0.23,
+  "currency": "CNY"
  }
 ]

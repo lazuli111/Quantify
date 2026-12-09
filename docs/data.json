@@ -1048,7 +1048,12 @@
      "reason": "三连跌深回调信号",
      "ref_price": 255.08,
      "est_shares": 6,
-     "ai": null
+     "ai": {
+      "rating": "Overweight",
+      "rating_zh": "增持",
+      "agrees": true,
+      "report": "ai/2026-12-08_NXPI.html"
+     }
     }
    ],
    "position": null,
@@ -1280,8 +1285,8 @@
  ],
  "ai": {
   "model": "deepseek-flash",
-  "runs": 20,
-  "total_cost": 4.09,
+  "runs": 21,
+  "total_cost": 4.32,
   "currency": "CNY"
  }
 }
