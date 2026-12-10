@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09T06:30+00:00",
- "as_of": "2026-12-08",
- "next_session": "2026-12-09",
- "next_open": "2026-12-09T09:30-05:00",
- "new_day": false,
+ "generated_at": "2026-12-10T04:10+00:00",
+ "as_of": "2026-12-09",
+ "next_session": "2026-12-10",
+ "next_open": "2026-12-10T09:30-05:00",
+ "new_day": true,
  "strategies": [
   {
    "key": "pullback3",
@@ -19,10 +19,10 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1386.45,
+    "equity": 1379.25,
     "cash": 15.81,
-    "return_pct": 6.65,
-    "qqq_return_pct": -12.62,
+    "return_pct": 6.1,
+    "qqq_return_pct": -12.09,
     "fees_paid": 12.11,
     "quota_used_hkd": 51576,
     "quota_hkd": 250000,
@@ -34,13 +34,13 @@
     "entry_date": "2026-12-07",
     "entry_price": 57.91,
     "shares": 24.0,
-    "last": 57.11,
-    "held_days": 2,
+    "last": 56.81,
+    "held_days": 3,
     "max_hold": 10,
     "stop": null,
-    "unrealized": -19.17,
-    "unrealized_pct": -1.38,
-    "rule": "下一个交易日收盘若高于 [[$58.85]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
+    "unrealized": -26.37,
+    "unrealized_pct": -1.9,
+    "rule": "下一个交易日收盘若高于 [[$58.29]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
     "ai": {
      "rating": "Underweight",
      "rating_zh": "减持",
@@ -63,28 +63,52 @@
    ],
    "candidates": [
     {
-     "symbol": "NXPI",
-     "close": 255.08,
-     "chg3_pct": -11.07,
-     "above_sma200_pct": 2.7
-    },
-    {
      "symbol": "CSX",
-     "close": 50.78,
-     "chg3_pct": -3.61,
-     "above_sma200_pct": 8.2
+     "close": 49.7,
+     "chg3_pct": -5.08,
+     "above_sma200_pct": 5.8
     },
     {
      "symbol": "XEL",
-     "close": 79.78,
-     "chg3_pct": -3.19,
-     "above_sma200_pct": 2.3
+     "close": 79.29,
+     "chg3_pct": -3.02,
+     "above_sma200_pct": 1.7
+    },
+    {
+     "symbol": "KDP",
+     "close": 34.18,
+     "chg3_pct": -2.79,
+     "above_sma200_pct": 11.3
+    },
+    {
+     "symbol": "COST",
+     "close": 1081.25,
+     "chg3_pct": -2.15,
+     "above_sma200_pct": 13.0
+    },
+    {
+     "symbol": "GILD",
+     "close": 171.57,
+     "chg3_pct": -1.92,
+     "above_sma200_pct": 20.2
+    },
+    {
+     "symbol": "ROP",
+     "close": 483.73,
+     "chg3_pct": -1.79,
+     "above_sma200_pct": 27.5
     },
     {
      "symbol": "SBUX",
-     "close": 108.55,
-     "chg3_pct": -0.78,
-     "above_sma200_pct": 8.1
+     "close": 108.08,
+     "chg3_pct": -1.18,
+     "above_sma200_pct": 7.6
+    },
+    {
+     "symbol": "PAYX",
+     "close": 115.41,
+     "chg3_pct": -0.76,
+     "above_sma200_pct": 11.1
     }
    ],
    "watch_title": "观察名单",
@@ -109,58 +133,28 @@
    ],
    "watchlist": [
     {
-     "symbol": "FAST",
-     "close": 52.89,
-     "chg2_pct": -2.65,
-     "above_sma200_pct": 10.4
+     "symbol": "GEHC",
+     "close": 80.53,
+     "chg2_pct": -4.42,
+     "above_sma200_pct": 15.0
     },
     {
-     "symbol": "LIN",
-     "close": 517.4,
-     "chg2_pct": -2.18,
-     "above_sma200_pct": 4.0
+     "symbol": "MRNA",
+     "close": 250.36,
+     "chg2_pct": -3.11,
+     "above_sma200_pct": 123.2
     },
     {
-     "symbol": "GILD",
-     "close": 171.72,
-     "chg2_pct": -1.83,
-     "above_sma200_pct": 20.4
+     "symbol": "PYPL",
+     "close": 56.81,
+     "chg2_pct": -1.78,
+     "above_sma200_pct": 11.1
     },
     {
-     "symbol": "COST",
-     "close": 1085.86,
+     "symbol": "EXC",
+     "close": 45.16,
      "chg2_pct": -1.74,
-     "above_sma200_pct": 13.5
-    },
-    {
-     "symbol": "KDP",
-     "close": 34.59,
-     "chg2_pct": -1.62,
-     "above_sma200_pct": 12.8
-    },
-    {
-     "symbol": "VRTX",
-     "close": 540.0,
-     "chg2_pct": -1.34,
-     "above_sma200_pct": 10.5
-    },
-    {
-     "symbol": "ROP",
-     "close": 486.53,
-     "chg2_pct": -1.23,
-     "above_sma200_pct": 28.5
-    },
-    {
-     "symbol": "AMGN",
-     "close": 481.12,
-     "chg2_pct": -0.87,
-     "above_sma200_pct": 25.0
-    },
-    {
-     "symbol": "PAYX",
-     "close": 115.8,
-     "chg2_pct": -0.42,
-     "above_sma200_pct": 11.6
+     "above_sma200_pct": 0.8
     }
    ],
    "trades": [
@@ -556,6 +550,11 @@
      "date": "2026-12-08",
      "equity": 1386.45,
      "qqq": 649.73
+    },
+    {
+     "date": "2026-12-09",
+     "equity": 1379.25,
+     "qqq": 653.69
     }
    ],
    "live_stats": {
@@ -602,10 +601,10 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1308.16,
+    "equity": 1308.88,
     "cash": 21.32,
-    "return_pct": 0.63,
-    "qqq_return_pct": -12.62,
+    "return_pct": 0.68,
+    "qqq_return_pct": -12.09,
     "fees_paid": 10.22,
     "quota_used_hkd": 0,
     "quota_hkd": 250000,
@@ -617,13 +616,13 @@
     "entry_date": "2026-11-04",
     "entry_price": 300.5,
     "shares": 4.0,
-    "last": 321.71,
-    "held_days": 24,
+    "last": 321.89,
+    "held_days": 25,
     "max_hold": null,
     "stop": 292.29,
-    "unrealized": 84.84,
-    "unrealized_pct": 7.06,
-    "rule": "止损 [[$292.29]]：盘中跌破就按止损价卖出。收盘跌破 21 日 EMA（今天 [[$311.05]]），下一个交易日开盘卖出。没有持有天数上限。",
+    "unrealized": 85.56,
+    "unrealized_pct": 7.12,
+    "rule": "止损 [[$292.29]]：盘中跌破就按止损价卖出。收盘跌破 21 日 EMA（今天 [[$312.04]]），下一个交易日开盘卖出。没有持有天数上限。",
     "ai": null
    },
    "candidate_cols": [
@@ -670,53 +669,46 @@
    ],
    "watchlist": [
     {
-     "symbol": "ROP",
-     "close": 486.53,
-     "support": 484.84,
-     "gap_pct": 0.35,
-     "ret63_pct": 24.95
+     "symbol": "CRWD",
+     "close": 246.37,
+     "support": 246.18,
+     "gap_pct": 0.08,
+     "ret63_pct": 17.96
     },
     {
      "symbol": "IDXX",
-     "close": 722.32,
-     "support": 714.16,
-     "gap_pct": 1.14,
-     "ret63_pct": 40.22
+     "close": 719.47,
+     "support": 715.22,
+     "gap_pct": 0.59,
+     "ret63_pct": 42.04
     },
     {
      "symbol": "AMGN",
-     "close": 481.12,
-     "support": 475.36,
-     "gap_pct": 1.21,
-     "ret63_pct": 23.67
+     "close": 481.92,
+     "support": 476.67,
+     "gap_pct": 1.1,
+     "ret63_pct": 26.73
     },
     {
      "symbol": "ADP",
-     "close": 321.71,
-     "support": 316.88,
-     "gap_pct": 1.52,
-     "ret63_pct": 22.08
+     "close": 321.89,
+     "support": 317.88,
+     "gap_pct": 1.26,
+     "ret63_pct": 21.18
     },
     {
-     "symbol": "MAR",
-     "close": 432.09,
-     "support": 424.77,
-     "gap_pct": 1.72,
-     "ret63_pct": 30.56
-    },
-    {
-     "symbol": "ABNB",
-     "close": 185.76,
-     "support": 181.88,
-     "gap_pct": 2.14,
-     "ret63_pct": 9.51
+     "symbol": "MRNA",
+     "close": 250.36,
+     "support": 246.36,
+     "gap_pct": 1.62,
+     "ret63_pct": 83.25
     },
     {
      "symbol": "TRI",
-     "close": 111.84,
-     "support": 109.13,
-     "gap_pct": 2.48,
-     "ret63_pct": 16.05
+     "close": 111.63,
+     "support": 109.63,
+     "gap_pct": 1.82,
+     "ret63_pct": 17.37
     }
    ],
    "trades": [
@@ -986,6 +978,11 @@
      "date": "2026-12-08",
      "equity": 1308.16,
      "qqq": 649.73
+    },
+    {
+     "date": "2026-12-09",
+     "equity": 1308.88,
+     "qqq": 653.69
     }
    ],
    "live_stats": {
@@ -1032,31 +1029,35 @@
    "start_date": "2026-11-06",
    "account": {
     "capital": 1300.0,
-    "equity": 1549.07,
-    "cash": 1549.07,
-    "return_pct": 19.16,
-    "qqq_return_pct": -0.97,
-    "fees_paid": 3.72,
-    "quota_used_hkd": 0,
+    "equity": 1604.53,
+    "cash": 32.17,
+    "return_pct": 23.43,
+    "qqq_return_pct": -0.37,
+    "fees_paid": 7.08,
+    "quota_used_hkd": 11806,
     "quota_hkd": 250000,
-    "round_trips_left": 10
+    "round_trips_left": 9
    },
-   "tonight": [
-    {
-     "action": "buy",
-     "symbol": "NXPI",
-     "reason": "三连跌深回调信号",
-     "ref_price": 255.08,
-     "est_shares": 6,
-     "ai": {
-      "rating": "Overweight",
-      "rating_zh": "增持",
-      "agrees": true,
-      "report": "ai/2026-12-08_NXPI.html"
-     }
+   "tonight": [],
+   "position": {
+    "symbol": "NXPI",
+    "entry_date": "2026-12-09",
+    "entry_price": 252.26,
+    "shares": 6.0,
+    "last": 262.06,
+    "held_days": 1,
+    "max_hold": 10,
+    "stop": null,
+    "unrealized": 58.82,
+    "unrealized_pct": 3.89,
+    "rule": "下一个交易日收盘若高于 [[$262.20]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
+    "ai": {
+     "rating": "Overweight",
+     "rating_zh": "增持",
+     "agrees": true,
+     "report": "ai/2026-12-08_NXPI.html"
     }
-   ],
-   "position": null,
+   },
    "candidate_cols": [
     {
      "key": "chg3_pct",
@@ -1072,10 +1073,10 @@
    ],
    "candidates": [
     {
-     "symbol": "NXPI",
-     "close": 255.08,
-     "chg3_pct": -11.07,
-     "above_sma200_pct": 2.7
+     "symbol": "CSX",
+     "close": 49.7,
+     "chg3_pct": -5.08,
+     "above_sma200_pct": 5.8
     }
    ],
    "watch_title": "观察名单",
@@ -1098,7 +1099,20 @@
      "fmt": "pct1"
     }
    ],
-   "watchlist": [],
+   "watchlist": [
+    {
+     "symbol": "GEHC",
+     "close": 80.53,
+     "chg2_pct": -4.42,
+     "above_sma200_pct": 15.0
+    },
+    {
+     "symbol": "MRNA",
+     "close": 250.36,
+     "chg2_pct": -3.11,
+     "above_sma200_pct": 123.2
+    }
+   ],
    "trades": [
     {
      "symbol": "MRNA",
@@ -1250,6 +1264,11 @@
      "date": "2026-12-08",
      "equity": 1549.07,
      "qqq": 649.73
+    },
+    {
+     "date": "2026-12-09",
+     "equity": 1604.53,
+     "qqq": 653.69
     }
    ],
    "live_stats": {

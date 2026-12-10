@@ -1,17 +1,17 @@
 {
  "start_date": "2026-11-06",
  "capital": 1300.0,
- "cash": 1549.065852179116,
- "position": null,
- "pending": [
-  {
-   "action": "buy",
-   "symbol": "NXPI",
-   "reason": "三连跌深回调信号",
-   "ref_price": 255.08,
-   "est_shares": 6
-  }
- ],
+ "cash": 32.17295102053342,
+ "position": {
+  "symbol": "NXPI",
+  "entry_date": "2026-12-09",
+  "entry_price": 252.2561,
+  "shares": 6,
+  "held_days": 1,
+  "entry_fees": 0.15135364193115233,
+  "stop": null
+ },
+ "pending": [],
  "trades": [
   {
    "symbol": "CRWD",
@@ -151,14 +151,21 @@
    "date": "2026-12-08",
    "equity": 1549.07,
    "qqq": 649.73
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 1604.53,
+   "qqq": 653.69
   }
  ],
  "quota_used_hkd": {
-  "2026-11": 40545.82196013794
+  "2026-11": 40545.82196013794,
+  "2026-12": 11805.584070629882
  },
  "months_charged": [
-  "2026-11"
+  "2026-11",
+  "2026-12"
  ],
- "fees_paid": 3.724946435386384,
- "last_processed": "2026-12-08"
+ "fees_paid": 7.081428282445742,
+ "last_processed": "2026-12-09"
 }
