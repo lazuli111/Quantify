@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-10T06:30+00:00",
- "as_of": "2026-12-09",
- "next_session": "2026-12-10",
+ "generated_at": "2026-12-11T04:10+00:00",
+ "as_of": "2026-12-10",
+ "next_session": "2026-12-11",
  "start": "2026-11-09",
  "account": {
   "capital": 5000.0,
   "equity": 5000.0,
   "cash": 5000.0,
   "return_pct": 0.0,
-  "bench_return_pct": -2.37,
+  "bench_return_pct": -5.54,
   "drawdown_pct": 0.0,
   "gross_pct": 0.0,
   "fees": 0.0,
@@ -135,6 +135,11 @@
    "date": "2026-12-09",
    "equity": 5000.0,
    "bench": 4881.4
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 5000.0,
+   "bench": 4722.89
   }
  ],
  "events": [],
