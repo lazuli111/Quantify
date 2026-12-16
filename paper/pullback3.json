@@ -7,7 +7,7 @@
   "entry_date": "2026-12-07",
   "entry_price": 57.9089,
   "shares": 24,
-  "held_days": 6,
+  "held_days": 7,
   "entry_fees": 0.1389814585647583,
   "stop": null
  },
@@ -365,6 +365,11 @@
    "date": "2026-12-14",
    "equity": 1321.17,
    "qqq": 631.8
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 1289.01,
+   "qqq": 626.53
   }
  ],
  "quota_used_hkd": {
@@ -378,5 +383,5 @@
   "2026-12"
  ],
  "fees_paid": 12.10803108879675,
- "last_processed": "2026-12-14"
+ "last_processed": "2026-12-15"
 }

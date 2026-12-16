@@ -489,7 +489,7 @@ KDP returned +2.0% over five trading days and beat SPY by +3.6%, so the Underwei
 
 <!-- ENTRY_END -->
 
-[2026-12-02 | WMT | Underweight | pending]
+[2026-12-02 | WMT | Underweight | -0.3% | +1.6% | 5d | resolved:2026-12-09]
 
 DECISION:
 **Rating**: Underweight
@@ -510,9 +510,12 @@ DECISION:
 
 **Time Horizon**: 3-6 个月
 
+REFLECTION:
+The 5-day alpha of +1.6% (raw -0.3% vs SPY) is consistent with the Underweight call — trimming relative exposure was mildly rewarded — but five days is far too short to test a 3-6 month thesis about FCF/leverage deterioration, and price stayed inside 123.03–128.8, so neither the breakdown trigger nor the reclaim trigger fired. The window supports the decision's structure (trim, not short: no squeeze, no gap risk paid for) and leaves the fundamental leg — FCF/net income at 41%, capex/revenue at 4.12% — entirely unproven either way. Lesson for next time: label a thesis this explicitly as a quarterly-tracking, trigger-driven position and state up front that sub-10-day price noise, including a modest positive alpha, is not evidence to change size.
+
 <!-- ENTRY_END -->
 
-[2026-12-04 | PYPL | Underweight | pending]
+[2026-12-04 | PYPL | Underweight | -3.5% | -0.4% | 5d | resolved:2026-12-11]
 
 DECISION:
 **Rating**: Underweight
@@ -537,9 +540,12 @@ DECISION:
 
 **Time Horizon**: 3-6 months
 
+REFLECTION:
+The 5-day alpha of -0.4% is essentially flat, with the raw -3.5% move mostly market beta, so the window is far too short to judge a 3-6 month Underweight thesis. What it does mildly support is the technical read: the stock did not reclaim 59.50–60.50, so the "sell into strength" triggers never fired and no forced re-evaluation was needed. The lesson is to separate the beta-driven noise of a 5-day window from thesis validation, and to log short-window alpha as uninformative rather than as confirmation either way.
+
 <!-- ENTRY_END -->
 
-[2026-12-08 | NXPI | Overweight | pending]
+[2026-12-08 | NXPI | Overweight | -4.9% | +0.1% | 5d | resolved:2026-12-15]
 
 DECISION:
 **Rating**: Overweight
@@ -551,6 +557,29 @@ DECISION:
 **Price Target**: 275.0
 
 **Time Horizon**: 3-6 个月（含约 5 个交易日的强制复核点）
+
+REFLECTION:
+The 5-day alpha of +0.1% against SPY tells us the Overweight call produced neither relative edge nor relative damage — with the raw -4.9% it is a market-driven drawdown, and five days is far too short to adjudicate a 3–6 month thesis built on recurring EPS ~9.2 and FCF +66%; what it does show is that the absolute entry path went against us immediately. The bear-side ATR objection was the part of the thesis this window vindicates: a 255.08→244.43 stop only 0.76 ATR wide on a name with 11% three-day moves was noise, and a 4.9% five-day slide plausibly gapped through it, while the fundamentals got no hearing at all. The close-confirmation gate and the pre-committed ~5-trading-day recheck were the correct discipline and are exactly why this review is happening rather than the position being silently cut. Lesson for next time: when the stop sits under ~1 ATR and IV/options structure is unavailable, size as a fractional-risk probe from the start and treat the 5-day recheck as a position-control checkpoint, not as evidence for or against the multi-quarter thesis.
+
+<!-- ENTRY_END -->
+
+[2026-12-15 | PANW | Underweight | pending]
+
+DECISION:
+**Rating**: Underweight
+
+**Executive Summary**: 维持 Underweight：在 PANW 上减仓、不清仓、不做空。若当前仓位高于自己的单票目标，在 439.64 附近用限价单+时间切片先减计划减仓量的 1/3，反弹至 448.12–452.33 且成交量仍低于 10 日均量 9.18M 时再减 1/3，收盘跌破 420.49 且成交 >8M 则不再等反弹，按风险预算继续降到标准单只配置的 40%–50%（若标准上限为组合 5%，即约 2%–2.5%），且按 ATR 25.42（占价 5.78%）把名义敞口压到常规的 60%–70%。458.42 是复核/恢复线而不是止损（它距现价仅约 0.74 倍 ATR，任何日内波动都可能触及），必须同时满足收盘站稳且量能接近或超过 9M 才谈分批恢复；407.05–420.49 的跳空缺口区只作观察区，不预设满仓回补。因不知持仓与现金，若当前已不足标准配置 40%，只减超额部分、不做机械减仓，不裸空、不加杠杆。
+
+**Investment Thesis**: 决定这笔评级的是空头那条无法证伪倒转的三角记账，而不是多头那条多年期叙事。按约 846M 摊薄股数×439.64 得隐含市值约 3,720 亿美元，对 TTM 营收 124.51 亿是约 29.9 倍 P/S、对 TTM FCF 42.68 亿是 1.15% FCF 收益率——基本面报告自己的框架把 P/S≥15 倍或 FCF 收益率<2.2% 定义为“明显偏贵”，两条线同时被突破且各超出一倍左右。关键不在“贵”，而在摊薄吃掉了现金机器：隐含股数从 FY2025 约 709M 升到 Q1 FY2027 约 846M（+19%），FCF/股只从约 4.89 升到约 5.04 美元（+3%）。多头对这条从未在每股口径上正面反驳，只说“并购若成立可被消化”——但消化要等 Q2 FY2027 才看得到，而投资者现在已经在为消化成功付 30 倍市销率。第二层是可核算的经营杠杆转向：Q1 FY2027 营收环比仅 +1.0%（前两季 +15.7%、+13.6%），营业费用环比 +5.3%，营业利润率 12.5%→2.8%，FCF 利润率逐级下滑至 TTM 34.3%，资本开支强度 2.0%→3.8%，流动比率 0.94→0.87→0.66，净营运清单季恶化约 26 亿美元至 -39.06 亿。多头“负营运资本是订阅制常态”在方向上成立，但解释不了单季 26 亿的幅度，而短期债务/可转债重分类没有核实、并购无形资产摊销明细也不足——这是把未验证当已解决，不是反驳。技术面给的是同一个方向但更弱的证据：MACD 主线 24.53、信号线 22.02 仍在零轴上方，零轴上方的死叉首先意味着斜率放缓而非趋势反转（这一点多头是对的）；但柱状体 7 连缩（14.76→2.50）、12/15 成交 6.07M 比 10 日均量 9.18M 低 33.9%、最近 5 日均量仅 7.00M、收盘仅高出 VWMA 433.18 约 1.49%，而下方 407.05–420.49 是 12 月 3 日跳空的 13.44 点真空区，破了 420.49 到布林中轨 402.45 约 -8.5%、到 50 SMA 378.28 约 -14% 之间缺少成交密集支撑。最有力的一点其实是多头自己的执行方案：他明说 439.64 不追，要等回踩 402–420 或放量站上 452–458 才买——那等于自认现价风险回报比不合格，因此在此价位“持有不动”没有依据。
+为什么是 Underweight 而不是 Sell/清仓：空头证明的是“不便宜、在减速、赔率向下”，不是“生意坏了”。价格仍在 10 EMA 433.51、50 SMA 378.28、200 SMA 302.46 之上，50 SMA 高于 200 SMA 75.82 点且 200 SMA 从 260.68 单调抬到 302.46，50 SMA 于 11 月 27 日在 366.01 见底拐头——中期趋势未破，做空缺乏趋势确认，且 12/3 单日 +14.2% 的跳空证明空头回补/重定价风险是双向的；Q1 FY2027 营收同比 +39.2%、Q1 FCF 18.42 亿为历史最强 Q1、TTM OCF 47.11 亿对净利润 3.07 亿（约 14.8 倍）说明 GAAP 利润被非现金项目压低；NSA 12 月 2 日 PQC 迁移警告、Wedbush 400→525、PANW 在标普一周 -2% 时逆势 +18.5% 是真实的相对强势和多年期需求线索，只是尚无可量化采购金额与合同证据。因此激进派“卖的是叙事溢价”方向对，但把 458.42 说成“最便宜的一张看跌期权”是危险修辞：跳空会穿价、反弹可能无量，尤其 458.42 仅高出 439.64 约 4.3%（约 0.74 倍 ATR），在 ATR 5.78% 的品种上这属于噪声级距离——这正是 NXPI 那次的教训（止损/触发落在 1 倍 ATR 以内等于没有触发，只增加来回打脸成本），所以它只能作为“收盘站稳＋量能≥9M”的复核线。同理，保守派与中性派对“402.45–420.49 回去重仓”的反对成立：那里可能是均值回归，也可能是趋势破坏后的下跌中继，必须等缩量止跌或重新站回 420.49/10 EMA 才谈加仓，不能把“更便宜”当“更安全”。
+为什么不是 Hold：中性派自己的报告就写着 439.64 的即时风险回报比不理想、不建议在 439.64 追多，却给 Hold，这是让已有敞口继续扛 5.78% 日波动和一个宏观能见度为零的 FOMC 窗口。其 45/35/20 概率也太慷慨——向上确认需要 ≥9M 量能，而 5 日均量只有 7.00M、最新一日 6.07M；在 29.9 倍 P/S 上“等确认”是负凸性：好消息来了贵约 2.9% 买回，坏消息来了先扛约 8.5% 到 402.45。在价格已预支三年兑现的位置上，不作为本身就是一次买入决策。不过中性派对执行层的一点必须采纳：我们不知道使用者的持仓与现金，机械按比例减仓会变成过度交易，所以规则是“超过自身单票目标才减、先减超额部分”，而不是无条件按 1/3 切三刀。
+决定性的可验证升级条件（需至少四项同时成立才上调至 Hold 以上）：① 营收环比回到 +4% 以上；② 毛利率守住 ≥67%（回到 68% 上方更佳）；③ 营业费用增速 ≤ 营收增速；④ 经营现金流同比增速向营收增速收敛（Q1 为 +8.9% vs +39.2%）；⑤ 流动比率不再下滑且给出短期债务/可转债重分类说明。价格路线可先行为之：回踩 402–420 并缩量止跌、重新站回 420.49/10 EMA 433.51，可按 1.5 倍 ATR（约 38 点、约 8.6%）倒算风险预算回补至标准配置的 60%–70%。任何再一次换股并购把隐含摊薄股数推过 846M，视为结构性负面，直接下调至 Sell 并退出。执行上采纳保守派细节：限价单、时间切片、避开 FOMC 前后用市价单砸盘、流动性薄时多切几批；不加杠杆、不裸空、不默认使用期权。
+持续跟踪但明确不作为本次决策依据的项：PQC/加密迁移是否出现采购金额、时间表或合同证据；管理层承认的设备“提前抢单”是否造成 2027 上半年需求空气袋；竞争与资金轮动（CRWD 以 439 亿美元收购 ZS 后的平台竞争、FTNT 两日 +20%、CSCO 一月 +24%、资金向 S1/RBRK/NET 迁移）；拥挤度（Burry 公开空头、Simply Wall St 公允价值由 408.74 调至 418.88 仍低于现价、Thoma Bravo 减持 SailPoint 6.36 亿、Cramer 在高收益后减 CRWD、StockTwits 带标签 15% 多对 23% 空）。宏观与情绪端数据源本身存在缺口（FRED 不可得、预测市场概率 withheld、Reddit 抓取失败、StockTwits 仅 13 条），故美债收益率/美元走软与情绪面均未被加权。
+最后是窗口纪律：这是一个以季度为检验点、由触发条件驱动的减仓决策，5–10 个交易日的价格噪声（包括一段正 alpha 或一次 beta 型回撤）都不构成改变仓位的证据——这是 PYPL 与 WMT 那两次短窗口复盘留下的教训；真正能推翻本评级的是 Q2 FY2027 的环比、毛利率、费用增速和现金流四项账目，以及 846M 摊薄股数这条硬红线。价格目标约 405 不是点估计预测，而是把跳空真空区下沿 407.05、布林中轨 402.45 与 Simply Wall St 的 418.88 公允价值放在一起的 3–6 个月下行参考。
+
+**Price Target**: 405.0
+
+**Time Horizon**: 3-6 个月（以 Q2 FY2027 财报为检验点）
 
 <!-- ENTRY_END -->
 
