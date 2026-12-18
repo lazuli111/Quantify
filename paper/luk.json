@@ -6,11 +6,11 @@
  "pending": [
   {
    "action": "buy",
-   "symbol": "PLTR",
+   "symbol": "IDXX",
    "reason": "Martin Luk 风格回调信号",
-   "ref_price": 182.96,
-   "est_shares": 6,
-   "stop": 177.23
+   "ref_price": 706.9,
+   "est_shares": 1,
+   "stop": 688.86
   }
  ],
  "trades": [
@@ -83,6 +83,11 @@
   {
    "date": "2026-12-16",
    "symbol": "PANW",
+   "reason": "开盘价离止损超过 4%"
+  },
+  {
+   "date": "2026-12-17",
+   "symbol": "PLTR",
    "reason": "开盘价离止损超过 4%"
   }
  ],
@@ -316,6 +321,11 @@
    "date": "2026-12-16",
    "equity": 1256.57,
    "qqq": 638.94
+  },
+  {
+   "date": "2026-12-17",
+   "equity": 1256.57,
+   "qqq": 667.39
   }
  ],
  "quota_used_hkd": {
@@ -329,5 +339,5 @@
   "2026-12"
  ],
  "fees_paid": 10.343796086562245,
- "last_processed": "2026-12-16"
+ "last_processed": "2026-12-17"
 }

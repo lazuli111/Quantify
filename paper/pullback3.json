@@ -7,11 +7,25 @@
   "entry_date": "2026-12-07",
   "entry_price": 57.9089,
   "shares": 24,
-  "held_days": 8,
+  "held_days": 9,
   "entry_fees": 0.1389814585647583,
   "stop": null
  },
- "pending": [],
+ "pending": [
+  {
+   "action": "sell",
+   "symbol": "PYPL",
+   "reason": "收盘高于前一天最高价",
+   "ref_price": 54.24
+  },
+  {
+   "action": "buy",
+   "symbol": "CMCSA",
+   "reason": "三连跌回调信号",
+   "ref_price": 25.54,
+   "est_shares": 51
+  }
+ ],
  "trades": [
   {
    "symbol": "AMAT",
@@ -375,6 +389,11 @@
    "date": "2026-12-16",
    "equity": 1303.89,
    "qqq": 638.94
+  },
+  {
+   "date": "2026-12-17",
+   "equity": 1317.57,
+   "qqq": 667.39
   }
  ],
  "quota_used_hkd": {
@@ -388,5 +407,5 @@
   "2026-12"
  ],
  "fees_paid": 12.10803108879675,
- "last_processed": "2026-12-16"
+ "last_processed": "2026-12-17"
 }

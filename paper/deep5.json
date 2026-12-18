@@ -1,31 +1,17 @@
 {
  "start_date": "2026-11-06",
  "capital": 1300.0,
- "cash": 32.17295102053342,
+ "cash": 32.935349809760964,
  "position": {
-  "symbol": "NXPI",
-  "entry_date": "2026-12-09",
-  "entry_price": 252.2561,
-  "shares": 6,
-  "held_days": 6,
-  "entry_fees": 0.15135364193115233,
+  "symbol": "TRI",
+  "entry_date": "2026-12-17",
+  "entry_price": 97.7589,
+  "shares": 16,
+  "held_days": 1,
+  "entry_fees": 0.15641416653442383,
   "stop": null
  },
- "pending": [
-  {
-   "action": "sell",
-   "symbol": "NXPI",
-   "reason": "收盘高于前一天最高价",
-   "ref_price": 252.66
-  },
-  {
-   "action": "buy",
-   "symbol": "TRI",
-   "reason": "三连跌深回调信号",
-   "ref_price": 98.95,
-   "est_shares": 15
-  }
- ],
+ "pending": [],
  "trades": [
   {
    "symbol": "CRWD",
@@ -52,6 +38,19 @@
    "fees": 0.29,
    "pnl": 118.47,
    "ret_pct": 8.629
+  },
+  {
+   "symbol": "NXPI",
+   "entry_date": "2026-12-09",
+   "entry_price": 252.26,
+   "exit_date": "2026-12-17",
+   "exit_price": 260.87,
+   "shares": 6.0,
+   "held_days": 6,
+   "reason": "收盘高于前一天最高价",
+   "fees": 0.31,
+   "pnl": 51.37,
+   "ret_pct": 3.394
   }
  ],
  "skipped": [],
@@ -195,16 +194,21 @@
    "date": "2026-12-16",
    "equity": 1548.13,
    "qqq": 638.94
+  },
+  {
+   "date": "2026-12-17",
+   "equity": 1620.78,
+   "qqq": 667.39
   }
  ],
  "quota_used_hkd": {
   "2026-11": 40545.82196013794,
-  "2026-12": 11805.584070629882
+  "2026-12": 36214.58166031494
  },
  "months_charged": [
   "2026-11",
   "2026-12"
  ],
- "fees_paid": 7.081428282445742,
- "last_processed": "2026-12-16"
+ "fees_paid": 7.3943641489801655,
+ "last_processed": "2026-12-17"
 }

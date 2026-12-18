@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T06:30+00:00",
- "as_of": "2026-12-16",
- "next_session": "2026-12-17",
- "next_open": "2026-12-17T09:30-05:00",
- "new_day": false,
+ "generated_at": "2026-12-18T06:30+00:00",
+ "as_of": "2026-12-17",
+ "next_session": "2026-12-18",
+ "next_open": "2026-12-18T09:30-05:00",
+ "new_day": true,
  "strategies": [
   {
    "key": "pullback3",
@@ -19,28 +19,44 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1303.89,
+    "equity": 1317.57,
     "cash": 15.81,
-    "return_pct": 0.3,
-    "qqq_return_pct": -14.07,
+    "return_pct": 1.35,
+    "qqq_return_pct": -10.25,
     "fees_paid": 12.11,
     "quota_used_hkd": 51576,
     "quota_hkd": 250000,
     "round_trips_left": 9
    },
-   "tonight": [],
+   "tonight": [
+    {
+     "action": "sell",
+     "symbol": "PYPL",
+     "reason": "收盘高于前一天最高价",
+     "ref_price": 54.24,
+     "ai": null
+    },
+    {
+     "action": "buy",
+     "symbol": "CMCSA",
+     "reason": "三连跌回调信号",
+     "ref_price": 25.54,
+     "est_shares": 51,
+     "ai": null
+    }
+   ],
    "position": {
     "symbol": "PYPL",
     "entry_date": "2026-12-07",
     "entry_price": 57.91,
     "shares": 24.0,
-    "last": 53.67,
-    "held_days": 8,
+    "last": 54.24,
+    "held_days": 9,
     "max_hold": 10,
     "stop": null,
-    "unrealized": -101.73,
-    "unrealized_pct": -7.32,
-    "rule": "下一个交易日收盘若高于 [[$54.12]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
+    "unrealized": -88.05,
+    "unrealized_pct": -6.34,
+    "rule": "下一个交易日收盘若高于 [[$54.40]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
     "ai": {
      "rating": "Underweight",
      "rating_zh": "减持",
@@ -63,52 +79,10 @@
    ],
    "candidates": [
     {
-     "symbol": "TRI",
-     "close": 98.95,
-     "chg3_pct": -5.76,
-     "above_sma200_pct": 2.8
-    },
-    {
-     "symbol": "MAR",
-     "close": 395.77,
-     "chg3_pct": -5.28,
-     "above_sma200_pct": 7.4
-    },
-    {
-     "symbol": "ROP",
-     "close": 445.35,
-     "chg3_pct": -4.73,
-     "above_sma200_pct": 16.5
-    },
-    {
-     "symbol": "WMT",
-     "close": 119.43,
-     "chg3_pct": -3.82,
-     "above_sma200_pct": 0.8
-    },
-    {
-     "symbol": "AAPL",
-     "close": 326.57,
-     "chg3_pct": -3.57,
-     "above_sma200_pct": 5.5
-    },
-    {
      "symbol": "CMCSA",
-     "close": 25.59,
-     "chg3_pct": -2.99,
-     "above_sma200_pct": 3.2
-    },
-    {
-     "symbol": "WDAY",
-     "close": 160.31,
-     "chg3_pct": -2.24,
-     "above_sma200_pct": 0.9
-    },
-    {
-     "symbol": "FAST",
-     "close": 51.24,
-     "chg3_pct": -2.23,
-     "above_sma200_pct": 6.5
+     "close": 25.54,
+     "chg3_pct": -2.18,
+     "above_sma200_pct": 3.1
     }
    ],
    "watch_title": "观察名单",
@@ -133,16 +107,10 @@
    ],
    "watchlist": [
     {
-     "symbol": "VRTX",
-     "close": 516.94,
-     "chg2_pct": -2.37,
-     "above_sma200_pct": 5.5
-    },
-    {
-     "symbol": "AMZN",
-     "close": 250.29,
-     "chg2_pct": -1.18,
-     "above_sma200_pct": 0.4
+     "symbol": "SHOP",
+     "close": 166.63,
+     "chg2_pct": -1.12,
+     "above_sma200_pct": 25.2
     }
    ],
    "trades": [
@@ -568,6 +536,11 @@
      "date": "2026-12-16",
      "equity": 1303.89,
      "qqq": 638.94
+    },
+    {
+     "date": "2026-12-17",
+     "equity": 1317.57,
+     "qqq": 667.39
     }
    ],
    "live_stats": {
@@ -617,7 +590,7 @@
     "equity": 1256.57,
     "cash": 1256.57,
     "return_pct": -3.34,
-    "qqq_return_pct": -14.07,
+    "qqq_return_pct": -10.25,
     "fees_paid": 10.34,
     "quota_used_hkd": 9636,
     "quota_hkd": 250000,
@@ -626,11 +599,11 @@
    "tonight": [
     {
      "action": "buy",
-     "symbol": "PLTR",
+     "symbol": "IDXX",
      "reason": "Martin Luk 风格回调信号",
-     "ref_price": 182.96,
-     "est_shares": 6,
-     "stop": 177.23,
+     "ref_price": 706.9,
+     "est_shares": 1,
+     "stop": 688.86,
      "ai": null
     }
    ],
@@ -654,11 +627,25 @@
    ],
    "candidates": [
     {
-     "symbol": "PLTR",
-     "close": 182.96,
-     "stop": 177.23,
-     "stop_pct": -3.13,
-     "ret63_pct": 3.81
+     "symbol": "IDXX",
+     "close": 706.9,
+     "stop": 688.86,
+     "stop_pct": -2.55,
+     "ret63_pct": 38.16
+    },
+    {
+     "symbol": "SHOP",
+     "close": 166.63,
+     "stop": 155.88,
+     "stop_pct": -6.45,
+     "ret63_pct": 29.67
+    },
+    {
+     "symbol": "AMGN",
+     "close": 471.95,
+     "stop": 463.29,
+     "stop_pct": -1.83,
+     "ret63_pct": 23.08
     }
    ],
    "watch_title": "接近支撑的强势股",
@@ -687,18 +674,25 @@
    ],
    "watchlist": [
     {
-     "symbol": "PLTR",
-     "close": 182.96,
-     "support": 179.43,
-     "gap_pct": 1.97,
-     "ret63_pct": 3.81
+     "symbol": "REGN",
+     "close": 1023.72,
+     "support": 1023.49,
+     "gap_pct": 0.02,
+     "ret63_pct": 30.57
     },
     {
-     "symbol": "FTNT",
-     "close": 174.13,
-     "support": 169.2,
-     "gap_pct": 2.91,
-     "ret63_pct": 0.9
+     "symbol": "AMGN",
+     "close": 471.95,
+     "support": 471.68,
+     "gap_pct": 0.06,
+     "ret63_pct": 23.08
+    },
+    {
+     "symbol": "IDXX",
+     "close": 706.9,
+     "support": 704.61,
+     "gap_pct": 0.32,
+     "ret63_pct": 38.16
     }
    ],
    "trades": [
@@ -756,6 +750,11 @@
     }
    ],
    "skipped": [
+    {
+     "date": "2026-12-17",
+     "symbol": "PLTR",
+     "reason": "开盘价离止损超过 4%"
+    },
     {
      "date": "2026-12-16",
      "symbol": "PANW",
@@ -1017,6 +1016,11 @@
      "date": "2026-12-16",
      "equity": 1256.57,
      "qqq": 638.94
+    },
+    {
+     "date": "2026-12-17",
+     "equity": 1256.57,
+     "qqq": 667.39
     }
    ],
    "live_stats": {
@@ -1063,50 +1067,29 @@
    "start_date": "2026-11-06",
    "account": {
     "capital": 1300.0,
-    "equity": 1548.13,
-    "cash": 32.17,
-    "return_pct": 19.09,
-    "qqq_return_pct": -2.62,
-    "fees_paid": 7.08,
-    "quota_used_hkd": 11806,
+    "equity": 1620.78,
+    "cash": 32.94,
+    "return_pct": 24.68,
+    "qqq_return_pct": 1.72,
+    "fees_paid": 7.39,
+    "quota_used_hkd": 36215,
     "quota_hkd": 250000,
-    "round_trips_left": 9
+    "round_trips_left": 8
    },
-   "tonight": [
-    {
-     "action": "sell",
-     "symbol": "NXPI",
-     "reason": "收盘高于前一天最高价",
-     "ref_price": 252.66,
-     "ai": null
-    },
-    {
-     "action": "buy",
-     "symbol": "TRI",
-     "reason": "三连跌深回调信号",
-     "ref_price": 98.95,
-     "est_shares": 15,
-     "ai": null
-    }
-   ],
+   "tonight": [],
    "position": {
-    "symbol": "NXPI",
-    "entry_date": "2026-12-09",
-    "entry_price": 252.26,
-    "shares": 6.0,
-    "last": 252.66,
-    "held_days": 6,
+    "symbol": "TRI",
+    "entry_date": "2026-12-17",
+    "entry_price": 97.76,
+    "shares": 16.0,
+    "last": 99.24,
+    "held_days": 1,
     "max_hold": 10,
     "stop": null,
-    "unrealized": 2.42,
-    "unrealized_pct": 0.16,
-    "rule": "下一个交易日收盘若高于 [[$255.74]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
-    "ai": {
-     "rating": "Overweight",
-     "rating_zh": "增持",
-     "agrees": true,
-     "report": "ai/2026-12-08_NXPI.html"
-    }
+    "unrealized": 23.7,
+    "unrealized_pct": 1.52,
+    "rule": "下一个交易日收盘若高于 [[$100.45]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
+    "ai": null
    },
    "candidate_cols": [
     {
@@ -1121,20 +1104,7 @@
      "fmt": "pct1"
     }
    ],
-   "candidates": [
-    {
-     "symbol": "TRI",
-     "close": 98.95,
-     "chg3_pct": -5.76,
-     "above_sma200_pct": 2.8
-    },
-    {
-     "symbol": "MAR",
-     "close": 395.77,
-     "chg3_pct": -5.28,
-     "above_sma200_pct": 7.4
-    }
-   ],
+   "candidates": [],
    "watch_title": "观察名单",
    "watch_sub": "已连续 2 天收跌，2 日跌幅 ≥3%。下一个交易日继续收跌、且 3 日累计跌幅 ≥5%，就会出现信号。",
    "watch_cols": [
@@ -1157,6 +1127,25 @@
    ],
    "watchlist": [],
    "trades": [
+    {
+     "symbol": "NXPI",
+     "entry_date": "2026-12-09",
+     "entry_price": 252.26,
+     "exit_date": "2026-12-17",
+     "exit_price": 260.87,
+     "shares": 6.0,
+     "held_days": 6,
+     "reason": "收盘高于前一天最高价",
+     "fees": 0.31,
+     "pnl": 51.37,
+     "ret_pct": 3.394,
+     "ai": {
+      "rating": "Overweight",
+      "rating_zh": "增持",
+      "agrees": true,
+      "report": "ai/2026-12-08_NXPI.html"
+     }
+    },
     {
      "symbol": "MRNA",
      "entry_date": "2026-11-19",
@@ -1337,14 +1326,19 @@
      "date": "2026-12-16",
      "equity": 1548.13,
      "qqq": 638.94
+    },
+    {
+     "date": "2026-12-17",
+     "equity": 1620.78,
+     "qqq": 667.39
     }
    ],
    "live_stats": {
-    "trades": 2,
-    "avg_ret_pct": 10.398,
-    "median_ret_pct": 10.398,
+    "trades": 3,
+    "avg_ret_pct": 8.063,
+    "median_ret_pct": 8.629,
     "win_rate": 1.0,
-    "total_pnl": 252.27
+    "total_pnl": 303.64
    },
    "backtest": {
     "trades": 361,
@@ -1360,8 +1354,8 @@
    },
    "ai_stats": {
     "agree": {
-     "trades": 0,
-     "avg_ret_pct": null
+     "trades": 1,
+     "avg_ret_pct": 3.394
     },
     "disagree": {
      "trades": 2,
