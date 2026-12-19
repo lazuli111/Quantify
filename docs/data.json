@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T06:30+00:00",
- "as_of": "2026-12-17",
- "next_session": "2026-12-18",
- "next_open": "2026-12-18T09:30-05:00",
+ "generated_at": "2026-12-19T04:10+00:00",
+ "as_of": "2026-12-18",
+ "next_session": "2026-12-21",
+ "next_open": "2026-12-21T09:30-05:00",
  "new_day": true,
  "strategies": [
   {
@@ -19,50 +19,45 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1317.57,
-    "cash": 15.81,
-    "return_pct": 1.35,
-    "qqq_return_pct": -10.25,
-    "fees_paid": 12.11,
-    "quota_used_hkd": 51576,
+    "equity": 1366.41,
+    "cash": 8.79,
+    "return_pct": 5.11,
+    "qqq_return_pct": -8.83,
+    "fees_paid": 12.37,
+    "quota_used_hkd": 71948,
     "quota_hkd": 250000,
-    "round_trips_left": 9
+    "round_trips_left": 8
    },
    "tonight": [
     {
      "action": "sell",
-     "symbol": "PYPL",
+     "symbol": "CMCSA",
      "reason": "收盘高于前一天最高价",
-     "ref_price": 54.24,
+     "ref_price": 26.62,
      "ai": null
     },
     {
      "action": "buy",
-     "symbol": "CMCSA",
+     "symbol": "SHOP",
      "reason": "三连跌回调信号",
-     "ref_price": 25.54,
-     "est_shares": 51,
+     "ref_price": 165.71,
+     "est_shares": 8,
      "ai": null
     }
    ],
    "position": {
-    "symbol": "PYPL",
-    "entry_date": "2026-12-07",
-    "entry_price": 57.91,
-    "shares": 24.0,
-    "last": 54.24,
-    "held_days": 9,
+    "symbol": "CMCSA",
+    "entry_date": "2026-12-18",
+    "entry_price": 25.67,
+    "shares": 51.0,
+    "last": 26.62,
+    "held_days": 1,
     "max_hold": 10,
     "stop": null,
-    "unrealized": -88.05,
-    "unrealized_pct": -6.34,
-    "rule": "下一个交易日收盘若高于 [[$54.40]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
-    "ai": {
-     "rating": "Underweight",
-     "rating_zh": "减持",
-     "agrees": false,
-     "report": "ai/2026-12-04_PYPL.html"
-    }
+    "unrealized": 48.31,
+    "unrealized_pct": 3.69,
+    "rule": "下一个交易日收盘若高于 [[$26.83]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
+    "ai": null
    },
    "candidate_cols": [
     {
@@ -79,10 +74,10 @@
    ],
    "candidates": [
     {
-     "symbol": "CMCSA",
-     "close": 25.54,
-     "chg3_pct": -2.18,
-     "above_sma200_pct": 3.1
+     "symbol": "SHOP",
+     "close": 165.71,
+     "chg3_pct": -1.67,
+     "above_sma200_pct": 24.3
     }
    ],
    "watch_title": "观察名单",
@@ -107,13 +102,38 @@
    ],
    "watchlist": [
     {
-     "symbol": "SHOP",
-     "close": 166.63,
-     "chg2_pct": -1.12,
-     "above_sma200_pct": 25.2
+     "symbol": "CPRT",
+     "close": 32.31,
+     "chg2_pct": -1.61,
+     "above_sma200_pct": 3.9
+    },
+    {
+     "symbol": "CCEP",
+     "close": 116.08,
+     "chg2_pct": -1.03,
+     "above_sma200_pct": 13.3
     }
    ],
    "trades": [
+    {
+     "symbol": "PYPL",
+     "entry_date": "2026-12-07",
+     "entry_price": 57.91,
+     "exit_date": "2026-12-18",
+     "exit_price": 54.27,
+     "shares": 24.0,
+     "held_days": 9,
+     "reason": "收盘高于前一天最高价",
+     "fees": 0.27,
+     "pnl": -87.53,
+     "ret_pct": -6.298,
+     "ai": {
+      "rating": "Underweight",
+      "rating_zh": "减持",
+      "agrees": false,
+      "report": "ai/2026-12-04_PYPL.html"
+     }
+    },
     {
      "symbol": "WMT",
      "entry_date": "2026-12-03",
@@ -541,14 +561,19 @@
      "date": "2026-12-17",
      "equity": 1317.57,
      "qqq": 667.39
+    },
+    {
+     "date": "2026-12-18",
+     "equity": 1366.41,
+     "qqq": 677.9
     }
    ],
    "live_stats": {
-    "trades": 10,
-    "avg_ret_pct": 0.735,
-    "median_ret_pct": 2.245,
-    "win_rate": 0.8,
-    "total_pnl": 115.38
+    "trades": 11,
+    "avg_ret_pct": 0.096,
+    "median_ret_pct": 2.232,
+    "win_rate": 0.727,
+    "total_pnl": 27.85
    },
    "backtest": {
     "trades": 562,
@@ -568,8 +593,8 @@
      "avg_ret_pct": 0.776
     },
     "disagree": {
-     "trades": 9,
-     "avg_ret_pct": 0.731
+     "trades": 10,
+     "avg_ret_pct": 0.028
     }
    }
   },
@@ -587,27 +612,30 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1256.57,
-    "cash": 1256.57,
-    "return_pct": -3.34,
-    "qqq_return_pct": -10.25,
-    "fees_paid": 10.34,
-    "quota_used_hkd": 9636,
+    "equity": 1256.76,
+    "cash": 546.03,
+    "return_pct": -3.33,
+    "qqq_return_pct": -8.83,
+    "fees_paid": 10.41,
+    "quota_used_hkd": 15178,
     "quota_hkd": 250000,
-    "round_trips_left": 12
+    "round_trips_left": 11
    },
-   "tonight": [
-    {
-     "action": "buy",
-     "symbol": "IDXX",
-     "reason": "Martin Luk 风格回调信号",
-     "ref_price": 706.9,
-     "est_shares": 1,
-     "stop": 688.86,
-     "ai": null
-    }
-   ],
-   "position": null,
+   "tonight": [],
+   "position": {
+    "symbol": "IDXX",
+    "entry_date": "2026-12-18",
+    "entry_price": 710.48,
+    "shares": 1.0,
+    "last": 710.73,
+    "held_days": 1,
+    "max_hold": null,
+    "stop": 688.86,
+    "unrealized": 0.25,
+    "unrealized_pct": 0.04,
+    "rule": "止损 [[$688.86]]：盘中跌破就按止损价卖出。收盘跌破 21 日 EMA（今天 [[$699.73]]），下一个交易日开盘卖出。没有持有天数上限。",
+    "ai": null
+   },
    "candidate_cols": [
     {
      "key": "stop",
@@ -627,25 +655,18 @@
    ],
    "candidates": [
     {
-     "symbol": "IDXX",
-     "close": 706.9,
-     "stop": 688.86,
-     "stop_pct": -2.55,
-     "ret63_pct": 38.16
-    },
-    {
-     "symbol": "SHOP",
-     "close": 166.63,
-     "stop": 155.88,
-     "stop_pct": -6.45,
-     "ret63_pct": 29.67
+     "symbol": "REGN",
+     "close": 1029.9,
+     "stop": 1012.29,
+     "stop_pct": -1.71,
+     "ret63_pct": 29.16
     },
     {
      "symbol": "AMGN",
-     "close": 471.95,
-     "stop": 463.29,
-     "stop_pct": -1.83,
-     "ret63_pct": 23.08
+     "close": 475.54,
+     "stop": 465.46,
+     "stop_pct": -2.12,
+     "ret63_pct": 21.65
     }
    ],
    "watch_title": "接近支撑的强势股",
@@ -674,25 +695,32 @@
    ],
    "watchlist": [
     {
+     "symbol": "ABNB",
+     "close": 184.37,
+     "support": 183.59,
+     "gap_pct": 0.42,
+     "ret63_pct": 10.51
+    },
+    {
      "symbol": "REGN",
-     "close": 1023.72,
-     "support": 1023.49,
-     "gap_pct": 0.02,
-     "ret63_pct": 30.57
+     "close": 1029.9,
+     "support": 1024.77,
+     "gap_pct": 0.5,
+     "ret63_pct": 29.16
     },
     {
      "symbol": "AMGN",
-     "close": 471.95,
-     "support": 471.68,
-     "gap_pct": 0.06,
-     "ret63_pct": 23.08
+     "close": 475.54,
+     "support": 472.45,
+     "gap_pct": 0.65,
+     "ret63_pct": 21.65
     },
     {
      "symbol": "IDXX",
-     "close": 706.9,
-     "support": 704.61,
-     "gap_pct": 0.32,
-     "ret63_pct": 38.16
+     "close": 710.73,
+     "support": 705.83,
+     "gap_pct": 0.69,
+     "ret63_pct": 37.93
     }
    ],
    "trades": [
@@ -1021,6 +1049,11 @@
      "date": "2026-12-17",
      "equity": 1256.57,
      "qqq": 667.39
+    },
+    {
+     "date": "2026-12-18",
+     "equity": 1256.76,
+     "qqq": 677.9
     }
    ],
    "live_stats": {
@@ -1067,10 +1100,10 @@
    "start_date": "2026-11-06",
    "account": {
     "capital": 1300.0,
-    "equity": 1620.78,
+    "equity": 1636.62,
     "cash": 32.94,
-    "return_pct": 24.68,
-    "qqq_return_pct": 1.72,
+    "return_pct": 25.89,
+    "qqq_return_pct": 3.32,
     "fees_paid": 7.39,
     "quota_used_hkd": 36215,
     "quota_hkd": 250000,
@@ -1082,13 +1115,13 @@
     "entry_date": "2026-12-17",
     "entry_price": 97.76,
     "shares": 16.0,
-    "last": 99.24,
-    "held_days": 1,
+    "last": 100.23,
+    "held_days": 2,
     "max_hold": 10,
     "stop": null,
-    "unrealized": 23.7,
-    "unrealized_pct": 1.52,
-    "rule": "下一个交易日收盘若高于 [[$100.45]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
+    "unrealized": 39.54,
+    "unrealized_pct": 2.53,
+    "rule": "下一个交易日收盘若高于 [[$101.75]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
     "ai": null
    },
    "candidate_cols": [
@@ -1331,6 +1364,11 @@
      "date": "2026-12-17",
      "equity": 1620.78,
      "qqq": 667.39
+    },
+    {
+     "date": "2026-12-18",
+     "equity": 1636.62,
+     "qqq": 677.9
     }
    ],
    "live_stats": {

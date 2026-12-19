@@ -1,29 +1,29 @@
 {
  "start_date": "2026-10-13",
  "capital": 1300.0,
- "cash": 15.81401925185719,
+ "cash": 8.786892465948085,
  "position": {
-  "symbol": "PYPL",
-  "entry_date": "2026-12-07",
-  "entry_price": 57.9089,
-  "shares": 24,
-  "held_days": 9,
-  "entry_fees": 0.1389814585647583,
+  "symbol": "CMCSA",
+  "entry_date": "2026-12-18",
+  "entry_price": 25.6728,
+  "shares": 51,
+  "held_days": 1,
+  "entry_fees": 0.13093143222141265,
   "stop": null
  },
  "pending": [
   {
    "action": "sell",
-   "symbol": "PYPL",
+   "symbol": "CMCSA",
    "reason": "收盘高于前一天最高价",
-   "ref_price": 54.24
+   "ref_price": 26.62
   },
   {
    "action": "buy",
-   "symbol": "CMCSA",
+   "symbol": "SHOP",
    "reason": "三连跌回调信号",
-   "ref_price": 25.54,
-   "est_shares": 51
+   "ref_price": 165.71,
+   "est_shares": 8
   }
  ],
  "trades": [
@@ -156,6 +156,19 @@
    "fees": 0.25,
    "pnl": 28.28,
    "ret_pct": 2.258
+  },
+  {
+   "symbol": "PYPL",
+   "entry_date": "2026-12-07",
+   "entry_price": 57.91,
+   "exit_date": "2026-12-18",
+   "exit_price": 54.27,
+   "shares": 24.0,
+   "held_days": 9,
+   "reason": "收盘高于前一天最高价",
+   "fees": 0.27,
+   "pnl": -87.53,
+   "ret_pct": -6.298
   }
  ],
  "skipped": [],
@@ -394,18 +407,23 @@
    "date": "2026-12-17",
    "equity": 1317.57,
    "qqq": 667.39
+  },
+  {
+   "date": "2026-12-18",
+   "equity": 1366.41,
+   "qqq": 677.9
   }
  ],
  "quota_used_hkd": {
   "2026-10": 59992.19397083817,
   "2026-11": 82858.65834819488,
-  "2026-12": 51575.57260711327
+  "2026-12": 71948.1016976326
  },
  "months_charged": [
   "2026-10",
   "2026-11",
   "2026-12"
  ],
- "fees_paid": 12.10803108879675,
- "last_processed": "2026-12-17"
+ "fees_paid": 12.369217359188024,
+ "last_processed": "2026-12-18"
 }
