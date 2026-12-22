@@ -1,29 +1,29 @@
 {
  "start_date": "2026-10-13",
  "capital": 1300.0,
- "cash": 8.786892465948085,
+ "cash": 24.494333521313365,
  "position": {
-  "symbol": "CMCSA",
-  "entry_date": "2026-12-18",
-  "entry_price": 25.6728,
-  "shares": 51,
+  "symbol": "SHOP",
+  "entry_date": "2026-12-21",
+  "entry_price": 166.9834,
+  "shares": 8,
   "held_days": 1,
-  "entry_fees": 0.13093143222141265,
+  "entry_fees": 0.1335867551147461,
   "stop": null
  },
  "pending": [
   {
    "action": "sell",
-   "symbol": "CMCSA",
+   "symbol": "SHOP",
    "reason": "收盘高于前一天最高价",
-   "ref_price": 26.62
+   "ref_price": 173.65
   },
   {
    "action": "buy",
-   "symbol": "SHOP",
+   "symbol": "CCEP",
    "reason": "三连跌回调信号",
-   "ref_price": 165.71,
-   "est_shares": 8
+   "ref_price": 113.86,
+   "est_shares": 12
   }
  ],
  "trades": [
@@ -169,6 +169,19 @@
    "fees": 0.27,
    "pnl": -87.53,
    "ret_pct": -6.298
+  },
+  {
+   "symbol": "CMCSA",
+   "entry_date": "2026-12-18",
+   "entry_price": 25.67,
+   "exit_date": "2026-12-21",
+   "exit_price": 26.51,
+   "shares": 51.0,
+   "held_days": 1,
+   "reason": "收盘高于前一天最高价",
+   "fees": 0.27,
+   "pnl": 42.26,
+   "ret_pct": 3.228
   }
  ],
  "skipped": [],
@@ -412,18 +425,23 @@
    "date": "2026-12-18",
    "equity": 1366.41,
    "qqq": 677.9
+  },
+  {
+   "date": "2026-12-21",
+   "equity": 1413.69,
+   "qqq": 677.99
   }
  ],
  "quota_used_hkd": {
   "2026-10": 59992.19397083817,
   "2026-11": 82858.65834819488,
-  "2026-12": 71948.1016976326
+  "2026-12": 92912.24995059015
  },
  "months_charged": [
   "2026-10",
   "2026-11",
   "2026-12"
  ],
- "fees_paid": 12.369217359188024,
- "last_processed": "2026-12-18"
+ "fees_paid": 12.637988490636198,
+ "last_processed": "2026-12-21"
 }
