@@ -1,14 +1,14 @@
 {
  "start_date": "2026-11-06",
  "capital": 1300.0,
- "cash": 32.935349809760964,
+ "cash": 241.46111464704745,
  "position": {
-  "symbol": "TRI",
-  "entry_date": "2026-12-17",
-  "entry_price": 97.7589,
-  "shares": 16,
-  "held_days": 3,
-  "entry_fees": 0.15641416653442383,
+  "symbol": "MPWR",
+  "entry_date": "2026-12-23",
+  "entry_price": 1390.695,
+  "shares": 1,
+  "held_days": 1,
+  "entry_fees": 0.1390695,
   "stop": null
  },
  "pending": [],
@@ -51,6 +51,19 @@
    "fees": 0.31,
    "pnl": 51.37,
    "ret_pct": 3.394
+  },
+  {
+   "symbol": "TRI",
+   "entry_date": "2026-12-17",
+   "entry_price": 97.76,
+   "exit_date": "2026-12-23",
+   "exit_price": 99.97,
+   "shares": 16.0,
+   "held_days": 4,
+   "reason": "收盘高于前一天最高价",
+   "fees": 0.32,
+   "pnl": 35.06,
+   "ret_pct": 2.242
   }
  ],
  "skipped": [],
@@ -209,16 +222,26 @@
    "date": "2026-12-21",
    "equity": 1618.54,
    "qqq": 677.99
+  },
+  {
+   "date": "2026-12-22",
+   "equity": 1643.66,
+   "qqq": 669.19
+  },
+  {
+   "date": "2026-12-23",
+   "equity": 1691.08,
+   "qqq": 677.26
   }
  ],
  "quota_used_hkd": {
   "2026-11": 40545.82196013794,
-  "2026-12": 36214.58166031494
+  "2026-12": 59538.256993579096
  },
  "months_charged": [
   "2026-11",
   "2026-12"
  ],
- "fees_paid": 7.3943641489801655,
- "last_processed": "2026-12-21"
+ "fees_paid": 7.693385627611757,
+ "last_processed": "2026-12-23"
 }
