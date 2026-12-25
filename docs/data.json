@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T16:10+00:00",
- "as_of": "2026-12-23",
- "next_session": "2026-12-24",
- "next_open": "2026-12-24T09:30-05:00",
+ "generated_at": "2026-12-25T04:10+00:00",
+ "as_of": "2026-12-24",
+ "next_session": "2026-12-28",
+ "next_open": "2026-12-28T09:30-05:00",
  "new_day": true,
  "strategies": [
   {
@@ -19,44 +19,36 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1419.47,
-    "cash": 29.63,
-    "return_pct": 9.19,
-    "qqq_return_pct": -8.92,
-    "fees_paid": 12.91,
-    "quota_used_hkd": 114512,
+    "equity": 1420.57,
+    "cash": 210.22,
+    "return_pct": 9.27,
+    "qqq_return_pct": -8.44,
+    "fees_paid": 13.17,
+    "quota_used_hkd": 134598,
     "quota_hkd": 250000,
-    "round_trips_left": 6
+    "round_trips_left": 5
    },
    "tonight": [
     {
      "action": "sell",
-     "symbol": "CCEP",
-     "reason": "收盘高于前一天最高价",
-     "ref_price": 115.82,
-     "ai": null
-    },
-    {
-     "action": "buy",
      "symbol": "MAR",
-     "reason": "三连跌回调信号",
-     "ref_price": 399.05,
-     "est_shares": 3,
+     "reason": "收盘高于前一天最高价",
+     "ref_price": 403.45,
      "ai": null
     }
    ],
    "position": {
-    "symbol": "CCEP",
-    "entry_date": "2026-12-22",
-    "entry_price": 115.16,
-    "shares": 12.0,
-    "last": 115.82,
-    "held_days": 2,
+    "symbol": "MAR",
+    "entry_date": "2026-12-24",
+    "entry_price": 399.05,
+    "shares": 3.0,
+    "last": 403.45,
+    "held_days": 1,
     "max_hold": 10,
     "stop": null,
-    "unrealized": 7.95,
-    "unrealized_pct": 0.58,
-    "rule": "下一个交易日收盘若高于 [[$116.11]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
+    "unrealized": 13.2,
+    "unrealized_pct": 1.1,
+    "rule": "下一个交易日收盘若高于 [[$406.02]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
     "ai": null
    },
    "candidate_cols": [
@@ -72,14 +64,7 @@
      "fmt": "pct1"
     }
    ],
-   "candidates": [
-    {
-     "symbol": "MAR",
-     "close": 399.05,
-     "chg3_pct": -0.97,
-     "above_sma200_pct": 7.8
-    }
-   ],
+   "candidates": [],
    "watch_title": "观察名单",
    "watch_sub": "已连续 2 天收跌。下一个交易日收盘低于今天收盘价，就会出现信号。",
    "watch_cols": [
@@ -100,21 +85,22 @@
      "fmt": "pct1"
     }
    ],
-   "watchlist": [
-    {
-     "symbol": "WDAY",
-     "close": 162.77,
-     "chg2_pct": -1.61,
-     "above_sma200_pct": 2.2
-    },
-    {
-     "symbol": "ABNB",
-     "close": 183.6,
-     "chg2_pct": -0.85,
-     "above_sma200_pct": 17.4
-    }
-   ],
+   "watchlist": [],
    "trades": [
+    {
+     "symbol": "CCEP",
+     "entry_date": "2026-12-22",
+     "entry_price": 115.16,
+     "exit_date": "2026-12-24",
+     "exit_price": 114.83,
+     "shares": 12.0,
+     "held_days": 2,
+     "reason": "收盘高于前一天最高价",
+     "fees": 0.28,
+     "pnl": -4.18,
+     "ret_pct": -0.302,
+     "ai": null
+    },
     {
      "symbol": "SHOP",
      "entry_date": "2026-12-21",
@@ -609,14 +595,19 @@
      "date": "2026-12-23",
      "equity": 1419.47,
      "qqq": 677.26
+    },
+    {
+     "date": "2026-12-24",
+     "equity": 1420.57,
+     "qqq": 680.84
     }
    ],
    "live_stats": {
-    "trades": 13,
-    "avg_ret_pct": 0.624,
-    "median_ret_pct": 2.258,
-    "win_rate": 0.769,
-    "total_pnl": 121.28
+    "trades": 14,
+    "avg_ret_pct": 0.558,
+    "median_ret_pct": 2.245,
+    "win_rate": 0.714,
+    "total_pnl": 117.1
    },
    "backtest": {
     "trades": 562,
@@ -655,10 +646,10 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1270.46,
+    "equity": 1278.17,
     "cash": 546.03,
-    "return_pct": -2.27,
-    "qqq_return_pct": -8.92,
+    "return_pct": -1.68,
+    "qqq_return_pct": -8.44,
     "fees_paid": 10.41,
     "quota_used_hkd": 15178,
     "quota_hkd": 250000,
@@ -670,13 +661,13 @@
     "entry_date": "2026-12-18",
     "entry_price": 710.48,
     "shares": 1.0,
-    "last": 724.43,
-    "held_days": 4,
+    "last": 732.14,
+    "held_days": 5,
     "max_hold": null,
     "stop": 688.86,
-    "unrealized": 13.95,
-    "unrealized_pct": 1.96,
-    "rule": "止损 [[$688.86]]：盘中跌破就按止损价卖出。收盘跌破 21 日 EMA（今天 [[$705.53]]），下一个交易日开盘卖出。没有持有天数上限。",
+    "unrealized": 21.66,
+    "unrealized_pct": 3.05,
+    "rule": "止损 [[$688.86]]：盘中跌破就按止损价卖出。收盘跌破 21 日 EMA（今天 [[$707.95]]），下一个交易日开盘卖出。没有持有天数上限。",
     "ai": null
    },
    "candidate_cols": [
@@ -696,22 +687,7 @@
      "fmt": "pct1"
     }
    ],
-   "candidates": [
-    {
-     "symbol": "MRNA",
-     "close": 252.12,
-     "stop": 239.25,
-     "stop_pct": -5.1,
-     "ret63_pct": 29.41
-    },
-    {
-     "symbol": "AMGN",
-     "close": 473.88,
-     "stop": 468.2,
-     "stop_pct": -1.2,
-     "ret63_pct": 17.38
-    }
-   ],
+   "candidates": [],
    "watch_title": "接近支撑的强势股",
    "watch_sub": "已满足强势条件，收盘离 9 日 EMA 不到 3%。下一个交易日盘中跌破 9 日 EMA 后收回，就会出现信号。",
    "watch_cols": [
@@ -739,45 +715,45 @@
    "watchlist": [
     {
      "symbol": "AMGN",
-     "close": 473.88,
-     "support": 471.56,
-     "gap_pct": 0.49,
-     "ret63_pct": 17.38
-    },
-    {
-     "symbol": "ADP",
-     "close": 312.5,
-     "support": 310.33,
-     "gap_pct": 0.7,
-     "ret63_pct": 19.49
-    },
-    {
-     "symbol": "CTAS",
-     "close": 225.12,
-     "support": 223.09,
-     "gap_pct": 0.91,
-     "ret63_pct": 14.14
+     "close": 476.44,
+     "support": 472.54,
+     "gap_pct": 0.83,
+     "ret63_pct": 15.58
     },
     {
      "symbol": "REGN",
-     "close": 1043.34,
-     "support": 1030.32,
-     "gap_pct": 1.26,
-     "ret63_pct": 31.2
+     "close": 1049.51,
+     "support": 1034.16,
+     "gap_pct": 1.48,
+     "ret63_pct": 33.32
+    },
+    {
+     "symbol": "CTAS",
+     "close": 228.32,
+     "support": 224.14,
+     "gap_pct": 1.86,
+     "ret63_pct": 14.47
+    },
+    {
+     "symbol": "ADP",
+     "close": 317.59,
+     "support": 311.78,
+     "gap_pct": 1.86,
+     "ret63_pct": 21.18
     },
     {
      "symbol": "IDXX",
-     "close": 724.43,
-     "support": 714.33,
-     "gap_pct": 1.41,
-     "ret63_pct": 41.11
+     "close": 732.14,
+     "support": 717.89,
+     "gap_pct": 1.98,
+     "ret63_pct": 41.0
     },
     {
-     "symbol": "AXON",
-     "close": 423.93,
-     "support": 416.37,
-     "gap_pct": 1.82,
-     "ret63_pct": -4.73
+     "symbol": "MRNA",
+     "close": 250.86,
+     "support": 244.13,
+     "gap_pct": 2.75,
+     "ret63_pct": 26.14
     }
    ],
    "trades": [
@@ -1126,6 +1102,11 @@
      "date": "2026-12-23",
      "equity": 1270.46,
      "qqq": 677.26
+    },
+    {
+     "date": "2026-12-24",
+     "equity": 1278.17,
+     "qqq": 680.84
     }
    ],
    "live_stats": {
@@ -1172,10 +1153,10 @@
    "start_date": "2026-11-06",
    "account": {
     "capital": 1300.0,
-    "equity": 1691.08,
+    "equity": 1676.73,
     "cash": 241.46,
-    "return_pct": 30.08,
-    "qqq_return_pct": 3.23,
+    "return_pct": 28.98,
+    "qqq_return_pct": 3.77,
     "fees_paid": 7.69,
     "quota_used_hkd": 59538,
     "quota_hkd": 250000,
@@ -1187,13 +1168,13 @@
     "entry_date": "2026-12-23",
     "entry_price": 1390.69,
     "shares": 1.0,
-    "last": 1449.62,
-    "held_days": 1,
+    "last": 1435.27,
+    "held_days": 2,
     "max_hold": 10,
     "stop": null,
-    "unrealized": 58.92,
-    "unrealized_pct": 4.24,
-    "rule": "下一个交易日收盘若高于 [[$1,455.36]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
+    "unrealized": 44.58,
+    "unrealized_pct": 3.21,
+    "rule": "下一个交易日收盘若高于 [[$1,469.60]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
     "ai": null
    },
    "candidate_cols": [
@@ -1470,6 +1451,11 @@
      "date": "2026-12-23",
      "equity": 1691.08,
      "qqq": 677.26
+    },
+    {
+     "date": "2026-12-24",
+     "equity": 1676.73,
+     "qqq": 680.84
     }
    ],
    "live_stats": {

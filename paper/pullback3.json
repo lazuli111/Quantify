@@ -1,29 +1,22 @@
 {
  "start_date": "2026-10-13",
  "capital": 1300.0,
- "cash": 29.63283218284755,
+ "cash": 210.21767764798892,
  "position": {
-  "symbol": "CCEP",
-  "entry_date": "2026-12-22",
-  "entry_price": 115.1575,
-  "shares": 12,
-  "held_days": 2,
-  "entry_fees": 0.1381890581680298,
+  "symbol": "MAR",
+  "entry_date": "2026-12-24",
+  "entry_price": 399.0494,
+  "shares": 3,
+  "held_days": 1,
+  "entry_fees": 0.11971482933197022,
   "stop": null
  },
  "pending": [
   {
    "action": "sell",
-   "symbol": "CCEP",
-   "reason": "收盘高于前一天最高价",
-   "ref_price": 115.82
-  },
-  {
-   "action": "buy",
    "symbol": "MAR",
-   "reason": "三连跌回调信号",
-   "ref_price": 399.05,
-   "est_shares": 3
+   "reason": "收盘高于前一天最高价",
+   "ref_price": 403.45
   }
  ],
  "trades": [
@@ -195,6 +188,19 @@
    "fees": 0.27,
    "pnl": 51.17,
    "ret_pct": 3.83
+  },
+  {
+   "symbol": "CCEP",
+   "entry_date": "2026-12-22",
+   "entry_price": 115.16,
+   "exit_date": "2026-12-24",
+   "exit_price": 114.83,
+   "shares": 12.0,
+   "held_days": 2,
+   "reason": "收盘高于前一天最高价",
+   "fees": 0.28,
+   "pnl": -4.18,
+   "ret_pct": -0.302
   }
  ],
  "skipped": [],
@@ -453,18 +459,23 @@
    "date": "2026-12-23",
    "equity": 1419.47,
    "qqq": 677.26
+  },
+  {
+   "date": "2026-12-24",
+   "equity": 1420.57,
+   "qqq": 680.84
   }
  ],
  "quota_used_hkd": {
   "2026-10": 59992.19397083817,
   "2026-11": 82858.65834819488,
-  "2026-12": 114511.98328769646
+  "2026-12": 134598.0670664898
  },
  "months_charged": [
   "2026-10",
   "2026-11",
   "2026-12"
  ],
- "fees_paid": 12.914908148804228,
- "last_processed": "2026-12-23"
+ "fees_paid": 13.172422043404143,
+ "last_processed": "2026-12-24"
 }
