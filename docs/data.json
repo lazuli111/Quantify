@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T06:30+00:00",
- "as_of": "2026-12-24",
- "next_session": "2026-12-28",
- "next_open": "2026-12-28T09:30-05:00",
- "new_day": false,
+ "generated_at": "2026-12-29T04:10+00:00",
+ "as_of": "2026-12-28",
+ "next_session": "2026-12-29",
+ "next_open": "2026-12-29T09:30-05:00",
+ "new_day": true,
  "strategies": [
   {
    "key": "pullback3",
@@ -19,38 +19,17 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1420.57,
-    "cash": 210.22,
-    "return_pct": 9.27,
-    "qqq_return_pct": -8.44,
-    "fees_paid": 13.17,
-    "quota_used_hkd": 134598,
+    "equity": 1415.61,
+    "cash": 1415.61,
+    "return_pct": 8.89,
+    "qqq_return_pct": -8.73,
+    "fees_paid": 13.29,
+    "quota_used_hkd": 144001,
     "quota_hkd": 250000,
-    "round_trips_left": 5
+    "round_trips_left": 4
    },
-   "tonight": [
-    {
-     "action": "sell",
-     "symbol": "MAR",
-     "reason": "收盘高于前一天最高价",
-     "ref_price": 403.45,
-     "ai": null
-    }
-   ],
-   "position": {
-    "symbol": "MAR",
-    "entry_date": "2026-12-24",
-    "entry_price": 399.05,
-    "shares": 3.0,
-    "last": 403.45,
-    "held_days": 1,
-    "max_hold": 10,
-    "stop": null,
-    "unrealized": 13.2,
-    "unrealized_pct": 1.1,
-    "rule": "下一个交易日收盘若高于 [[$406.02]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
-    "ai": null
-   },
+   "tonight": [],
+   "position": null,
    "candidate_cols": [
     {
      "key": "chg3_pct",
@@ -85,8 +64,41 @@
      "fmt": "pct1"
     }
    ],
-   "watchlist": [],
+   "watchlist": [
+    {
+     "symbol": "MRNA",
+     "close": 234.82,
+     "chg2_pct": -6.86,
+     "above_sma200_pct": 90.6
+    },
+    {
+     "symbol": "CEG",
+     "close": 275.06,
+     "chg2_pct": -2.34,
+     "above_sma200_pct": 1.3
+    },
+    {
+     "symbol": "TSLA",
+     "close": 385.83,
+     "chg2_pct": -2.08,
+     "above_sma200_pct": 1.8
+    }
+   ],
    "trades": [
+    {
+     "symbol": "MAR",
+     "entry_date": "2026-12-24",
+     "entry_price": 399.05,
+     "exit_date": "2026-12-28",
+     "exit_price": 401.84,
+     "shares": 3.0,
+     "held_days": 1,
+     "reason": "收盘高于前一天最高价",
+     "fees": 0.24,
+     "pnl": 8.13,
+     "ret_pct": 0.679,
+     "ai": null
+    },
     {
      "symbol": "CCEP",
      "entry_date": "2026-12-22",
@@ -600,14 +612,19 @@
      "date": "2026-12-24",
      "equity": 1420.57,
      "qqq": 680.84
+    },
+    {
+     "date": "2026-12-28",
+     "equity": 1415.61,
+     "qqq": 678.67
     }
    ],
    "live_stats": {
-    "trades": 14,
-    "avg_ret_pct": 0.558,
-    "median_ret_pct": 2.245,
-    "win_rate": 0.714,
-    "total_pnl": 117.1
+    "trades": 15,
+    "avg_ret_pct": 0.566,
+    "median_ret_pct": 2.232,
+    "win_rate": 0.733,
+    "total_pnl": 125.23
    },
    "backtest": {
     "trades": 562,
@@ -646,10 +663,10 @@
    "start_date": "2026-10-13",
    "account": {
     "capital": 1300.0,
-    "equity": 1278.17,
+    "equity": 1276.13,
     "cash": 546.03,
-    "return_pct": -1.68,
-    "qqq_return_pct": -8.44,
+    "return_pct": -1.84,
+    "qqq_return_pct": -8.73,
     "fees_paid": 10.41,
     "quota_used_hkd": 15178,
     "quota_hkd": 250000,
@@ -661,13 +678,13 @@
     "entry_date": "2026-12-18",
     "entry_price": 710.48,
     "shares": 1.0,
-    "last": 732.14,
-    "held_days": 5,
+    "last": 730.1,
+    "held_days": 6,
     "max_hold": null,
     "stop": 688.86,
-    "unrealized": 21.66,
-    "unrealized_pct": 3.05,
-    "rule": "止损 [[$688.86]]：盘中跌破就按止损价卖出。收盘跌破 21 日 EMA（今天 [[$707.95]]），下一个交易日开盘卖出。没有持有天数上限。",
+    "unrealized": 19.62,
+    "unrealized_pct": 2.76,
+    "rule": "止损 [[$688.86]]：盘中跌破就按止损价卖出。收盘跌破 21 日 EMA（今天 [[$709.96]]），下一个交易日开盘卖出。没有持有天数上限。",
     "ai": null
    },
    "candidate_cols": [
@@ -715,45 +732,52 @@
    "watchlist": [
     {
      "symbol": "AMGN",
-     "close": 476.44,
-     "support": 472.54,
-     "gap_pct": 0.83,
-     "ret63_pct": 15.58
+     "close": 474.83,
+     "support": 473.0,
+     "gap_pct": 0.39,
+     "ret63_pct": 14.22
     },
     {
      "symbol": "REGN",
-     "close": 1049.51,
-     "support": 1034.16,
-     "gap_pct": 1.48,
-     "ret63_pct": 33.32
-    },
-    {
-     "symbol": "CTAS",
-     "close": 228.32,
-     "support": 224.14,
-     "gap_pct": 1.86,
-     "ret63_pct": 14.47
-    },
-    {
-     "symbol": "ADP",
-     "close": 317.59,
-     "support": 311.78,
-     "gap_pct": 1.86,
-     "ret63_pct": 21.18
+     "close": 1040.0,
+     "support": 1035.33,
+     "gap_pct": 0.45,
+     "ret63_pct": 38.39
     },
     {
      "symbol": "IDXX",
-     "close": 732.14,
-     "support": 717.89,
-     "gap_pct": 1.98,
-     "ret63_pct": 41.0
+     "close": 730.1,
+     "support": 720.34,
+     "gap_pct": 1.36,
+     "ret63_pct": 38.0
     },
     {
-     "symbol": "MRNA",
-     "close": 250.86,
-     "support": 244.13,
-     "gap_pct": 2.75,
-     "ret63_pct": 26.14
+     "symbol": "CTAS",
+     "close": 229.5,
+     "support": 225.21,
+     "gap_pct": 1.9,
+     "ret63_pct": 14.68
+    },
+    {
+     "symbol": "ADP",
+     "close": 319.25,
+     "support": 313.27,
+     "gap_pct": 1.91,
+     "ret63_pct": 22.68
+    },
+    {
+     "symbol": "SHOP",
+     "close": 175.07,
+     "support": 171.59,
+     "gap_pct": 2.03,
+     "ret63_pct": 21.57
+    },
+    {
+     "symbol": "CRWD",
+     "close": 259.28,
+     "support": 252.26,
+     "gap_pct": 2.78,
+     "ret63_pct": 0.01
     }
    ],
    "trades": [
@@ -1107,6 +1131,11 @@
      "date": "2026-12-24",
      "equity": 1278.17,
      "qqq": 680.84
+    },
+    {
+     "date": "2026-12-28",
+     "equity": 1276.13,
+     "qqq": 678.67
     }
    ],
    "live_stats": {
@@ -1153,10 +1182,10 @@
    "start_date": "2026-11-06",
    "account": {
     "capital": 1300.0,
-    "equity": 1676.73,
+    "equity": 1686.14,
     "cash": 241.46,
-    "return_pct": 28.98,
-    "qqq_return_pct": 3.77,
+    "return_pct": 29.7,
+    "qqq_return_pct": 3.44,
     "fees_paid": 7.69,
     "quota_used_hkd": 59538,
     "quota_hkd": 250000,
@@ -1168,13 +1197,13 @@
     "entry_date": "2026-12-23",
     "entry_price": 1390.69,
     "shares": 1.0,
-    "last": 1435.27,
-    "held_days": 2,
+    "last": 1444.68,
+    "held_days": 3,
     "max_hold": 10,
     "stop": null,
-    "unrealized": 44.58,
-    "unrealized_pct": 3.21,
-    "rule": "下一个交易日收盘若高于 [[$1,469.60]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
+    "unrealized": 53.99,
+    "unrealized_pct": 3.88,
+    "rule": "下一个交易日收盘若高于 [[$1,455.85]]（今天最高价），再下一个交易日开盘卖出；持满 10 天也会卖出。",
     "ai": null
    },
    "candidate_cols": [
@@ -1211,7 +1240,14 @@
      "fmt": "pct1"
     }
    ],
-   "watchlist": [],
+   "watchlist": [
+    {
+     "symbol": "MRNA",
+     "close": 234.82,
+     "chg2_pct": -6.86,
+     "above_sma200_pct": 90.6
+    }
+   ],
    "trades": [
     {
      "symbol": "TRI",
@@ -1456,6 +1492,11 @@
      "date": "2026-12-24",
      "equity": 1676.73,
      "qqq": 680.84
+    },
+    {
+     "date": "2026-12-28",
+     "equity": 1686.14,
+     "qqq": 678.67
     }
    ],
    "live_stats": {

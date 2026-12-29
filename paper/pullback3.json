@@ -1,24 +1,9 @@
 {
  "start_date": "2026-10-13",
  "capital": 1300.0,
- "cash": 210.21767764798892,
- "position": {
-  "symbol": "MAR",
-  "entry_date": "2026-12-24",
-  "entry_price": 399.0494,
-  "shares": 3,
-  "held_days": 1,
-  "entry_fees": 0.11971482933197022,
-  "stop": null
- },
- "pending": [
-  {
-   "action": "sell",
-   "symbol": "MAR",
-   "reason": "收盘高于前一天最高价",
-   "ref_price": 403.45
-  }
- ],
+ "cash": 1415.614091573375,
+ "position": null,
+ "pending": [],
  "trades": [
   {
    "symbol": "AMAT",
@@ -201,6 +186,19 @@
    "fees": 0.28,
    "pnl": -4.18,
    "ret_pct": -0.302
+  },
+  {
+   "symbol": "MAR",
+   "entry_date": "2026-12-24",
+   "entry_price": 399.05,
+   "exit_date": "2026-12-28",
+   "exit_price": 401.84,
+   "shares": 3.0,
+   "held_days": 1,
+   "reason": "收盘高于前一天最高价",
+   "fees": 0.24,
+   "pnl": 8.13,
+   "ret_pct": 0.679
   }
  ],
  "skipped": [],
@@ -464,18 +462,23 @@
    "date": "2026-12-24",
    "equity": 1420.57,
    "qqq": 680.84
+  },
+  {
+   "date": "2026-12-28",
+   "equity": 1415.61,
+   "qqq": 678.67
   }
  ],
  "quota_used_hkd": {
   "2026-10": 59992.19397083817,
   "2026-11": 82858.65834819488,
-  "2026-12": 134598.0670664898
+  "2026-12": 144001.099398341
  },
  "months_charged": [
   "2026-10",
   "2026-11",
   "2026-12"
  ],
- "fees_paid": 13.172422043404143,
- "last_processed": "2026-12-24"
+ "fees_paid": 13.292973739966339,
+ "last_processed": "2026-12-28"
 }
