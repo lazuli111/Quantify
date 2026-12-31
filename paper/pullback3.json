@@ -1,17 +1,17 @@
 {
  "start_date": "2026-10-13",
  "capital": 1300.0,
- "cash": 1415.614091573375,
- "position": null,
- "pending": [
-  {
-   "action": "buy",
-   "symbol": "TSLA",
-   "reason": "三连跌回调信号",
-   "ref_price": 384.24,
-   "est_shares": 3
-  }
- ],
+ "cash": 250.91563337337516,
+ "position": {
+  "symbol": "TSLA",
+  "entry_date": "2026-12-30",
+  "entry_price": 388.194,
+  "shares": 3,
+  "held_days": 1,
+  "entry_fees": 0.1164582,
+  "stop": null
+ },
+ "pending": [],
  "trades": [
   {
    "symbol": "AMAT",
@@ -480,18 +480,23 @@
    "date": "2026-12-29",
    "equity": 1415.61,
    "qqq": 674.72
+  },
+  {
+   "date": "2026-12-30",
+   "equity": 1413.54,
+   "qqq": 669.63
   }
  ],
  "quota_used_hkd": {
   "2026-10": 59992.19397083817,
   "2026-11": 82858.65834819488,
-  "2026-12": 144001.099398341
+  "2026-12": 153084.838998341
  },
  "months_charged": [
   "2026-10",
   "2026-11",
   "2026-12"
  ],
- "fees_paid": 13.292973739966339,
- "last_processed": "2026-12-29"
+ "fees_paid": 13.409431939966339,
+ "last_processed": "2026-12-30"
 }
